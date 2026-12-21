@@ -1,0 +1,17 @@
+[
+  {
+    "id": "puzzle-001",
+    "title": "Bible Heroes",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-002",
+    "title": "Bible Places",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-003",
+    "title": "Big Ideas",
+    "theme": "themes"
+  }
+]

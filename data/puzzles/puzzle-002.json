@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-002",
+  "title": "Bible Places",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","B","#","#","#","N","#","#","#","#","#","#","#"],
+    ["#","#","J","E","R","U","S","A","L","E","M","#","S","#","#"],
+    ["#","#","#","T","#","#","#","Z","#","G","#","#","I","#","#"],
+    ["#","#","#","H","#","#","B","A","B","Y","L","O","N","#","#"],
+    ["#","#","#","L","#","#","#","R","#","P","#","#","A","#","#"],
+    ["#","#","#","E","#","#","#","E","#","T","#","#","I","#","#"],
+    ["#","#","#","H","#","#","#","T","#","#","#","#","#","#","#"],
+    ["#","#","J","E","R","I","C","H","O","#","#","#","#","#","#"],
+    ["#","#","#","M","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"BETHLEHEM","direction":"down","row":3,"col":3,"clue":"Town where Jesus was born","reference":"Luke 2:4-7"},
+    {"number":2,"answer":"NAZARETH","direction":"down","row":3,"col":7,"clue":"Town where Jesus grew up","reference":"Luke 2:39-40"},
+    {"number":3,"answer":"JERUSALEM","direction":"across","row":4,"col":2,"clue":"City where King David ruled","reference":"2 Samuel 5:5"},
+    {"number":4,"answer":"EGYPT","direction":"down","row":4,"col":9,"clue":"Land where God's people were made to work as slaves","reference":"Exodus 1:13-14"},
+    {"number":5,"answer":"SINAI","direction":"down","row":4,"col":12,"clue":"Mountain where God gave Moses the Ten Commandments","reference":"Exodus 19:20; 20:1-17"},
+    {"number":6,"answer":"BABYLON","direction":"across","row":6,"col":6,"clue":"Great city where Daniel was taken as a captive","reference":"Daniel 1:1-6"},
+    {"number":7,"answer":"JERICHO","direction":"across","row":10,"col":2,"clue":"City whose walls fell down when God's people shouted","reference":"Joshua 6:20"}
+  ],
+  "letterBank": ["B","S","S","E","I","Y","Z","Z","O","L","A","E","S","P","E","T","H","E","N","C","F","I","Q","Q","V","V","M","C","E","T","B","Q","T","Z","A","J","P","G","B","E","Y","H","G","R","A","F","B","B","M","N","U","U","A","T","Z","O","H","J","L","P","N","R","P","W","R","H","I","I","R","G","B","Y","M","I","L","M","T","R","E","D","Q","E","Y","S"]
+}

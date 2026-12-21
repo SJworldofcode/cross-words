@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-003",
+  "title": "Big Ideas",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","F","#","#","G","#","#","#"],
+    ["#","#","#","#","#","#","P","R","A","Y","E","R","#","#","#"],
+    ["#","#","#","#","#","#","E","#","I","#","#","A","#","#","#"],
+    ["#","#","#","#","#","#","A","#","T","#","#","C","#","#","#"],
+    ["#","#","#","#","J","#","C","#","H","O","P","E","#","#","#"],
+    ["#","#","#","L","O","V","E","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","Y","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"FAITH","direction":"down","row":4,"col":8,"clue":"Trusting God even when we cannot see him","reference":"Hebrews 11:1"},
+    {"number":2,"answer":"GRACE","direction":"down","row":4,"col":11,"clue":"God's kindness that we do not earn","reference":"Ephesians 2:8"},
+    {"number":3,"answer":"PRAYER","direction":"across","row":5,"col":6,"clue":"Talking with God","reference":"Philippians 4:6"},
+    {"number":3,"answer":"PEACE","direction":"down","row":5,"col":6,"clue":"Calm heart that Jesus gives his followers","reference":"John 14:27"},
+    {"number":4,"answer":"JOY","direction":"down","row":8,"col":4,"clue":"Deep happiness that comes from God","reference":"Nehemiah 8:10"},
+    {"number":5,"answer":"HOPE","direction":"across","row":8,"col":8,"clue":"Confident waiting for what God has promised","reference":"Romans 15:13"},
+    {"number":6,"answer":"LOVE","direction":"across","row":9,"col":3,"clue":"The greatest of faith, hope, and ___","reference":"1 Corinthians 13:13"}
+  ],
+  "letterBank": ["A","X","T","V","E","A","R","J","C","J","N","I","O","E","P","G","E","Q","H","Y","I","H","D","Q","A","P","R","O","F","P","E","E","Z","B","U","Y","M","I","W","Y","A","V","H","C","L","O","B","V","W","R"]
+}

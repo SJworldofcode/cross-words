@@ -1,0 +1,9 @@
+# Generated text previews (recreated by tools/generate.js)
+tools/output/
+
+# Dependencies (none today, but common if added later)
+node_modules/
+
+# Computer-specific files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bible Crossword</title>
+  <meta name="description" content="A kid-friendly Bible crossword with trivia clues.">
+  <meta name="theme-color" content="#fff8e7">
+  <link rel="stylesheet" href="css/play.css">
+</head>
+<body>
+  <header class="top">
+    <h1 id="title">Loading puzzle...</h1>
+    <p id="theme" class="theme"></p>
+    <p class="nav"><a href="index.html">&larr; All puzzles</a></p>
+  </header>
+
+  <main class="layout">
+    <!-- The grid. Cells are added by js/play.js -->
+    <section class="board" aria-label="Crossword grid">
+      <div id="grid" class="grid"></div>
+      <!-- The active clue only. Arrows step to the previous or next word. -->
+      <div class="clue-panel">
+        <button id="prev-clue" class="step" type="button" aria-label="Previous clue">&#9664;</button>
+        <div class="clue-text">
+          <p id="current-clue" class="current-clue" aria-live="polite"></p>
+          <p id="current-ref" class="current-ref"></p>
+        </div>
+        <button id="next-clue" class="step" type="button" aria-label="Next clue">&#9654;</button>
+      </div>
+
+      <!-- Letter bank: tap a letter to put it in the selected square.
+           Tap a filled square (when it is already selected) to clear it. -->
+      <section class="bank-wrap" aria-label="Letter bank">
+        <h2>Letters</h2>
+        <div id="letter-bank" class="bank"></div>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- Hidden text box. It gets focus so phones and tablets show their keyboard. -->
+  <input id="key-catcher" class="key-catcher" type="text" aria-label="Type a letter"
+         autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" value=" ">
+
+  <script src="js/progress.js"></script>
+  <script src="js/play.js"></script>
+</body>
+</html>

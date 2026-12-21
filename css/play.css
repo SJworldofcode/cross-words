@@ -1,0 +1,276 @@
+/* play.css: styles for the puzzle page.
+   Kept simple on purpose. Colors and sizes can be changed easily here. */
+
+:root {
+  --bg: #fff8e7;          /* warm cream background */
+  --ink: #1d2a44;         /* dark navy text */
+  --block: #2b3a5c;       /* blocked (black) squares */
+  --cell: #ffffff;        /* normal square */
+  --in-word: #ffe27a;     /* squares in the current word */
+  --selected: #ffb020;    /* the square being typed in */
+  --accent: #2f7de1;      /* buttons and headings */
+  --focus: #e0245e;       /* focus outline for keyboard users */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 12px;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  font-size: 18px;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.top { text-align: center; }
+.top h1 { margin: 4px 0; font-size: 1.8rem; color: var(--accent); }
+.theme { margin: 0 0 8px; font-size: 1rem; }
+
+/* Board and clues sit side by side on wide screens, stacked on phones. */
+.layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.board {
+  width: min(94vw, 560px);
+}
+
+/* One square per cell. The grid is square and the cells fill it evenly. */
+.grid {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  gap: 2px;
+  background: var(--block);
+  border: 2px solid var(--block);
+  border-radius: 6px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cell {
+  position: relative;
+  background: var(--cell);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  min-width: 0;             /* lets cells shrink on small screens */
+}
+
+.cell.blocked {
+  background: var(--block);
+  cursor: default;
+}
+
+.cell.in-word { background: var(--in-word); }
+.cell.selected { background: var(--selected); }
+
+.cell .num {
+  position: absolute;
+  top: 1px;
+  left: 3px;
+  font-size: clamp(9px, 1.6vw, 12px);
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.cell .letter {
+  font-size: clamp(18px, 4.6vw, 30px);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Keyboard focus ring on the board (the hidden input is focused, so this is a
+   visual cue for the current square) */
+.cell.selected { outline: 3px solid var(--focus); outline-offset: -3px; }
+
+/* The active clue, with previous and next buttons on each side */
+.clue-panel {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.clue-text { flex: 1; min-width: 0; text-align: center; padding: 6px 4px; }
+
+.current-clue {
+  min-height: 2.5em;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.current-ref {
+  margin: 4px 0 0;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #56617a;
+}
+
+.step {
+  flex: 0 0 52px;
+  min-height: 52px;
+  font-size: 1.3rem;
+  color: #ffffff;
+  background: var(--accent);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.step:hover { background: #2368c4; }
+.step:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Letter bank: a row of big tiles under the board. Wraps to more rows on phones. */
+.bank-wrap { margin-top: 14px; }
+.bank-wrap h2 { margin: 0 0 6px; text-align: center; color: var(--accent); font-size: 1.3rem; }
+
+.bank {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.tile {
+  width: 48px;              /* at least 44px so it is easy to tap */
+  height: 48px;
+  font: inherit;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--ink);
+  background: #ffffff;
+  border: 2px solid #b9c3d6;
+  border-radius: 10px;
+  cursor: pointer;
+  touch-action: manipulation;   /* no double-tap zoom delay on phones */
+}
+
+.tile:hover:not(:disabled) { border-color: var(--accent); }
+.tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* A letter already on the board: greyed out until it is cleared */
+.tile.used,
+.tile:disabled {
+  opacity: 0.45;            /* still readable, but clearly not available */
+  text-decoration: line-through;
+  cursor: default;
+}
+
+@media (max-width: 380px) {
+  .tile { width: 40px; height: 44px; font-size: 1.2rem; }
+}
+
+/* Clue lists */
+.clues {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(94vw, 560px);
+}
+
+.clues h2 { margin: 0 0 6px; color: var(--accent); font-size: 1.3rem; }
+.clues ol { list-style: none; margin: 0; padding: 0; }
+
+.clues li { margin-bottom: 6px; }
+
+.clues button {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+  background: #ffffff;
+  border: 2px solid #d8dde8;
+  border-radius: 10px;
+  min-height: 44px;         /* easy to tap */
+  cursor: pointer;
+}
+
+.clues button:hover { border-color: var(--accent); }
+.clues button.active { background: var(--in-word); border-color: var(--selected); }
+.clues button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.clues .ref { display: block; font-size: 0.85rem; color: #56617a; }
+
+/* Hidden but focusable text box used for keyboard input */
+.key-catcher {
+  position: fixed;
+  left: -1000px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+/* Puzzle list page (index.html) */
+.nav { margin: 4px 0 0; }
+.nav a { color: var(--accent); font-weight: bold; }
+
+.list-page {
+  width: min(94vw, 640px);
+  margin: 0 auto;
+}
+
+.summary { text-align: center; font-size: 1.1rem; font-weight: bold; }
+
+.puzzle-list { list-style: none; margin: 0; padding: 0; }
+
+.puzzle-item { margin-bottom: 10px; }
+
+.puzzle-link {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 12px;
+  padding: 12px 14px;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+  background: #ffffff;
+  border: 2px solid #d8dde8;
+  border-radius: 12px;
+}
+
+.puzzle-link:hover { border-color: var(--accent); }
+.puzzle-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.puzzle-title { font-size: 1.2rem; font-weight: bold; }
+.puzzle-theme { grid-column: 1; font-size: 0.9rem; color: #56617a; text-transform: capitalize; }
+.puzzle-status { grid-column: 2; grid-row: 1 / span 2; align-self: center; font-size: 0.9rem; text-align: right; }
+
+.puzzle-item.is-complete .puzzle-link { border-color: #3c9d5d; background: #eefbf1; }
+.puzzle-item.is-complete .puzzle-status { color: #1f6b3a; font-weight: bold; }
+
+.reset-row { text-align: center; margin-top: 18px; }
+
+.reset {
+  font: inherit;
+  font-size: 1rem;
+  min-height: 44px;
+  padding: 8px 18px;
+  color: #ffffff;
+  background: #8a3b3b;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reset:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Wide screens: board on the left, clues on the right */
+@media (min-width: 900px) {
+  .layout {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .clues { flex-direction: row; width: 420px; }
+  .clues > div { flex: 1; }
+}

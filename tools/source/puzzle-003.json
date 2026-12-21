@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-003",
+  "title": "Big Ideas",
+  "theme": "themes",
+  "words": [
+    { "answer": "FAITH", "clue": "Trusting God even when we cannot see him", "reference": "Hebrews 11:1" },
+    { "answer": "PRAYER", "clue": "Talking with God", "reference": "Philippians 4:6" },
+    { "answer": "GRACE", "clue": "God's kindness that we do not earn", "reference": "Ephesians 2:8" },
+    { "answer": "HOPE", "clue": "Confident waiting for what God has promised", "reference": "Romans 15:13" },
+    { "answer": "LOVE", "clue": "The greatest of faith, hope, and ___", "reference": "1 Corinthians 13:13" },
+    { "answer": "JOY", "clue": "Deep happiness that comes from God", "reference": "Nehemiah 8:10" },
+    { "answer": "PEACE", "clue": "Calm heart that Jesus gives his followers", "reference": "John 14:27" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-002",
+  "title": "Bible Places",
+  "theme": "locations",
+  "words": [
+    { "answer": "BETHLEHEM", "clue": "Town where Jesus was born", "reference": "Luke 2:4-7" },
+    { "answer": "JERICHO", "clue": "City whose walls fell down when God's people shouted", "reference": "Joshua 6:20" },
+    { "answer": "NAZARETH", "clue": "Town where Jesus grew up", "reference": "Luke 2:39-40" },
+    { "answer": "EGYPT", "clue": "Land where God's people were made to work as slaves", "reference": "Exodus 1:13-14" },
+    { "answer": "SINAI", "clue": "Mountain where God gave Moses the Ten Commandments", "reference": "Exodus 19:20; 20:1-17" },
+    { "answer": "JERUSALEM", "clue": "City where King David ruled", "reference": "2 Samuel 5:5" },
+    { "answer": "BABYLON", "clue": "Great city where Daniel was taken as a captive", "reference": "Daniel 1:1-6" }
+  ]
+}
