@@ -21,13 +21,13 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"FAITH","direction":"down","row":4,"col":8,"clue":"Trusting God even when we cannot see him","reference":"Hebrews 11:1"},
-    {"number":2,"answer":"GRACE","direction":"down","row":4,"col":11,"clue":"God's kindness that we do not earn","reference":"Ephesians 2:8"},
-    {"number":3,"answer":"PRAYER","direction":"across","row":5,"col":6,"clue":"Talking with God","reference":"Philippians 4:6"},
-    {"number":3,"answer":"PEACE","direction":"down","row":5,"col":6,"clue":"Calm heart that Jesus gives his followers","reference":"John 14:27"},
-    {"number":4,"answer":"JOY","direction":"down","row":8,"col":4,"clue":"Deep happiness that comes from God","reference":"Nehemiah 8:10"},
-    {"number":5,"answer":"HOPE","direction":"across","row":8,"col":8,"clue":"Confident waiting for what God has promised","reference":"Romans 15:13"},
-    {"number":6,"answer":"LOVE","direction":"across","row":9,"col":3,"clue":"The greatest of faith, hope, and ___","reference":"1 Corinthians 13:13"}
+    {"number":1,"answer":"FAITH","direction":"down","row":4,"col":8,"clue":"Trusting God even when we cannot see him","reference":"Hebrews 11:1","verses":[{"reference":"Hebrews 11:1","verses":[{"number":1,"text":"Now faith is being sure of what we hope for, being convinced of what we do not see."}]}]},
+    {"number":2,"answer":"GRACE","direction":"down","row":4,"col":11,"clue":"God's kindness that we do not earn","reference":"Ephesians 2:8","verses":[{"reference":"Ephesians 2:8","verses":[{"number":8,"text":"For by grace you are saved through faith, and this is not from yourselves, it is the gift of God;"}]}]},
+    {"number":3,"answer":"PRAYER","direction":"across","row":5,"col":6,"clue":"Talking with God","reference":"Philippians 4:6","verses":[{"reference":"Philippians 4:6","verses":[{"number":6,"text":"Do not be anxious about anything. Instead, in every situation, through prayer and petition with thanksgiving, tell your requests to God."}]}]},
+    {"number":3,"answer":"PEACE","direction":"down","row":5,"col":6,"clue":"Calm heart that Jesus gives his followers","reference":"John 14:27","verses":[{"reference":"John 14:27","verses":[{"number":27,"text":"“Peace I leave with you; my peace I give to you; I do not give it to you as the world does. Do not let your hearts be distressed or lacking in courage."}]}]},
+    {"number":4,"answer":"JOY","direction":"down","row":8,"col":4,"clue":"Deep happiness that comes from God","reference":"Nehemiah 8:10","verses":[{"reference":"Nehemiah 8:10","verses":[{"number":10,"text":"He said to them, “Go and eat delicacies and drink sweet drinks and send portions to those for whom nothing is prepared. For this day is holy to our Lord. Do not grieve, for the joy of the Lord is your strength.”"}]}]},
+    {"number":5,"answer":"HOPE","direction":"across","row":8,"col":8,"clue":"Confident waiting for what God has promised","reference":"Romans 15:13","verses":[{"reference":"Romans 15:13","verses":[{"number":13,"text":"Now may the God of hope fill you with all joy and peace as you believe in him, so that you may abound in hope by the power of the Holy Spirit."}]}]},
+    {"number":6,"answer":"LOVE","direction":"across","row":9,"col":3,"clue":"The greatest of faith, hope, and ___","reference":"1 Corinthians 13:13","verses":[{"reference":"1 Corinthians 13:13","verses":[{"number":13,"text":"And now these three remain: faith, hope, and love. But the greatest of these is love."}]}]}
   ],
   "letterBank": ["A","X","T","V","E","A","R","J","C","J","N","I","O","E","P","G","E","Q","H","Y","I","H","D","Q","A","P","R","O","F","P","E","E","Z","B","U","Y","M","I","W","Y","A","V","H","C","L","O","B","V","W","R"]
 }

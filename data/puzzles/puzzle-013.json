@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"WORSHIP","direction":"down","row":3,"col":6,"clue":"Giving honor and love to God","reference":"John 4:23-24"},
-    {"number":2,"answer":"PRAISE","direction":"down","row":3,"col":8,"clue":"Telling God how great he is","reference":"Psalm 150:6"},
-    {"number":3,"answer":"CREATION","direction":"across","row":5,"col":5,"clue":"God made the world and everything in it","reference":"Genesis 1:1"},
-    {"number":4,"answer":"TRUST","direction":"down","row":7,"col":4,"clue":"Depending on God's care and not only on ourselves","reference":"Proverbs 3:5-6"},
-    {"number":5,"answer":"SERVE","direction":"across","row":7,"col":8,"clue":"Helping others out of love","reference":"Galatians 5:13"},
-    {"number":6,"answer":"FORGIVE","direction":"across","row":8,"col":2,"clue":"Letting go of a wrong someone did to you","reference":"Ephesians 4:32"}
+    {"number":1,"answer":"WORSHIP","direction":"down","row":3,"col":6,"clue":"Giving honor and love to God","reference":"John 4:23-24","verses":[{"reference":"John 4:23-24","verses":[{"number":23,"text":"But a time is coming—and now is here—when the true worshipers will worship the Father in spirit and truth, for the Father seeks such people to be his worshipers."},{"number":24,"text":"God is spirit, and the people who worship him must worship in spirit and truth.”"}]}]},
+    {"number":2,"answer":"PRAISE","direction":"down","row":3,"col":8,"clue":"Telling God how great he is","reference":"Psalm 150:6","verses":[{"reference":"Psalm 150:6","verses":[{"number":6,"text":"Let everything that has breath praise the Lord! Praise the Lord!"}]}]},
+    {"number":3,"answer":"CREATION","direction":"across","row":5,"col":5,"clue":"God made the world and everything in it","reference":"Genesis 1:1","verses":[{"reference":"Genesis 1:1","verses":[{"number":1,"text":"In the beginning God created the heavens and the earth."}]}]},
+    {"number":4,"answer":"TRUST","direction":"down","row":7,"col":4,"clue":"Depending on God's care and not only on ourselves","reference":"Proverbs 3:5-6","verses":[{"reference":"Proverbs 3:5-6","verses":[{"number":5,"text":"Trust in the Lord with all your heart, and do not rely on your own understanding."},{"number":6,"text":"Acknowledge him in all your ways, and he will make your paths straight."}]}]},
+    {"number":5,"answer":"SERVE","direction":"across","row":7,"col":8,"clue":"Helping others out of love","reference":"Galatians 5:13","verses":[{"reference":"Galatians 5:13","verses":[{"number":13,"text":"For you were called to freedom, brothers and sisters; only do not use your freedom as an opportunity to indulge your flesh, but through love serve one another."}]}]},
+    {"number":6,"answer":"FORGIVE","direction":"across","row":8,"col":2,"clue":"Letting go of a wrong someone did to you","reference":"Ephesians 4:32","verses":[{"reference":"Ephesians 4:32","verses":[{"number":32,"text":"Instead, be kind to one another, compassionate, forgiving one another, just as God in Christ also forgave you."}]}]}
   ],
   "letterBank": ["H","A","Y","T","T","O","H","V","E","I","L","B","N","E","L","V","R","C","O","D","S","I","D","E","S","U","N","T","L","P","I","S","I","K","T","T","D","M","E","R","L","B","H","E","O","A","G","U","X","W","C","O","F","I","R","R","I","R","C","E","A","B","P","F"]
 }

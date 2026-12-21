@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"ETERNAL","direction":"down","row":2,"col":9,"clue":"Lasting forever, like the life God gives to those who believe","reference":"John 3:16"},
-    {"number":2,"answer":"FORGIVEN","direction":"down","row":4,"col":4,"clue":"Having our wrongs wiped away by God","reference":"1 John 1:9"},
-    {"number":3,"answer":"ANCHOR","direction":"across","row":5,"col":0,"clue":"Hope is like this for our souls, keeping us steady","reference":"Hebrews 6:19"},
-    {"number":4,"answer":"COMFORT","direction":"down","row":5,"col":2,"clue":"What God gives us when we are sad or hurting","reference":"2 Corinthians 1:3-4"},
-    {"number":5,"answer":"ANGEL","direction":"across","row":7,"col":9,"clue":"Heavenly messenger who helps and guards God's people","reference":"Psalm 91:11"},
-    {"number":6,"answer":"FAITHFUL","direction":"across","row":8,"col":2,"clue":"Always true and keeping every promise, like God","reference":"1 Corinthians 1:9"}
+    {"number":1,"answer":"ETERNAL","direction":"down","row":2,"col":9,"clue":"Lasting forever, like the life God gives to those who believe","reference":"John 3:16","verses":[{"reference":"John 3:16","verses":[{"number":16,"text":"For this is the way God loved the world: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life."}]}]},
+    {"number":2,"answer":"FORGIVEN","direction":"down","row":4,"col":4,"clue":"Having our wrongs wiped away by God","reference":"1 John 1:9","verses":[{"reference":"1 John 1:9","verses":[{"number":9,"text":"But if we confess our sins, he is faithful and righteous, forgiving us our sins and cleansing us from all unrighteousness."}]}]},
+    {"number":3,"answer":"ANCHOR","direction":"across","row":5,"col":0,"clue":"Hope is like this for our souls, keeping us steady","reference":"Hebrews 6:19","verses":[{"reference":"Hebrews 6:19","verses":[{"number":19,"text":"We have this hope as an anchor for the soul, sure and steadfast, which reaches inside behind the curtain,"}]}]},
+    {"number":4,"answer":"COMFORT","direction":"down","row":5,"col":2,"clue":"What God gives us when we are sad or hurting","reference":"2 Corinthians 1:3-4","verses":[{"reference":"2 Corinthians 1:3-4","verses":[{"number":3,"text":"Blessed is the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,"},{"number":4,"text":"who comforts us in all our troubles so that we may be able to comfort those experiencing any trouble with the comfort with which we ourselves are comforted by God."}]}]},
+    {"number":5,"answer":"ANGEL","direction":"across","row":7,"col":9,"clue":"Heavenly messenger who helps and guards God's people","reference":"Psalm 91:11","verses":[{"reference":"Psalm 91:11","verses":[{"number":11,"text":"For he will order his angels to protect you in all you do."}]}]},
+    {"number":6,"answer":"FAITHFUL","direction":"across","row":8,"col":2,"clue":"Always true and keeping every promise, like God","reference":"1 Corinthians 1:9","verses":[{"reference":"1 Corinthians 1:9","verses":[{"number":9,"text":"God is faithful, by whom you were called into fellowship with his son, Jesus Christ our Lord."}]}]}
   ],
   "letterBank": ["E","U","H","E","L","V","R","I","K","E","V","I","V","R","A","M","O","E","X","J","N","T","G","Y","D","N","P","F","J","C","R","O","K","B","L","H","T","Q","N","C","B","F","S","H","I","N","N","F","E","A","X","K","G","T","A","Y","L","W","V","Q","W","Q","W","O","R","F","X","A","C","G"]
 }

@@ -16,6 +16,10 @@
     currentRef: document.getElementById('current-ref'),
     prevClue: document.getElementById('prev-clue'),
     nextClue: document.getElementById('next-clue'),
+    showVerse: document.getElementById('show-verse'),
+    verseDialog: document.getElementById('verse-dialog'),
+    verseTitle: document.getElementById('verse-title'),
+    verseBody: document.getElementById('verse-body'),
     keys: document.getElementById('key-catcher'),
     bank: document.getElementById('letter-bank'),
   };
@@ -151,6 +155,36 @@
   function wireClueButtons() {
     els.prevClue.addEventListener('click', () => stepWord(-1));
     els.nextClue.addEventListener('click', () => stepWord(1));
+    els.showVerse.addEventListener('click', showVerseForCurrentWord);
+  }
+
+  // Opens the popup with the NET text for the active clue's reference.
+  function showVerseForCurrentWord() {
+    const w = currentWord();
+    if (!w || !w.verses) return;
+
+    els.verseTitle.textContent = w.reference;
+    els.verseBody.textContent = '';
+
+    // A clue can cover more than one passage (e.g. "Jonah 1:1-3, 17").
+    for (const passage of w.verses) {
+      const heading = document.createElement('p');
+      heading.className = 'passage-ref';
+      heading.textContent = passage.reference;
+      els.verseBody.appendChild(heading);
+
+      for (const verse of passage.verses) {
+        const p = document.createElement('p');
+        p.className = 'verse';
+        const number = document.createElement('span');
+        number.className = 'verse-number';
+        number.textContent = verse.number + ' ';
+        p.append(number, verse.text);
+        els.verseBody.appendChild(p);
+      }
+    }
+
+    els.verseDialog.showModal();
   }
 
   // Moves to the previous (-1) or next (+1) word. Starts from the first word
@@ -422,6 +456,7 @@
         : '';
       els.currentRef.textContent = w ? w.reference : '';
     }
+    els.showVerse.hidden = !w;
   }
 
   // True when every open square holds the correct letter.

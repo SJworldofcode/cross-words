@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"COURAGE","direction":"down","row":3,"col":2,"clue":"Being brave, knowing God is with you","reference":"Joshua 1:9"},
-    {"number":2,"answer":"HUMILITY","direction":"down","row":3,"col":4,"clue":"Being humble before God","reference":"James 4:10"},
-    {"number":3,"answer":"GOODNESS","direction":"down","row":3,"col":10,"clue":"Doing what is right and good","reference":"Galatians 5:22"},
-    {"number":4,"answer":"PATIENCE","direction":"down","row":4,"col":7,"clue":"Waiting calmly without getting upset","reference":"Galatians 5:22"},
-    {"number":5,"answer":"KINDNESS","direction":"across","row":7,"col":6,"clue":"Being gentle and caring toward others","reference":"Galatians 5:22"},
-    {"number":6,"answer":"GENTLENESS","direction":"across","row":9,"col":1,"clue":"Being soft and kind in how we treat people","reference":"Galatians 5:23"}
+    {"number":1,"answer":"COURAGE","direction":"down","row":3,"col":2,"clue":"Being brave, knowing God is with you","reference":"Joshua 1:9","verses":[{"reference":"Joshua 1:9","verses":[{"number":9,"text":"I repeat, be strong and brave! Don’t be afraid and don’t panic, for I, the Lord your God, am with you in all you do.”"}]}]},
+    {"number":2,"answer":"HUMILITY","direction":"down","row":3,"col":4,"clue":"Being humble before God","reference":"James 4:10","verses":[{"reference":"James 4:10","verses":[{"number":10,"text":"Humble yourselves before the Lord and he will exalt you."}]}]},
+    {"number":3,"answer":"GOODNESS","direction":"down","row":3,"col":10,"clue":"Doing what is right and good","reference":"Galatians 5:22","verses":[{"reference":"Galatians 5:22","verses":[{"number":22,"text":"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,"}]}]},
+    {"number":4,"answer":"PATIENCE","direction":"down","row":4,"col":7,"clue":"Waiting calmly without getting upset","reference":"Galatians 5:22","verses":[{"reference":"Galatians 5:22","verses":[{"number":22,"text":"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,"}]}]},
+    {"number":5,"answer":"KINDNESS","direction":"across","row":7,"col":6,"clue":"Being gentle and caring toward others","reference":"Galatians 5:22","verses":[{"reference":"Galatians 5:22","verses":[{"number":22,"text":"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,"}]}]},
+    {"number":6,"answer":"GENTLENESS","direction":"across","row":9,"col":1,"clue":"Being soft and kind in how we treat people","reference":"Galatians 5:23","verses":[{"reference":"Galatians 5:23","verses":[{"number":23,"text":"gentleness, and self-control. Against such things there is no law."}]}]}
   ],
   "letterBank": ["S","N","F","I","J","S","H","I","C","S","B","V","W","Y","Z","G","T","W","O","T","Y","E","P","W","N","U","X","B","T","A","D","L","S","E","D","I","S","N","A","E","E","O","H","N","E","N","I","D","O","Z","K","A","N","E","L","I","G","I","E","M","U","U","P","K","I","N","U","O","H","L","P","O","S","W","F","R","E","A","A","H","B","C","M","G","G","J"]
 }

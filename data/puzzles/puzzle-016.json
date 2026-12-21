@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"TRUTH","direction":"down","row":3,"col":4,"clue":"Jesus said he is the way, the truth, and the life","reference":"John 14:6"},
-    {"number":2,"answer":"WISDOM","direction":"across","row":4,"col":6,"clue":"What we can ask God for when we need help making choices","reference":"James 1:5"},
-    {"number":3,"answer":"STRENGTH","direction":"down","row":4,"col":8,"clue":"What God gives to those who are tired and weak","reference":"Isaiah 40:29"},
-    {"number":4,"answer":"SHEPHERD","direction":"across","row":7,"col":3,"clue":"Name Jesus gave himself, as the one who cares for his sheep","reference":"John 10:11"},
-    {"number":5,"answer":"REFUGE","direction":"across","row":9,"col":4,"clue":"A safe place to run to, the way God is for us","reference":"Psalm 46:1"},
-    {"number":6,"answer":"LIGHT","direction":"across","row":11,"col":5,"clue":"Jesus said he is the light of the world","reference":"John 8:12"}
+    {"number":1,"answer":"TRUTH","direction":"down","row":3,"col":4,"clue":"Jesus said he is the way, the truth, and the life","reference":"John 14:6","verses":[{"reference":"John 14:6","verses":[{"number":6,"text":"Jesus replied, “I am the way, and the truth, and the life. No one comes to the Father except through me."}]}]},
+    {"number":2,"answer":"WISDOM","direction":"across","row":4,"col":6,"clue":"What we can ask God for when we need help making choices","reference":"James 1:5","verses":[{"reference":"James 1:5","verses":[{"number":5,"text":"But if anyone is deficient in wisdom, he should ask God, who gives to all generously and without reprimand, and it will be given to him."}]}]},
+    {"number":3,"answer":"STRENGTH","direction":"down","row":4,"col":8,"clue":"What God gives to those who are tired and weak","reference":"Isaiah 40:29","verses":[{"reference":"Isaiah 40:29","verses":[{"number":29,"text":"He gives strength to those who are tired; to the ones who lack power, he gives renewed energy."}]}]},
+    {"number":4,"answer":"SHEPHERD","direction":"across","row":7,"col":3,"clue":"Name Jesus gave himself, as the one who cares for his sheep","reference":"John 10:11","verses":[{"reference":"John 10:11","verses":[{"number":11,"text":"“I am the good shepherd. The good shepherd lays down his life for the sheep."}]}]},
+    {"number":5,"answer":"REFUGE","direction":"across","row":9,"col":4,"clue":"A safe place to run to, the way God is for us","reference":"Psalm 46:1","verses":[{"reference":"Psalm 46:1","verses":[{"number":1,"text":"For the music director, by the Korahites; according to the alamoth style; a song. God is our strong refuge; he is truly our helper in times of trouble."}]}]},
+    {"number":6,"answer":"LIGHT","direction":"across","row":11,"col":5,"clue":"Jesus said he is the light of the world","reference":"John 8:12","verses":[{"reference":"John 8:12","verses":[{"number":12,"text":"Then Jesus spoke out again, “I am the light of the world! The one who follows me will never walk in darkness but will have the light of life.”"}]}]}
   ],
   "letterBank": ["S","Z","T","Y","O","G","S","R","U","U","E","B","D","U","J","T","T","V","S","X","N","I","R","E","Y","Z","W","H","T","G","U","M","Y","U","L","R","C","H","Z","P","E","F","R","Q","D","K","U","H","Z","M","O","L","O","M","F","A","T","D","R","Q","I","I","E","I","H","T"]
 }

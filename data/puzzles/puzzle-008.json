@@ -21,13 +21,13 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"GOSHEN","direction":"down","row":3,"col":6,"clue":"Land in Egypt where Jacob's family settled","reference":"Genesis 47:27"},
-    {"number":2,"answer":"CARMEL","direction":"down","row":4,"col":9,"clue":"Mountain where Elijah had a contest with the prophets of Baal","reference":"1 Kings 18:19-20"},
-    {"number":3,"answer":"OLIVES","direction":"across","row":5,"col":1,"clue":"Hill near Jerusalem where Jesus went to pray","reference":"Luke 22:39"},
-    {"number":4,"answer":"ARARAT","direction":"across","row":6,"col":8,"clue":"Mountain where Noah's boat came to rest","reference":"Genesis 8:4"},
-    {"number":5,"answer":"NINEVEH","direction":"across","row":8,"col":4,"clue":"City where Jonah was sent to preach","reference":"Jonah 1:2"},
-    {"number":6,"answer":"EDEN","direction":"down","row":8,"col":7,"clue":"Garden where the first people lived","reference":"Genesis 2:8"},
-    {"number":7,"answer":"ZION","direction":"across","row":11,"col":4,"clue":"Hill in Jerusalem, also called the city of David","reference":"2 Samuel 5:7"}
+    {"number":1,"answer":"GOSHEN","direction":"down","row":3,"col":6,"clue":"Land in Egypt where Jacob's family settled","reference":"Genesis 47:27","verses":[{"reference":"Genesis 47:27","verses":[{"number":27,"text":"Israel settled in the land of Egypt, in the land of Goshen, and they owned land there. They were fruitful and increased rapidly in number."}]}]},
+    {"number":2,"answer":"CARMEL","direction":"down","row":4,"col":9,"clue":"Mountain where Elijah had a contest with the prophets of Baal","reference":"1 Kings 18:19-20","verses":[{"reference":"1 Kings 18:19-20","verses":[{"number":19,"text":"Now send out messengers and assemble all Israel before me at Mount Carmel, as well as the 450 prophets of Baal and 400 prophets of Asherah whom Jezebel supports.”"},{"number":20,"text":"Ahab sent messengers to all the Israelites and had the prophets assemble at Mount Carmel."}]}]},
+    {"number":3,"answer":"OLIVES","direction":"across","row":5,"col":1,"clue":"Hill near Jerusalem where Jesus went to pray","reference":"Luke 22:39","verses":[{"reference":"Luke 22:39","verses":[{"number":39,"text":"Then Jesus went out and made his way, as he customarily did, to the Mount of Olives, and the disciples followed him."}]}]},
+    {"number":4,"answer":"ARARAT","direction":"across","row":6,"col":8,"clue":"Mountain where Noah's boat came to rest","reference":"Genesis 8:4","verses":[{"reference":"Genesis 8:4","verses":[{"number":4,"text":"On the seventeenth day of the seventh month, the ark came to rest on one of the mountains of Ararat."}]}]},
+    {"number":5,"answer":"NINEVEH","direction":"across","row":8,"col":4,"clue":"City where Jonah was sent to preach","reference":"Jonah 1:2","verses":[{"reference":"Jonah 1:2","verses":[{"number":2,"text":"“Go immediately to Nineveh, that large capital city, and announce judgment against its people because their wickedness has come to my attention.”"}]}]},
+    {"number":6,"answer":"EDEN","direction":"down","row":8,"col":7,"clue":"Garden where the first people lived","reference":"Genesis 2:8","verses":[{"reference":"Genesis 2:8","verses":[{"number":8,"text":"The Lord God planted an orchard in the east, in Eden; and there he placed the man he had formed."}]}]},
+    {"number":7,"answer":"ZION","direction":"across","row":11,"col":4,"clue":"Hill in Jerusalem, also called the city of David","reference":"2 Samuel 5:7","verses":[{"reference":"2 Samuel 5:7","verses":[{"number":7,"text":"But David captured the fortress of Zion (that is, the City of David)."}]}]}
   ],
   "letterBank": ["E","H","M","V","Q","L","N","R","F","O","S","E","I","K","L","T","M","E","M","U","H","W","O","N","D","J","O","A","C","I","E","C","M","W","X","A","V","R","C","H","Z","D","R","I","C","U","E","H","A","A","D","T","Q","B","E","D","K","O","Z","H","W","W","N","I","G","A"]
 }

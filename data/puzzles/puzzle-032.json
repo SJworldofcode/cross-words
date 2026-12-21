@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"DOOR","direction":"down","row":3,"col":10,"clue":"Jesus said he is the ___ for the sheep","reference":"John 10:7-9"},
-    {"number":2,"answer":"VINE","direction":"down","row":4,"col":3,"clue":"Jesus said he is this, and we are the branches","reference":"John 15:5"},
-    {"number":3,"answer":"LIFE","direction":"down","row":5,"col":5,"clue":"Jesus came so we could have this, to the full","reference":"John 10:10"},
-    {"number":4,"answer":"NEIGHBOR","direction":"across","row":6,"col":3,"clue":"Someone we are told to love as much as we love ourselves","reference":"Luke 10:27"},
-    {"number":5,"answer":"BREAD","direction":"down","row":6,"col":8,"clue":"Jesus said he is the bread of life","reference":"John 6:35"},
-    {"number":6,"answer":"SALT","direction":"across","row":9,"col":7,"clue":"Jesus said his followers are like this for the world","reference":"Matthew 5:13"}
+    {"number":1,"answer":"DOOR","direction":"down","row":3,"col":10,"clue":"Jesus said he is the ___ for the sheep","reference":"John 10:7-9","verses":[{"reference":"John 10:7-9","verses":[{"number":7,"text":"So Jesus said again, “I tell you the solemn truth, I am the door for the sheep."},{"number":8,"text":"All who came before me were thieves and robbers, but the sheep did not listen to them."},{"number":9,"text":"I am the door. If anyone enters through me, he will be saved, and will come in and go out, and find pasture."}]}]},
+    {"number":2,"answer":"VINE","direction":"down","row":4,"col":3,"clue":"Jesus said he is this, and we are the branches","reference":"John 15:5","verses":[{"reference":"John 15:5","verses":[{"number":5,"text":"“I am the vine; you are the branches. The one who remains in me—and I in him—bears much fruit because apart from me you can accomplish nothing."}]}]},
+    {"number":3,"answer":"LIFE","direction":"down","row":5,"col":5,"clue":"Jesus came so we could have this, to the full","reference":"John 10:10","verses":[{"reference":"John 10:10","verses":[{"number":10,"text":"The thief comes only to steal and kill and destroy; I have come so that they may have life, and may have it abundantly."}]}]},
+    {"number":4,"answer":"NEIGHBOR","direction":"across","row":6,"col":3,"clue":"Someone we are told to love as much as we love ourselves","reference":"Luke 10:27","verses":[{"reference":"Luke 10:27","verses":[{"number":27,"text":"The expert answered, “<b>Love</b> <b>the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind</b>, and <b>love your neighbor as yourself</b>.”"}]}]},
+    {"number":5,"answer":"BREAD","direction":"down","row":6,"col":8,"clue":"Jesus said he is the bread of life","reference":"John 6:35","verses":[{"reference":"John 6:35","verses":[{"number":35,"text":"Jesus said to them, “I am the bread of life. The one who comes to me will never go hungry, and the one who believes in me will never be thirsty."}]}]},
+    {"number":6,"answer":"SALT","direction":"across","row":9,"col":7,"clue":"Jesus said his followers are like this for the world","reference":"Matthew 5:13","verses":[{"reference":"Matthew 5:13","verses":[{"number":13,"text":"“You are the salt of the earth. But if salt loses its flavor, how can it be made salty again? It is no longer good for anything except to be thrown out and trampled on by people!"}]}]}
   ],
   "letterBank": ["A","O","N","I","B","T","O","B","W","Q","C","W","J","R","J","G","L","L","S","E","D","P","U","D","N","P","B","Q","D","V","R","Z","E","G","F","W","V","E","O","H","D","I","E","A","R","O","G","V"]
 }

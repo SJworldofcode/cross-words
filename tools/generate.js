@@ -12,6 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const { buildPuzzle } = require('./lib/layout');
 const { validatePuzzle } = require('./lib/validate');
+const { attachVerses, loadCache, saveCache } = require('./lib/verses');
 
 const SOURCE_DIR = path.join(__dirname, 'source');
 const PUZZLE_DIR = path.join(__dirname, '..', 'data', 'puzzles');
@@ -59,7 +60,7 @@ function renderText(p) {
   return out.join('\n') + '\n';
 }
 
-function main() {
+async function main() {
   fs.mkdirSync(PUZZLE_DIR, { recursive: true });
   fs.mkdirSync(TEXT_DIR, { recursive: true });
 
@@ -70,6 +71,7 @@ function main() {
 
   let failures = 0;
   const built = [];   // entries for index.json
+  const verseCache = loadCache();   // NET verse text already downloaded
   for (const file of files) {
     const source = JSON.parse(fs.readFileSync(path.join(SOURCE_DIR, file), 'utf8'));
 
@@ -78,6 +80,15 @@ function main() {
       puzzle = buildPuzzle(source);
     } catch (err) {
       console.error(`FAILED ${file}: ${err.message}`);
+      failures++;
+      continue;
+    }
+
+    // Look up the NET verse text for each clue's reference.
+    try {
+      await attachVerses(puzzle, verseCache);
+    } catch (err) {
+      console.error(`FAILED ${file} (verse text): ${err.message}`);
       failures++;
       continue;
     }
@@ -101,6 +112,8 @@ function main() {
   built.sort((a, b) => a.id.localeCompare(b.id));
   fs.writeFileSync(path.join(PUZZLE_DIR, 'index.json'), JSON.stringify(built, null, 2) + '\n');
 
+  saveCache(verseCache);   // keep any verses downloaded this run, even if a puzzle failed
+
   if (failures) {
     console.error(`${failures} puzzle(s) failed. See messages above.`);
     process.exit(1);
@@ -108,4 +121,7 @@ function main() {
   console.log(`OK: ${files.length} puzzle(s) built and validated.`);
 }
 
-main();
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

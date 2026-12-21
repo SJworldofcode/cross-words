@@ -25,6 +25,7 @@
         <div class="clue-text">
           <p id="current-clue" class="current-clue" aria-live="polite"></p>
           <p id="current-ref" class="current-ref"></p>
+          <button id="show-verse" class="verse-btn" type="button" hidden>Show verse</button>
         </div>
         <button id="next-clue" class="step" type="button" aria-label="Next clue">&#9654;</button>
       </div>
@@ -38,6 +39,16 @@
     </section>
 
   </main>
+
+  <!-- Verse popup. Opened by the "Show verse" button. -->
+  <dialog id="verse-dialog" class="verse-dialog" aria-labelledby="verse-title">
+    <h2 id="verse-title"></h2>
+    <div id="verse-body"></div>
+    <p class="credit">Scripture quoted from the NET Bible® copyright ©1996-2019 by Biblical Studies Press, L.L.C. netbible.com. All rights reserved.</p>
+    <form method="dialog">
+      <button class="verse-close" type="submit">Close</button>
+    </form>
+  </dialog>
 
   <!-- Hidden text box. It gets focus so phones and tablets show their keyboard. -->
   <input id="key-catcher" class="key-catcher" type="text" aria-label="Type a letter"

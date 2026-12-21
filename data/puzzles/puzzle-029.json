@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"HOLY","direction":"down","row":2,"col":10,"clue":"Set apart for God, the way God is","reference":"1 Peter 1:16"},
-    {"number":2,"answer":"OBEY","direction":"across","row":5,"col":7,"clue":"Doing what God asks because we love him","reference":"John 14:15"},
-    {"number":3,"answer":"BLESS","direction":"down","row":5,"col":8,"clue":"Wish good things for someone, the way the Lord blesses his people","reference":"Numbers 6:24-26"},
-    {"number":4,"answer":"SING","direction":"across","row":8,"col":8,"clue":"Make a happy song of praise to the Lord","reference":"Psalm 96:1"},
-    {"number":5,"answer":"THANKS","direction":"across","row":9,"col":3,"clue":"Telling God we are grateful, even for small things","reference":"1 Thessalonians 5:18"},
-    {"number":6,"answer":"ASK","direction":"down","row":9,"col":5,"clue":"Ask God for what you need, and he listens","reference":"Matthew 7:7"}
+    {"number":1,"answer":"HOLY","direction":"down","row":2,"col":10,"clue":"Set apart for God, the way God is","reference":"1 Peter 1:16","verses":[{"reference":"1 Peter 1:16","verses":[{"number":16,"text":"for it is written, “<b>You shall be holy, because I am holy</b>.”"}]}]},
+    {"number":2,"answer":"OBEY","direction":"across","row":5,"col":7,"clue":"Doing what God asks because we love him","reference":"John 14:15","verses":[{"reference":"John 14:15","verses":[{"number":15,"text":"“If you love me, you will obey my commandments."}]}]},
+    {"number":3,"answer":"BLESS","direction":"down","row":5,"col":8,"clue":"Wish good things for someone, the way the Lord blesses his people","reference":"Numbers 6:24-26","verses":[{"reference":"Numbers 6:24-26","verses":[{"number":24,"text":"“‘“The Lord bless you and protect you;"},{"number":25,"text":"The Lord make his face to shine upon you, and be gracious to you;"},{"number":26,"text":"The Lord lift up his countenance upon you and give you peace.”’”"}]}]},
+    {"number":4,"answer":"SING","direction":"across","row":8,"col":8,"clue":"Make a happy song of praise to the Lord","reference":"Psalm 96:1","verses":[{"reference":"Psalm 96:1","verses":[{"number":1,"text":"Sing to the Lord a new song. Sing to the Lord, all the earth."}]}]},
+    {"number":5,"answer":"THANKS","direction":"across","row":9,"col":3,"clue":"Telling God we are grateful, even for small things","reference":"1 Thessalonians 5:18","verses":[{"reference":"1 Thessalonians 5:18","verses":[{"number":18,"text":"in everything give thanks. For this is God’s will for you in Christ Jesus."}]}]},
+    {"number":6,"answer":"ASK","direction":"down","row":9,"col":5,"clue":"Ask God for what you need, and he listens","reference":"Matthew 7:7","verses":[{"reference":"Matthew 7:7","verses":[{"number":7,"text":"“Ask and it will be given to you; seek and you will find; knock and the door will be opened for you."}]}]}
   ],
   "letterBank": ["P","X","S","V","H","N","N","T","K","F","Y","I","S","W","X","G","J","H","E","O","C","O","K","B","K","Z","S","E","M","F","V","T","L","B","A","U","L","Q","N","Y","J","J"]
 }

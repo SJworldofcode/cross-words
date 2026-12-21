@@ -21,12 +21,12 @@
     ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
   ],
   "words": [
-    {"number":1,"answer":"MALTA","direction":"across","row":3,"col":6,"clue":"Island where Paul was shipwrecked and the people were kind to him","reference":"Acts 28:1-2"},
-    {"number":2,"answer":"TARSUS","direction":"down","row":3,"col":9,"clue":"Paul's hometown","reference":"Acts 21:39"},
-    {"number":3,"answer":"TROAS","direction":"down","row":5,"col":7,"clue":"Port city where Paul saw a vision of a man calling for help","reference":"Acts 16:8-9"},
-    {"number":4,"answer":"CYPRUS","direction":"across","row":6,"col":4,"clue":"Island where Barnabas and Paul first travelled to preach","reference":"Acts 13:4"},
-    {"number":4,"answer":"CRETE","direction":"down","row":6,"col":4,"clue":"Island where Paul left Titus to help the church","reference":"Titus 1:5"},
-    {"number":5,"answer":"BEREA","direction":"across","row":8,"col":3,"clue":"City whose people checked Paul's teaching in the Scriptures every day","reference":"Acts 17:11"}
+    {"number":1,"answer":"MALTA","direction":"across","row":3,"col":6,"clue":"Island where Paul was shipwrecked and the people were kind to him","reference":"Acts 28:1-2","verses":[{"reference":"Acts 28:1-2","verses":[{"number":1,"text":"After we had safely reached shore, we learned that the island was called Malta."},{"number":2,"text":"The local inhabitants showed us extraordinary kindness, for they built a fire and welcomed us all because it had started to rain and was cold."}]}]},
+    {"number":2,"answer":"TARSUS","direction":"down","row":3,"col":9,"clue":"Paul's hometown","reference":"Acts 21:39","verses":[{"reference":"Acts 21:39","verses":[{"number":39,"text":"Paul answered, “I am a Jew from Tarsus in Cilicia, a citizen of an important city. Please allow me to speak to the people.”"}]}]},
+    {"number":3,"answer":"TROAS","direction":"down","row":5,"col":7,"clue":"Port city where Paul saw a vision of a man calling for help","reference":"Acts 16:8-9","verses":[{"reference":"Acts 16:8-9","verses":[{"number":8,"text":"so they passed through Mysia and went down to Troas."},{"number":9,"text":"A vision appeared to Paul during the night: A Macedonian man was standing there urging him, “Come over to Macedonia and help us!”"}]}]},
+    {"number":4,"answer":"CYPRUS","direction":"across","row":6,"col":4,"clue":"Island where Barnabas and Paul first travelled to preach","reference":"Acts 13:4","verses":[{"reference":"Acts 13:4","verses":[{"number":4,"text":"So Barnabas and Saul, sent out by the Holy Spirit, went down to Seleucia, and from there they sailed to Cyprus."}]}]},
+    {"number":4,"answer":"CRETE","direction":"down","row":6,"col":4,"clue":"Island where Paul left Titus to help the church","reference":"Titus 1:5","verses":[{"reference":"Titus 1:5","verses":[{"number":5,"text":"The reason I left you in Crete was to set in order the remaining matters and to appoint elders in every town, as I directed you."}]}]},
+    {"number":5,"answer":"BEREA","direction":"across","row":8,"col":3,"clue":"City whose people checked Paul's teaching in the Scriptures every day","reference":"Acts 17:11","verses":[{"reference":"Acts 17:11","verses":[{"number":11,"text":"These Jews were more open-minded than those in Thessalonica, for they eagerly received the message, examining the scriptures carefully every day to see if these things were so."}]}]}
   ],
   "letterBank": ["N","T","S","V","R","I","M","Z","P","A","Y","L","R","B","Z","T","L","E","U","V","I","U","Q","C","X","A","H","Q","I","I","E","S","T","X","X","O","I","S","E","A","U","R","B","D","R","R","X","I","A","A","A","P"]
 }

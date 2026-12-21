@@ -112,6 +112,61 @@ body {
   color: #56617a;
 }
 
+/* "Show verse" button under the reference */
+.verse-btn {
+  margin-top: 8px;
+  min-height: 44px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--accent);
+  background: #ffffff;
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.verse-btn:hover { background: #eaf2fd; }
+.verse-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Verse popup */
+.verse-dialog {
+  width: min(92vw, 560px);
+  max-height: 85vh;
+  padding: 18px 20px;
+  color: var(--ink);
+  background: #ffffff;
+  border: 3px solid var(--accent);
+  border-radius: 14px;
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+.verse-dialog::backdrop { background: rgba(29, 42, 68, 0.55); }
+.verse-dialog h2 { margin: 0 0 10px; color: var(--accent); font-size: 1.5rem; }
+.passage-ref { margin: 12px 0 4px; font-weight: bold; color: #56617a; }
+.verse { margin: 0 0 6px; }
+.verse-number { font-weight: bold; color: var(--accent); margin-right: 2px; }
+
+.credit { margin: 14px 0 10px; font-size: 0.8rem; color: #56617a; }
+
+.verse-close {
+  min-height: 44px;
+  padding: 8px 20px;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.verse-close:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
 .step {
   flex: 0 0 52px;
   min-height: 52px;
