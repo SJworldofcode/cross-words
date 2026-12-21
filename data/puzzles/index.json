@@ -63,5 +63,55 @@
     "id": "puzzle-013",
     "title": "Big Ideas 2",
     "theme": "themes"
+  },
+  {
+    "id": "puzzle-014",
+    "title": "Friends and Followers",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-015",
+    "title": "Places of Jesus",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-016",
+    "title": "Words of Hope",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-017",
+    "title": "Early Church",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-018",
+    "title": "Bible Towns",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-019",
+    "title": "Jesus' Stories",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-020",
+    "title": "Brave Leaders",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-021",
+    "title": "Cities of Good News",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-022",
+    "title": "Names of God",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-023",
+    "title": "Friends and Family of Moses and Jesus",
+    "theme": "characters"
   }
 ]

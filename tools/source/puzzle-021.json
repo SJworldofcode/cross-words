@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-021",
+  "title": "Cities of Good News",
+  "theme": "locations",
+  "words": [
+    { "answer": "NAIN", "clue": "Town where Jesus brought a widow's son back to life", "reference": "Luke 7:11-15" },
+    { "answer": "JOPPA", "clue": "Seaport where Peter helped a woman named Dorcas come back to life", "reference": "Acts 9:36-41" },
+    { "answer": "LYSTRA", "clue": "Town where Paul healed a man who could not walk", "reference": "Acts 14:8-10" },
+    { "answer": "PHILIPPI", "clue": "Roman city where Lydia became a believer", "reference": "Acts 16:12-14" },
+    { "answer": "THESSALONICA", "clue": "City where Paul taught in the synagogue", "reference": "Acts 17:1-2" },
+    { "answer": "SHECHEM", "clue": "Place where God promised Abraham a land for his family", "reference": "Genesis 12:6-7" }
+  ]
+}

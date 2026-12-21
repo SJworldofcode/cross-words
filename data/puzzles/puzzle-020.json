@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-020",
+  "title": "Brave Leaders",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","N","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","E","Z","R","A","#","#","#","#","#"],
+    ["#","#","#","#","#","#","H","#","#","B","#","#","#","#","#"],
+    ["#","#","M","O","R","D","E","C","A","I","#","#","J","#","#"],
+    ["#","#","#","#","#","#","M","#","#","G","#","#","O","#","#"],
+    ["#","#","#","#","#","#","I","#","R","A","H","A","B","#","#"],
+    ["#","#","#","#","#","#","A","#","#","I","#","#","#","#","#"],
+    ["#","#","#","#","#","#","H","#","#","L","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"NEHEMIAH","direction":"down","row":3,"col":6,"clue":"Leader who rebuilt the walls of Jerusalem","reference":"Nehemiah 2:17-18"},
+    {"number":2,"answer":"EZRA","direction":"across","row":4,"col":6,"clue":"Teacher who read God's law aloud to the people","reference":"Nehemiah 8:1-3"},
+    {"number":3,"answer":"ABIGAIL","direction":"down","row":4,"col":9,"clue":"Wise woman who stopped David from doing something wrong","reference":"1 Samuel 25:32-33"},
+    {"number":4,"answer":"MORDECAI","direction":"across","row":6,"col":2,"clue":"Esther's cousin who encouraged her to speak up for her people","reference":"Esther 4:13-14"},
+    {"number":5,"answer":"JOB","direction":"down","row":6,"col":12,"clue":"Man who kept trusting God even after losing almost everything","reference":"Job 1:20-22"},
+    {"number":6,"answer":"RAHAB","direction":"across","row":8,"col":8,"clue":"Woman in Jericho who hid two spies","reference":"Joshua 2:1-6"}
+  ],
+  "letterBank": ["A","J","R","P","Z","W","J","R","M","V","U","H","D","H","P","J","C","B","M","W","G","Q","I","J","A","C","N","O","G","W","O","L","D","V","B","U","A","Q","N","R","R","G","A","B","Z","M","H","B","P","A","D","E","D","A","I","O","E","I"]
+}

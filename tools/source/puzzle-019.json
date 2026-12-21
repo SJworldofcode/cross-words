@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-019",
+  "title": "Jesus' Stories",
+  "theme": "themes",
+  "words": [
+    { "answer": "SOWER", "clue": "Farmer in a story whose seed fell on different kinds of ground", "reference": "Matthew 13:3-8" },
+    { "answer": "TALENTS", "clue": "Coins a master gave to his servants to look after", "reference": "Matthew 25:14-15" },
+    { "answer": "PRODIGAL", "clue": "Son who left home and then came back to his father", "reference": "Luke 15:11-24" },
+    { "answer": "TREASURE", "clue": "Something hidden in a field that a man sold everything to buy", "reference": "Matthew 13:44" },
+    { "answer": "PEARL", "clue": "Something of great value that a merchant found", "reference": "Matthew 13:45-46" },
+    { "answer": "MUSTARD", "clue": "Tiny seed that grows into a large plant", "reference": "Matthew 13:31-32" }
+  ]
+}

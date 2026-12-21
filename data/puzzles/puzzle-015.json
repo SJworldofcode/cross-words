@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-015",
+  "title": "Places of Jesus",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","B","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","E","#","#","#","#","#"],
+    ["#","#","#","T","#","#","#","P","A","T","M","O","S","#","#"],
+    ["#","#","#","Y","#","#","#","#","#","H","#","#","#","#","#"],
+    ["#","#","#","R","#","#","#","#","#","S","#","#","#","#","#"],
+    ["#","#","G","E","T","H","S","E","M","A","N","E","#","#","#"],
+    ["#","#","#","#","#","#","I","#","#","I","#","M","#","#","#"],
+    ["#","#","#","#","#","#","D","#","#","D","#","M","#","#","#"],
+    ["#","#","G","O","L","G","O","T","H","A","#","A","#","#","#"],
+    ["#","#","#","#","#","#","N","#","#","#","#","U","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","S","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"BETHSAIDA","direction":"down","row":2,"col":9,"clue":"Town by the lake where Jesus healed a blind man","reference":"Mark 8:22-25"},
+    {"number":2,"answer":"TYRE","direction":"down","row":4,"col":3,"clue":"Coastal city that Jesus visited","reference":"Mark 7:24"},
+    {"number":3,"answer":"PATMOS","direction":"across","row":4,"col":7,"clue":"Island where John was sent and saw visions","reference":"Revelation 1:9"},
+    {"number":4,"answer":"GETHSEMANE","direction":"across","row":7,"col":2,"clue":"Garden where Jesus prayed before he was arrested","reference":"Matthew 26:36"},
+    {"number":5,"answer":"SIDON","direction":"down","row":7,"col":6,"clue":"Coastal city near Tyre","reference":"Mark 7:31"},
+    {"number":6,"answer":"EMMAUS","direction":"down","row":7,"col":11,"clue":"Village where two friends walked with Jesus without knowing it was him","reference":"Luke 24:13-16"},
+    {"number":7,"answer":"GOLGOTHA","direction":"across","row":10,"col":2,"clue":"Hill outside Jerusalem where Jesus was crucified","reference":"John 19:17"}
+  ],
+  "letterBank": ["C","K","E","V","E","A","Z","G","X","Y","W","T","I","J","R","M","W","T","L","G","A","Y","D","V","E","N","F","E","W","N","O","G","E","T","S","M","I","H","U","R","M","M","D","V","S","G","S","M","O","T","M","B","E","H","M","J","F","O","M","U","V","K","E","H","Y","P","A","O","G","E","A","B","M","C","A","M","N","X","H","Y","S","I"]
+}

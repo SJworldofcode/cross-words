@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-017",
+  "title": "Early Church",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","T","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","S","I","L","A","S","#","#","#","#","#"],
+    ["#","#","#","#","#","#","T","#","Q","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","U","#","U","#","#","#","#","#","#"],
+    ["#","#","#","P","R","I","S","C","I","L","L","A","#","#","#"],
+    ["#","#","#","H","#","#","#","#","L","#","#","#","#","#","#"],
+    ["#","#","#","O","#","#","#","P","A","U","L","#","#","#","#"],
+    ["#","#","#","E","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","B","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","E","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"TITUS","direction":"down","row":2,"col":6,"clue":"Helper Paul sent to care for the church on the island of Crete","reference":"Titus 1:4-5"},
+    {"number":2,"answer":"SILAS","direction":"across","row":3,"col":5,"clue":"Companion of Paul who sang in prison at night","reference":"Acts 16:25"},
+    {"number":3,"answer":"AQUILA","direction":"down","row":3,"col":8,"clue":"Tent maker who worked alongside his wife Priscilla","reference":"Acts 18:2-3"},
+    {"number":4,"answer":"PRISCILLA","direction":"across","row":6,"col":3,"clue":"Wife of Aquila who helped teach a man named Apollos","reference":"Acts 18:26"},
+    {"number":4,"answer":"PHOEBE","direction":"down","row":6,"col":3,"clue":"Helper in the church at Cenchrea who carried Paul's letter","reference":"Romans 16:1-2"},
+    {"number":5,"answer":"PAUL","direction":"across","row":8,"col":7,"clue":"Former enemy of Christians who became a missionary and wrote letters","reference":"Acts 9:15"}
+  ],
+  "letterBank": ["E","N","C","Y","A","L","L","D","T","W","I","A","V","C","T","L","A","P","B","R","S","R","A","W","H","P","U","I","W","I","T","L","H","V","V","Q","Y","Q","L","U","O","Q","L","T","F","S","S","E","U","J","U","P","W","O","I","Y","J","T"]
+}

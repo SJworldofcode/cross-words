@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-017",
+  "title": "Early Church",
+  "theme": "characters",
+  "words": [
+    { "answer": "PAUL", "clue": "Former enemy of Christians who became a missionary and wrote letters", "reference": "Acts 9:15" },
+    { "answer": "SILAS", "clue": "Companion of Paul who sang in prison at night", "reference": "Acts 16:25" },
+    { "answer": "AQUILA", "clue": "Tent maker who worked alongside his wife Priscilla", "reference": "Acts 18:2-3" },
+    { "answer": "PRISCILLA", "clue": "Wife of Aquila who helped teach a man named Apollos", "reference": "Acts 18:26" },
+    { "answer": "TITUS", "clue": "Helper Paul sent to care for the church on the island of Crete", "reference": "Titus 1:4-5" },
+    { "answer": "PHOEBE", "clue": "Helper in the church at Cenchrea who carried Paul's letter", "reference": "Romans 16:1-2" }
+  ]
+}

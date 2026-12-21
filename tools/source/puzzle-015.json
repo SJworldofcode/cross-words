@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-015",
+  "title": "Places of Jesus",
+  "theme": "locations",
+  "words": [
+    { "answer": "BETHSAIDA", "clue": "Town by the lake where Jesus healed a blind man", "reference": "Mark 8:22-25" },
+    { "answer": "TYRE", "clue": "Coastal city that Jesus visited", "reference": "Mark 7:24" },
+    { "answer": "SIDON", "clue": "Coastal city near Tyre", "reference": "Mark 7:31" },
+    { "answer": "EMMAUS", "clue": "Village where two friends walked with Jesus without knowing it was him", "reference": "Luke 24:13-16" },
+    { "answer": "GETHSEMANE", "clue": "Garden where Jesus prayed before he was arrested", "reference": "Matthew 26:36" },
+    { "answer": "GOLGOTHA", "clue": "Hill outside Jerusalem where Jesus was crucified", "reference": "John 19:17" },
+    { "answer": "PATMOS", "clue": "Island where John was sent and saw visions", "reference": "Revelation 1:9" }
+  ]
+}

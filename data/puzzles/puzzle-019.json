@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-019",
+  "title": "Jesus' Stories",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","M","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","U","#","#","P","#","#","#","#"],
+    ["#","#","#","#","#","#","#","S","O","W","E","R","#","#","#"],
+    ["#","#","#","#","#","P","#","T","#","#","A","#","#","#","#"],
+    ["#","#","#","#","T","R","E","A","S","U","R","E","#","#","#"],
+    ["#","#","#","#","#","O","#","R","#","#","L","#","#","#","#"],
+    ["#","#","#","#","#","D","#","D","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","I","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","G","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","A","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","T","A","L","E","N","T","S","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"MUSTARD","direction":"down","row":2,"col":7,"clue":"Tiny seed that grows into a large plant","reference":"Matthew 13:31-32"},
+    {"number":2,"answer":"PEARL","direction":"down","row":3,"col":10,"clue":"Something of great value that a merchant found","reference":"Matthew 13:45-46"},
+    {"number":3,"answer":"SOWER","direction":"across","row":4,"col":7,"clue":"Farmer in a story whose seed fell on different kinds of ground","reference":"Matthew 13:3-8"},
+    {"number":4,"answer":"PRODIGAL","direction":"down","row":5,"col":5,"clue":"Son who left home and then came back to his father","reference":"Luke 15:11-24"},
+    {"number":5,"answer":"TREASURE","direction":"across","row":6,"col":4,"clue":"Something hidden in a field that a man sold everything to buy","reference":"Matthew 13:44"},
+    {"number":6,"answer":"TALENTS","direction":"across","row":12,"col":3,"clue":"Coins a master gave to his servants to look after","reference":"Matthew 25:14-15"}
+  ],
+  "letterBank": ["W","P","V","S","B","M","O","Q","M","O","T","S","P","E","O","G","P","N","E","A","T","B","R","T","J","D","W","R","O","G","T","L","U","V","I","N","U","A","S","E","L","R","N","E","P","D","W","E","A","W","R","E","R","A","L","N","O","M","C","D","P","S","H","H","U","J","D","V"]
+}

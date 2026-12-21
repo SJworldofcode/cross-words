@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-023",
+  "title": "Friends and Family of Moses and Jesus",
+  "theme": "characters",
+  "words": [
+    { "answer": "AARON", "clue": "Moses' brother who became the first high priest", "reference": "Exodus 28:1" },
+    { "answer": "MIRIAM", "clue": "Sister of Moses who sang and danced after the Red Sea crossing", "reference": "Exodus 15:20-21" },
+    { "answer": "JAIRUS", "clue": "Synagogue leader whose daughter Jesus made well", "reference": "Mark 5:22-24" },
+    { "answer": "MARK", "clue": "Helper of Paul and Barnabas who later wrote one of the Gospels", "reference": "Acts 15:37-39" },
+    { "answer": "JOHN", "clue": "Disciple whom Jesus loved", "reference": "John 13:23" },
+    { "answer": "BARTIMAEUS", "clue": "Blind beggar whom Jesus healed beside the road", "reference": "Mark 10:46-52" }
+  ]
+}

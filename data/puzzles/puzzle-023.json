@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-023",
+  "title": "Friends and Family of Moses and Jesus",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","M","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","I","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","R","#","J","#","#","#","#","#"],
+    ["#","#","#","B","A","R","T","I","M","A","E","U","S","#","#"],
+    ["#","#","#","#","A","#","#","A","#","I","#","#","#","#","#"],
+    ["#","#","#","#","R","#","#","M","A","R","K","#","#","#","#"],
+    ["#","#","#","#","O","#","#","#","#","U","#","#","#","#","#"],
+    ["#","J","O","H","N","#","#","#","#","S","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"MIRIAM","direction":"down","row":3,"col":7,"clue":"Sister of Moses who sang and danced after the Red Sea crossing","reference":"Exodus 15:20-21"},
+    {"number":2,"answer":"JAIRUS","direction":"down","row":5,"col":9,"clue":"Synagogue leader whose daughter Jesus made well","reference":"Mark 5:22-24"},
+    {"number":3,"answer":"BARTIMAEUS","direction":"across","row":6,"col":3,"clue":"Blind beggar whom Jesus healed beside the road","reference":"Mark 10:46-52"},
+    {"number":4,"answer":"AARON","direction":"down","row":6,"col":4,"clue":"Moses' brother who became the first high priest","reference":"Exodus 28:1"},
+    {"number":5,"answer":"MARK","direction":"across","row":8,"col":7,"clue":"Helper of Paul and Barnabas who later wrote one of the Gospels","reference":"Acts 15:37-39"},
+    {"number":6,"answer":"JOHN","direction":"across","row":10,"col":1,"clue":"Disciple whom Jesus loved","reference":"John 13:23"}
+  ],
+  "letterBank": ["X","H","S","K","H","S","T","U","J","V","M","V","A","R","T","D","A","H","R","M","S","G","M","A","T","N","X","T","B","I","O","J","Q","U","X","P","W","V","K","Z","I","R","J","R","P","O","I","A","U","W","A","B","O","P","U","A","A","E"]
+}

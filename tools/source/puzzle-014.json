@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-014",
+  "title": "Friends and Followers",
+  "theme": "characters",
+  "words": [
+    { "answer": "ZACCHAEUS", "clue": "Short tax collector who climbed a tree to see Jesus", "reference": "Luke 19:2-4" },
+    { "answer": "ELIZABETH", "clue": "Mother of John the Baptist, who had a baby when she was old", "reference": "Luke 1:13, 57" },
+    { "answer": "ANNA", "clue": "Old prophetess who thanked God when she saw baby Jesus", "reference": "Luke 2:36-38" },
+    { "answer": "NICODEMUS", "clue": "Leader who visited Jesus at night to ask questions", "reference": "John 3:1-2" },
+    { "answer": "PHILIP", "clue": "Disciple who brought his friend Nathanael to meet Jesus", "reference": "John 1:45-46" },
+    { "answer": "LYDIA", "clue": "Woman who sold purple cloth and became a believer", "reference": "Acts 16:14-15" },
+    { "answer": "BARNABAS", "clue": "Encourager who travelled with Paul", "reference": "Acts 11:22-24" }
+  ]
+}

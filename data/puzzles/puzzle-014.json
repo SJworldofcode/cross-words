@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-014",
+  "title": "Friends and Followers",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","A","N","N","A","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","I","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","C","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","E","#","O","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","L","Y","D","I","A","#","#","#"],
+    ["#","#","#","#","#","#","#","I","#","E","#","#","#","#","#"],
+    ["#","#","#","B","#","#","#","Z","#","M","#","#","#","#","#"],
+    ["#","#","Z","A","C","C","H","A","E","U","S","#","#","#","#"],
+    ["#","#","#","R","#","#","#","B","#","S","#","#","#","#","#"],
+    ["#","#","#","N","#","#","#","E","#","#","#","#","#","#","#"],
+    ["#","#","#","A","#","#","#","T","#","#","#","#","#","#","#"],
+    ["#","#","#","B","#","#","P","H","I","L","I","P","#","#","#"],
+    ["#","#","#","A","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","S","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"ANNA","direction":"across","row":0,"col":7,"clue":"Old prophetess who thanked God when she saw baby Jesus","reference":"Luke 2:36-38"},
+    {"number":2,"answer":"NICODEMUS","direction":"down","row":0,"col":9,"clue":"Leader who visited Jesus at night to ask questions","reference":"John 3:1-2"},
+    {"number":3,"answer":"ELIZABETH","direction":"down","row":3,"col":7,"clue":"Mother of John the Baptist, who had a baby when she was old","reference":"Luke 1:13, 57"},
+    {"number":4,"answer":"LYDIA","direction":"across","row":4,"col":7,"clue":"Woman who sold purple cloth and became a believer","reference":"Acts 16:14-15"},
+    {"number":5,"answer":"BARNABAS","direction":"down","row":6,"col":3,"clue":"Encourager who travelled with Paul","reference":"Acts 11:22-24"},
+    {"number":6,"answer":"ZACCHAEUS","direction":"across","row":7,"col":2,"clue":"Short tax collector who climbed a tree to see Jesus","reference":"Luke 19:2-4"},
+    {"number":7,"answer":"PHILIP","direction":"across","row":11,"col":6,"clue":"Disciple who brought his friend Nathanael to meet Jesus","reference":"John 1:45-46"}
+  ],
+  "letterBank": ["A","L","N","H","F","G","Z","A","W","P","J","P","E","N","B","T","I","N","D","R","L","O","A","D","U","H","I","H","Y","C","G","T","K","S","V","N","C","P","L","M","S","S","D","O","C","I","L","A","U","A","B","P","N","T","L","C","Y","B","G","Y","T","E","S","E","I","A","N","K","E","I","A","H","A","T","Z","B","N","P","T","F","D","Y","F","I","S","F"]
+}

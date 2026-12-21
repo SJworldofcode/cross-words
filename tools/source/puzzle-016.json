@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-016",
+  "title": "Words of Hope",
+  "theme": "themes",
+  "words": [
+    { "answer": "SHEPHERD", "clue": "Name Jesus gave himself, as the one who cares for his sheep", "reference": "John 10:11" },
+    { "answer": "REFUGE", "clue": "A safe place to run to, the way God is for us", "reference": "Psalm 46:1" },
+    { "answer": "LIGHT", "clue": "Jesus said he is the light of the world", "reference": "John 8:12" },
+    { "answer": "TRUTH", "clue": "Jesus said he is the way, the truth, and the life", "reference": "John 14:6" },
+    { "answer": "WISDOM", "clue": "What we can ask God for when we need help making choices", "reference": "James 1:5" },
+    { "answer": "STRENGTH", "clue": "What God gives to those who are tired and weak", "reference": "Isaiah 40:29" }
+  ]
+}

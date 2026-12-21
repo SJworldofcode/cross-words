@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-022",
+  "title": "Names of God",
+  "theme": "themes",
+  "words": [
+    { "answer": "ALMIGHTY", "clue": "A name meaning God is all-powerful", "reference": "Genesis 17:1" },
+    { "answer": "SAVIOR", "clue": "A name for Jesus, meaning someone who rescues us", "reference": "Luke 2:11" },
+    { "answer": "EMMANUEL", "clue": "A name meaning 'God with us'", "reference": "Matthew 1:23" },
+    { "answer": "REDEEMER", "clue": "Someone who buys back and rescues", "reference": "Job 19:25" },
+    { "answer": "CREATOR", "clue": "The one who made everything", "reference": "Isaiah 40:28" },
+    { "answer": "FATHER", "clue": "How Jesus taught us to begin our prayers", "reference": "Matthew 6:9" }
+  ]
+}
