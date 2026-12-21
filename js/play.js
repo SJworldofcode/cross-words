@@ -106,7 +106,9 @@
 
   function buildBoard() {
     const { rows, cols } = puzzle.size;
-    els.grid.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+    // minmax(0, 1fr) keeps every square the same size, even when a letter is placed.
+    els.grid.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+    els.grid.style.gridTemplateRows = `repeat(${rows}, minmax(0, 1fr))`;
 
     // Find which squares show a number (the start of a word).
     const numberAt = {};
