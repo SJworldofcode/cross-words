@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-030",
+  "title": "Women of Faith",
+  "theme": "characters",
+  "words": [
+    { "answer": "NAOMI", "clue": "Ruth's mother-in-law who loved and cared for her", "reference": "Ruth 1:16-17" },
+    { "answer": "LOIS", "clue": "Grandmother who taught faith to her grandson Timothy", "reference": "2 Timothy 1:5" },
+    { "answer": "EUNICE", "clue": "Mother of Timothy who taught him the Scriptures", "reference": "2 Timothy 1:5" },
+    { "answer": "JOCHEBED", "clue": "Mother of Moses who hid him in a basket by the river", "reference": "Exodus 2:1-3" },
+    { "answer": "MAGDALENE", "clue": "Woman whom Jesus healed, and who followed him", "reference": "Luke 8:2" },
+    { "answer": "DORCAS", "clue": "Woman in Joppa known for sewing clothes for the poor", "reference": "Acts 9:36-39" }
+  ]
+}

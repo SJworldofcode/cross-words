@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-030",
+  "title": "Women of Faith",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","N","#","J","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","A","#","O","#","#","#","#"],
+    ["#","#","#","#","#","#","#","D","O","R","C","A","S","#","#"],
+    ["#","#","#","#","#","#","#","#","M","#","H","#","#","#","#"],
+    ["#","#","#","#","#","E","U","N","I","C","E","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","B","#","#","#","#"],
+    ["#","#","M","A","G","D","A","L","E","N","E","#","#","#","#"],
+    ["#","#","#","#","#","#","#","O","#","#","D","#","#","#","#"],
+    ["#","#","#","#","#","#","#","I","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","S","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"NAOMI","direction":"down","row":2,"col":8,"clue":"Ruth's mother-in-law who loved and cared for her","reference":"Ruth 1:16-17"},
+    {"number":2,"answer":"JOCHEBED","direction":"down","row":2,"col":10,"clue":"Mother of Moses who hid him in a basket by the river","reference":"Exodus 2:1-3"},
+    {"number":3,"answer":"DORCAS","direction":"across","row":4,"col":7,"clue":"Woman in Joppa known for sewing clothes for the poor","reference":"Acts 9:36-39"},
+    {"number":4,"answer":"EUNICE","direction":"across","row":6,"col":5,"clue":"Mother of Timothy who taught him the Scriptures","reference":"2 Timothy 1:5"},
+    {"number":5,"answer":"MAGDALENE","direction":"across","row":8,"col":2,"clue":"Woman whom Jesus healed, and who followed him","reference":"Luke 8:2"},
+    {"number":6,"answer":"LOIS","direction":"down","row":8,"col":7,"clue":"Grandmother who taught faith to her grandson Timothy","reference":"2 Timothy 1:5"}
+  ],
+  "letterBank": ["S","T","Q","J","E","O","I","Q","C","I","Y","V","V","U","R","H","E","Z","Y","O","D","J","A","M","N","M","E","B","A","C","O","G","L","D","N","L","U","R","W","N","D","P","T","F","S","W","Y","A","H","P","W","D","I","T","C","J","V","W","C","O","N","A","E","A"]
+}

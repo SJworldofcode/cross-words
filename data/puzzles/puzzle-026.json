@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-026",
+  "title": "God's Promises",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","E","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","T","#","#","#","#","#"],
+    ["#","#","#","#","F","#","#","#","#","E","#","#","#","#","#"],
+    ["A","N","C","H","O","R","#","#","#","R","#","#","#","#","#"],
+    ["#","#","O","#","R","#","#","#","#","N","#","#","#","#","#"],
+    ["#","#","M","#","G","#","#","#","#","A","N","G","E","L","#"],
+    ["#","#","F","A","I","T","H","F","U","L","#","#","#","#","#"],
+    ["#","#","O","#","V","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","R","#","E","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","T","#","N","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"ETERNAL","direction":"down","row":2,"col":9,"clue":"Lasting forever, like the life God gives to those who believe","reference":"John 3:16"},
+    {"number":2,"answer":"FORGIVEN","direction":"down","row":4,"col":4,"clue":"Having our wrongs wiped away by God","reference":"1 John 1:9"},
+    {"number":3,"answer":"ANCHOR","direction":"across","row":5,"col":0,"clue":"Hope is like this for our souls, keeping us steady","reference":"Hebrews 6:19"},
+    {"number":4,"answer":"COMFORT","direction":"down","row":5,"col":2,"clue":"What God gives us when we are sad or hurting","reference":"2 Corinthians 1:3-4"},
+    {"number":5,"answer":"ANGEL","direction":"across","row":7,"col":9,"clue":"Heavenly messenger who helps and guards God's people","reference":"Psalm 91:11"},
+    {"number":6,"answer":"FAITHFUL","direction":"across","row":8,"col":2,"clue":"Always true and keeping every promise, like God","reference":"1 Corinthians 1:9"}
+  ],
+  "letterBank": ["E","U","H","E","L","V","R","I","K","E","V","I","V","R","A","M","O","E","X","J","N","T","G","Y","D","N","P","F","J","C","R","O","K","B","L","H","T","Q","N","C","B","F","S","H","I","N","N","F","E","A","X","K","G","T","A","Y","L","W","V","Q","W","Q","W","O","R","F","X","A","C","G"]
+}

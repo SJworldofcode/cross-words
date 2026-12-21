@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-025",
+  "title": "Wilderness Journey",
+  "theme": "locations",
+  "words": [
+    { "answer": "MARAH", "clue": "Bitter water that God made sweet for the thirsty people", "reference": "Exodus 15:23-25" },
+    { "answer": "REDSEA", "clue": "Sea God's people walked through on dry ground", "reference": "Exodus 14:21-22" },
+    { "answer": "MOAB", "clue": "Country where Naomi and her family lived for a time", "reference": "Ruth 1:1-2" },
+    { "answer": "CANAAN", "clue": "The land God promised to Abraham's family", "reference": "Genesis 12:5-7" },
+    { "answer": "NEBO", "clue": "Mountain where Moses saw the Promised Land from far away", "reference": "Deuteronomy 34:1-4" },
+    { "answer": "GILEAD", "clue": "Region known for its healing balm", "reference": "Jeremiah 8:22" }
+  ]
+}

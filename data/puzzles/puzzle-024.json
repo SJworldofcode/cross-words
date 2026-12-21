@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-024",
+  "title": "Gospel Helpers",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","C","#","#","#"],
+    ["#","#","#","#","S","I","M","O","N","#","#","O","#","#","#"],
+    ["#","#","#","#","#","#","A","#","#","#","#","R","#","#","#"],
+    ["#","#","#","#","#","S","T","E","P","H","E","N","#","#","#"],
+    ["#","#","#","#","J","#","T","#","#","#","#","E","#","#","#"],
+    ["#","#","#","N","A","T","H","A","N","A","E","L","#","#","#"],
+    ["#","#","#","#","M","#","E","#","#","#","#","I","#","#","#"],
+    ["#","#","#","#","E","#","W","#","#","#","#","U","#","#","#"],
+    ["#","#","#","#","S","#","#","#","#","#","#","S","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"CORNELIUS","direction":"down","row":3,"col":11,"clue":"Roman officer who prayed to God and heard from an angel","reference":"Acts 10:1-4"},
+    {"number":2,"answer":"SIMON","direction":"across","row":4,"col":4,"clue":"Man from Cyrene who carried Jesus' cross","reference":"Mark 15:21"},
+    {"number":3,"answer":"MATTHEW","direction":"down","row":4,"col":6,"clue":"Tax collector whom Jesus called to follow him","reference":"Matthew 9:9"},
+    {"number":4,"answer":"STEPHEN","direction":"across","row":6,"col":5,"clue":"Early follower who prayed for the people who hurt him","reference":"Acts 7:59-60"},
+    {"number":5,"answer":"JAMES","direction":"down","row":7,"col":4,"clue":"Fisherman disciple and brother of John","reference":"Mark 1:19-20"},
+    {"number":6,"answer":"NATHANAEL","direction":"across","row":8,"col":3,"clue":"Friend of Philip whom Jesus called an honest man","reference":"John 1:47"}
+  ],
+  "letterBank": ["E","R","E","H","T","A","A","A","T","N","H","E","A","T","M","I","H","M","E","J","N","M","S","O","M","P","D","Z","Z","F","M","P","B","Y","N","A","O","A","U","V","I","T","Z","E","Y","P","I","S","R","K","S","R","N","A","T","W","O","U","P","L","P","W","J","S","C","J","P","E","L","W","X","K"]
+}

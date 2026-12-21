@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-032",
+  "title": "Jesus Said",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","D","#","#","#","#"],
+    ["#","#","#","V","#","#","#","#","#","#","O","#","#","#","#"],
+    ["#","#","#","I","#","L","#","#","#","#","O","#","#","#","#"],
+    ["#","#","#","N","E","I","G","H","B","O","R","#","#","#","#"],
+    ["#","#","#","E","#","F","#","#","R","#","#","#","#","#","#"],
+    ["#","#","#","#","#","E","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","S","A","L","T","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","D","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"DOOR","direction":"down","row":3,"col":10,"clue":"Jesus said he is the ___ for the sheep","reference":"John 10:7-9"},
+    {"number":2,"answer":"VINE","direction":"down","row":4,"col":3,"clue":"Jesus said he is this, and we are the branches","reference":"John 15:5"},
+    {"number":3,"answer":"LIFE","direction":"down","row":5,"col":5,"clue":"Jesus came so we could have this, to the full","reference":"John 10:10"},
+    {"number":4,"answer":"NEIGHBOR","direction":"across","row":6,"col":3,"clue":"Someone we are told to love as much as we love ourselves","reference":"Luke 10:27"},
+    {"number":5,"answer":"BREAD","direction":"down","row":6,"col":8,"clue":"Jesus said he is the bread of life","reference":"John 6:35"},
+    {"number":6,"answer":"SALT","direction":"across","row":9,"col":7,"clue":"Jesus said his followers are like this for the world","reference":"Matthew 5:13"}
+  ],
+  "letterBank": ["A","O","N","I","B","T","O","B","W","Q","C","W","J","R","J","G","L","L","S","E","D","P","U","D","N","P","B","Q","D","V","R","Z","E","G","F","W","V","E","O","H","D","I","E","A","R","O","G","V"]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-033",
+  "title": "Early Families",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","E","V","E","#","#","#"],
+    ["#","#","A","#","#","#","#","#","#","#","#","N","#","#","#"],
+    ["#","#","D","#","L","#","#","#","#","#","#","O","#","#","#"],
+    ["#","#","A","#","O","#","#","#","S","#","#","C","#","#","#"],
+    ["#","#","M","E","T","H","U","S","E","L","A","H","#","#","#"],
+    ["#","#","#","L","#","#","#","#","T","#","#","#","#","#","#"],
+    ["#","#","#","I","#","#","#","#","H","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"EVE","direction":"across","row":4,"col":9,"clue":"The first woman, and Adam's wife","reference":"Genesis 3:20"},
+    {"number":2,"answer":"ENOCH","direction":"down","row":4,"col":11,"clue":"Man who walked with God, and God took him to heaven","reference":"Genesis 5:24"},
+    {"number":3,"answer":"ADAM","direction":"down","row":5,"col":2,"clue":"The first man God made","reference":"Genesis 2:7"},
+    {"number":4,"answer":"LOT","direction":"down","row":6,"col":4,"clue":"Abraham's nephew who went with him to a new land","reference":"Genesis 12:4-5"},
+    {"number":5,"answer":"SETH","direction":"down","row":7,"col":8,"clue":"Son born to Adam and Eve after Abel","reference":"Genesis 4:25"},
+    {"number":6,"answer":"METHUSELAH","direction":"across","row":8,"col":2,"clue":"Enoch's son, who lived a very long life","reference":"Genesis 5:21-27"},
+    {"number":7,"answer":"ELI","direction":"down","row":8,"col":3,"clue":"Priest who helped young Samuel learn to listen for God's voice","reference":"1 Samuel 3:1-9"}
+  ],
+  "letterBank": ["L","K","M","F","J","S","U","O","A","L","C","Q","C","G","S","A","I","U","H","J","Z","W","J","V","N","S","G","Y","P","E","N","T","A","E","K","C","I","U","H","O","H","E","E","S","I","O","L","D","T","J","H","D"]
+}

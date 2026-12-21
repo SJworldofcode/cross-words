@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-031",
+  "title": "Rivers of the Bible",
+  "theme": "locations",
+  "words": [
+    { "answer": "KISHON", "clue": "River that swept away the enemy army in a battle led by Barak", "reference": "Judges 4:14-15; 5:21" },
+    { "answer": "EUPHRATES", "clue": "One of the four rivers that flowed out of Eden", "reference": "Genesis 2:14" },
+    { "answer": "TIGRIS", "clue": "Another of the four rivers that flowed out of Eden", "reference": "Genesis 2:14" },
+    { "answer": "NILE", "clue": "Great river of Egypt", "reference": "Exodus 7:19-21" },
+    { "answer": "GIHON", "clue": "River that flowed around the land of Cush", "reference": "Genesis 2:13" },
+    { "answer": "PISHON", "clue": "River that flowed around the land of Havilah", "reference": "Genesis 2:11" }
+  ]
+}

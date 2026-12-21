@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-029",
+  "title": "Praise and Prayer",
+  "theme": "themes",
+  "words": [
+    { "answer": "THANKS", "clue": "Telling God we are grateful, even for small things", "reference": "1 Thessalonians 5:18" },
+    { "answer": "SING", "clue": "Make a happy song of praise to the Lord", "reference": "Psalm 96:1" },
+    { "answer": "OBEY", "clue": "Doing what God asks because we love him", "reference": "John 14:15" },
+    { "answer": "BLESS", "clue": "Wish good things for someone, the way the Lord blesses his people", "reference": "Numbers 6:24-26" },
+    { "answer": "HOLY", "clue": "Set apart for God, the way God is", "reference": "1 Peter 1:16" },
+    { "answer": "ASK", "clue": "Ask God for what you need, and he listens", "reference": "Matthew 7:7" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-024",
+  "title": "Gospel Helpers",
+  "theme": "characters",
+  "words": [
+    { "answer": "MATTHEW", "clue": "Tax collector whom Jesus called to follow him", "reference": "Matthew 9:9" },
+    { "answer": "JAMES", "clue": "Fisherman disciple and brother of John", "reference": "Mark 1:19-20" },
+    { "answer": "SIMON", "clue": "Man from Cyrene who carried Jesus' cross", "reference": "Mark 15:21" },
+    { "answer": "NATHANAEL", "clue": "Friend of Philip whom Jesus called an honest man", "reference": "John 1:47" },
+    { "answer": "CORNELIUS", "clue": "Roman officer who prayed to God and heard from an angel", "reference": "Acts 10:1-4" },
+    { "answer": "STEPHEN", "clue": "Early follower who prayed for the people who hurt him", "reference": "Acts 7:59-60" }
+  ]
+}

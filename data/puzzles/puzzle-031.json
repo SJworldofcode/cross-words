@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-031",
+  "title": "Rivers of the Bible",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","N","#","#","K","#","#","#","#","#","#","#","#"],
+    ["#","#","T","I","G","R","I","S","#","#","#","P","#","#","#"],
+    ["#","#","#","L","#","#","S","#","#","#","#","I","#","#","#"],
+    ["#","#","#","E","U","P","H","R","A","T","E","S","#","#","#"],
+    ["#","#","#","#","#","#","O","#","#","#","#","H","#","#","#"],
+    ["#","#","#","#","#","#","N","#","G","I","H","O","N","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","N","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"NILE","direction":"down","row":4,"col":3,"clue":"Great river of Egypt","reference":"Exodus 7:19-21"},
+    {"number":2,"answer":"KISHON","direction":"down","row":4,"col":6,"clue":"River that swept away the enemy army in a battle led by Barak","reference":"Judges 4:14-15; 5:21"},
+    {"number":3,"answer":"TIGRIS","direction":"across","row":5,"col":2,"clue":"Another of the four rivers that flowed out of Eden","reference":"Genesis 2:14"},
+    {"number":4,"answer":"PISHON","direction":"down","row":5,"col":11,"clue":"River that flowed around the land of Havilah","reference":"Genesis 2:11"},
+    {"number":5,"answer":"EUPHRATES","direction":"across","row":7,"col":3,"clue":"One of the four rivers that flowed out of Eden","reference":"Genesis 2:14"},
+    {"number":6,"answer":"GIHON","direction":"across","row":9,"col":8,"clue":"River that flowed around the land of Cush","reference":"Genesis 2:13"}
+  ],
+  "letterBank": ["I","S","B","Y","A","R","T","O","Z","H","O","N","P","N","F","U","N","E","G","R","P","E","K","L","K","C","W","T","N","O","H","W","S","W","I","M","O","P","N","R","M","A","I","I","A","X","T","T","Z","I","R","R","S","E","G","H","H","S","P","Y"]
+}

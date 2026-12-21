@@ -113,5 +113,55 @@
     "id": "puzzle-023",
     "title": "Friends and Family of Moses and Jesus",
     "theme": "characters"
+  },
+  {
+    "id": "puzzle-024",
+    "title": "Gospel Helpers",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-025",
+    "title": "Wilderness Journey",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-026",
+    "title": "God's Promises",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-027",
+    "title": "Prophets and Kings",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-028",
+    "title": "Journeys of Paul",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-029",
+    "title": "Praise and Prayer",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-030",
+    "title": "Women of Faith",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-031",
+    "title": "Rivers of the Bible",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-032",
+    "title": "Jesus Said",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-033",
+    "title": "Early Families",
+    "theme": "characters"
   }
 ]

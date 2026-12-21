@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-026",
+  "title": "God's Promises",
+  "theme": "themes",
+  "words": [
+    { "answer": "FAITHFUL", "clue": "Always true and keeping every promise, like God", "reference": "1 Corinthians 1:9" },
+    { "answer": "ETERNAL", "clue": "Lasting forever, like the life God gives to those who believe", "reference": "John 3:16" },
+    { "answer": "ANCHOR", "clue": "Hope is like this for our souls, keeping us steady", "reference": "Hebrews 6:19" },
+    { "answer": "FORGIVEN", "clue": "Having our wrongs wiped away by God", "reference": "1 John 1:9" },
+    { "answer": "COMFORT", "clue": "What God gives us when we are sad or hurting", "reference": "2 Corinthians 1:3-4" },
+    { "answer": "ANGEL", "clue": "Heavenly messenger who helps and guards God's people", "reference": "Psalm 91:11" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-028",
+  "title": "Journeys of Paul",
+  "theme": "locations",
+  "words": [
+    { "answer": "TARSUS", "clue": "Paul's hometown", "reference": "Acts 21:39" },
+    { "answer": "MALTA", "clue": "Island where Paul was shipwrecked and the people were kind to him", "reference": "Acts 28:1-2" },
+    { "answer": "CYPRUS", "clue": "Island where Barnabas and Paul first travelled to preach", "reference": "Acts 13:4" },
+    { "answer": "CRETE", "clue": "Island where Paul left Titus to help the church", "reference": "Titus 1:5" },
+    { "answer": "BEREA", "clue": "City whose people checked Paul's teaching in the Scriptures every day", "reference": "Acts 17:11" },
+    { "answer": "TROAS", "clue": "Port city where Paul saw a vision of a man calling for help", "reference": "Acts 16:8-9" }
+  ]
+}

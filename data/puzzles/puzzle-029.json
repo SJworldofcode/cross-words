@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-029",
+  "title": "Praise and Prayer",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","H","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","O","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","L","#","#","#","#"],
+    ["#","#","#","#","#","#","#","O","B","E","Y","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","L","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","S","I","N","G","#","#","#"],
+    ["#","#","#","T","H","A","N","K","S","#","#","#","#","#","#"],
+    ["#","#","#","#","#","S","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","K","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"HOLY","direction":"down","row":2,"col":10,"clue":"Set apart for God, the way God is","reference":"1 Peter 1:16"},
+    {"number":2,"answer":"OBEY","direction":"across","row":5,"col":7,"clue":"Doing what God asks because we love him","reference":"John 14:15"},
+    {"number":3,"answer":"BLESS","direction":"down","row":5,"col":8,"clue":"Wish good things for someone, the way the Lord blesses his people","reference":"Numbers 6:24-26"},
+    {"number":4,"answer":"SING","direction":"across","row":8,"col":8,"clue":"Make a happy song of praise to the Lord","reference":"Psalm 96:1"},
+    {"number":5,"answer":"THANKS","direction":"across","row":9,"col":3,"clue":"Telling God we are grateful, even for small things","reference":"1 Thessalonians 5:18"},
+    {"number":6,"answer":"ASK","direction":"down","row":9,"col":5,"clue":"Ask God for what you need, and he listens","reference":"Matthew 7:7"}
+  ],
+  "letterBank": ["P","X","S","V","H","N","N","T","K","F","Y","I","S","W","X","G","J","H","E","O","C","O","K","B","K","Z","S","E","M","F","V","T","L","B","A","U","L","Q","N","Y","J","J"]
+}

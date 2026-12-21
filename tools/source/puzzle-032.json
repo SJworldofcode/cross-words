@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-032",
+  "title": "Jesus Said",
+  "theme": "themes",
+  "words": [
+    { "answer": "NEIGHBOR", "clue": "Someone we are told to love as much as we love ourselves", "reference": "Luke 10:27" },
+    { "answer": "SALT", "clue": "Jesus said his followers are like this for the world", "reference": "Matthew 5:13" },
+    { "answer": "BREAD", "clue": "Jesus said he is the bread of life", "reference": "John 6:35" },
+    { "answer": "VINE", "clue": "Jesus said he is this, and we are the branches", "reference": "John 15:5" },
+    { "answer": "DOOR", "clue": "Jesus said he is the ___ for the sheep", "reference": "John 10:7-9" },
+    { "answer": "LIFE", "clue": "Jesus came so we could have this, to the full", "reference": "John 10:10" }
+  ]
+}

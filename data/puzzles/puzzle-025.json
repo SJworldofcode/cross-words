@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-025",
+  "title": "Wilderness Journey",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","R","#","#","#","#","#","#","#","#"],
+    ["#","#","#","G","I","L","E","A","D","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","D","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","S","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","M","#","E","#","#","#","#","#","#","#","#"],
+    ["#","#","#","C","A","N","A","A","N","#","#","#","#","#","#"],
+    ["#","#","#","#","R","#","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","A","#","#","#","B","#","#","#","#","#","#"],
+    ["#","#","#","#","H","#","#","M","O","A","B","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"REDSEA","direction":"down","row":3,"col":6,"clue":"Sea God's people walked through on dry ground","reference":"Exodus 14:21-22"},
+    {"number":2,"answer":"GILEAD","direction":"across","row":4,"col":3,"clue":"Region known for its healing balm","reference":"Jeremiah 8:22"},
+    {"number":3,"answer":"MARAH","direction":"down","row":7,"col":4,"clue":"Bitter water that God made sweet for the thirsty people","reference":"Exodus 15:23-25"},
+    {"number":4,"answer":"CANAAN","direction":"across","row":8,"col":3,"clue":"The land God promised to Abraham's family","reference":"Genesis 12:5-7"},
+    {"number":5,"answer":"NEBO","direction":"down","row":8,"col":8,"clue":"Mountain where Moses saw the Promised Land from far away","reference":"Deuteronomy 34:1-4"},
+    {"number":6,"answer":"MOAB","direction":"across","row":11,"col":7,"clue":"Country where Naomi and her family lived for a time","reference":"Ruth 1:1-2"}
+  ],
+  "letterBank": ["A","U","R","M","Y","R","C","J","O","M","H","N","Z","B","E","H","U","I","A","S","C","B","A","L","I","A","S","A","Z","U","G","E","Y","D","V","A","Z","N","K","I","M","A","X","E","Q","M","O","T","B","Y","D","O"]
+}
