@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-008",
+  "title": "Bible Landmarks",
+  "theme": "locations",
+  "words": [
+    { "answer": "ARARAT", "clue": "Mountain where Noah's boat came to rest", "reference": "Genesis 8:4" },
+    { "answer": "CARMEL", "clue": "Mountain where Elijah had a contest with the prophets of Baal", "reference": "1 Kings 18:19-20" },
+    { "answer": "ZION", "clue": "Hill in Jerusalem, also called the city of David", "reference": "2 Samuel 5:7" },
+    { "answer": "OLIVES", "clue": "Hill near Jerusalem where Jesus went to pray", "reference": "Luke 22:39" },
+    { "answer": "EDEN", "clue": "Garden where the first people lived", "reference": "Genesis 2:8" },
+    { "answer": "GOSHEN", "clue": "Land in Egypt where Jacob's family settled", "reference": "Genesis 47:27" },
+    { "answer": "NINEVEH", "clue": "City where Jonah was sent to preach", "reference": "Jonah 1:2" }
+  ]
+}

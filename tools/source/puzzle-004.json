@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-004",
+  "title": "Family Tree",
+  "theme": "characters",
+  "words": [
+    { "answer": "ABRAHAM", "clue": "Father of many nations, who left home when God called him", "reference": "Genesis 12:1-4" },
+    { "answer": "SARAH", "clue": "Abraham's wife who laughed when she heard she would have a baby", "reference": "Genesis 18:12" },
+    { "answer": "ISAAC", "clue": "Son born to Abraham and Sarah when they were old", "reference": "Genesis 21:1-3" },
+    { "answer": "JACOB", "clue": "Isaac's son who was given a new name, Israel", "reference": "Genesis 32:28" },
+    { "answer": "REBEKAH", "clue": "Isaac's wife who gave water to Abraham's servant and his camels", "reference": "Genesis 24:15-20" },
+    { "answer": "ESAU", "clue": "Jacob's twin brother, a skillful hunter", "reference": "Genesis 25:25-27" },
+    { "answer": "RACHEL", "clue": "Jacob's wife and the mother of Joseph", "reference": "Genesis 30:22-24" }
+  ]
+}

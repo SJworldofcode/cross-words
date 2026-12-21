@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-004",
+  "title": "Family Tree",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","R","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","J","A","C","O","B","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","E","S","A","U","#","#","#"],
+    ["#","#","#","#","#","#","#","#","K","#","#","#","#","#","#"],
+    ["#","#","#","#","S","#","#","#","A","#","#","#","#","#","#"],
+    ["#","#","#","#","A","B","R","A","H","A","M","#","#","#","#"],
+    ["#","#","#","#","R","#","A","#","#","#","#","#","#","#","#"],
+    ["#","#","I","S","A","A","C","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","H","#","H","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","E","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","L","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"REBEKAH","direction":"down","row":1,"col":8,"clue":"Isaac's wife who gave water to Abraham's servant and his camels","reference":"Genesis 24:15-20"},
+    {"number":2,"answer":"JACOB","direction":"across","row":3,"col":4,"clue":"Isaac's son who was given a new name, Israel","reference":"Genesis 32:28"},
+    {"number":3,"answer":"ESAU","direction":"across","row":4,"col":8,"clue":"Jacob's twin brother, a skillful hunter","reference":"Genesis 25:25-27"},
+    {"number":4,"answer":"SARAH","direction":"down","row":6,"col":4,"clue":"Abraham's wife who laughed when she heard she would have a baby","reference":"Genesis 18:12"},
+    {"number":5,"answer":"ABRAHAM","direction":"across","row":7,"col":4,"clue":"Father of many nations, who left home when God called him","reference":"Genesis 12:1-4"},
+    {"number":6,"answer":"RACHEL","direction":"down","row":7,"col":6,"clue":"Jacob's wife and the mother of Joseph","reference":"Genesis 30:22-24"},
+    {"number":7,"answer":"ISAAC","direction":"across","row":9,"col":2,"clue":"Son born to Abraham and Sarah when they were old","reference":"Genesis 21:1-3"}
+  ],
+  "letterBank": ["A","A","Z","R","P","A","H","H","F","A","Z","P","A","C","I","L","D","S","T","J","U","Q","L","K","A","B","E","D","G","J","M","Z","A","J","G","K","A","H","R","U","R","B","K","S","N","N","N","T","I","O","C","A","R","S","E","L","D","B","E","E","T","F","R","O"]
+}

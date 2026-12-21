@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-006",
+  "title": "Friends of Jesus",
+  "theme": "characters",
+  "words": [
+    { "answer": "PETER", "clue": "Disciple who walked on water toward Jesus", "reference": "Matthew 14:28-29" },
+    { "answer": "ANDREW", "clue": "Disciple who brought his brother to meet Jesus", "reference": "John 1:40-42" },
+    { "answer": "THOMAS", "clue": "Disciple who wanted to see Jesus' wounds before he believed", "reference": "John 20:24-28" },
+    { "answer": "MARTHA", "clue": "Busy hostess who welcomed Jesus into her home", "reference": "Luke 10:38-40" },
+    { "answer": "LAZARUS", "clue": "Friend of Jesus whom Jesus raised from the dead", "reference": "John 11:43-44" },
+    { "answer": "MARY", "clue": "Martha's sister who sat and listened to Jesus", "reference": "Luke 10:39" },
+    { "answer": "LUKE", "clue": "Doctor who wrote one Gospel and the book of Acts", "reference": "Colossians 4:14" }
+  ]
+}

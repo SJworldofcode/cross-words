@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-009",
+  "title": "Good Qualities",
+  "theme": "themes",
+  "words": [
+    { "answer": "KINDNESS", "clue": "Being gentle and caring toward others", "reference": "Galatians 5:22" },
+    { "answer": "PATIENCE", "clue": "Waiting calmly without getting upset", "reference": "Galatians 5:22" },
+    { "answer": "GENTLENESS", "clue": "Being soft and kind in how we treat people", "reference": "Galatians 5:23" },
+    { "answer": "GOODNESS", "clue": "Doing what is right and good", "reference": "Galatians 5:22" },
+    { "answer": "COURAGE", "clue": "Being brave, knowing God is with you", "reference": "Joshua 1:9" },
+    { "answer": "HUMILITY", "clue": "Being humble before God", "reference": "James 4:10" }
+  ]
+}

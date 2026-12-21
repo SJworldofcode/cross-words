@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-013",
+  "title": "Big Ideas 2",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","W","#","P","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","O","#","R","#","#","#","#","#","#"],
+    ["#","#","#","#","#","C","R","E","A","T","I","O","N","#","#"],
+    ["#","#","#","#","#","#","S","#","I","#","#","#","#","#","#"],
+    ["#","#","#","#","T","#","H","#","S","E","R","V","E","#","#"],
+    ["#","#","F","O","R","G","I","V","E","#","#","#","#","#","#"],
+    ["#","#","#","#","U","#","P","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","S","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","T","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"WORSHIP","direction":"down","row":3,"col":6,"clue":"Giving honor and love to God","reference":"John 4:23-24"},
+    {"number":2,"answer":"PRAISE","direction":"down","row":3,"col":8,"clue":"Telling God how great he is","reference":"Psalm 150:6"},
+    {"number":3,"answer":"CREATION","direction":"across","row":5,"col":5,"clue":"God made the world and everything in it","reference":"Genesis 1:1"},
+    {"number":4,"answer":"TRUST","direction":"down","row":7,"col":4,"clue":"Depending on God's care and not only on ourselves","reference":"Proverbs 3:5-6"},
+    {"number":5,"answer":"SERVE","direction":"across","row":7,"col":8,"clue":"Helping others out of love","reference":"Galatians 5:13"},
+    {"number":6,"answer":"FORGIVE","direction":"across","row":8,"col":2,"clue":"Letting go of a wrong someone did to you","reference":"Ephesians 4:32"}
+  ],
+  "letterBank": ["H","A","Y","T","T","O","H","V","E","I","L","B","N","E","L","V","R","C","O","D","S","I","D","E","S","U","N","T","L","P","I","S","I","K","T","T","D","M","E","R","L","B","H","E","O","A","G","U","X","W","C","O","F","I","R","R","I","R","C","E","A","B","P","F"]
+}

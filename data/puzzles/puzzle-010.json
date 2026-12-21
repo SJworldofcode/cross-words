@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-010",
+  "title": "Books of the Bible",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","P","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","R","#","#","P","#","#","#","#","#","#","#"],
+    ["#","#","E","X","O","D","U","S","#","M","#","#","G","#","#"],
+    ["#","#","#","#","V","#","#","A","#","A","#","#","E","#","#"],
+    ["#","#","#","R","E","V","E","L","A","T","I","O","N","#","#"],
+    ["#","#","#","#","R","#","#","M","#","T","#","#","E","#","#"],
+    ["#","#","#","#","B","#","#","S","#","H","#","#","S","#","#"],
+    ["#","A","C","T","S","#","#","#","#","E","#","#","I","#","#"],
+    ["#","#","#","#","#","#","#","#","#","W","#","#","S","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"PROVERBS","direction":"down","row":3,"col":4,"clue":"Book full of wise sayings","reference":"Proverbs 1:1-7"},
+    {"number":2,"answer":"PSALMS","direction":"down","row":4,"col":7,"clue":"Book full of songs and prayers to God","reference":"Psalms 1:1-2"},
+    {"number":3,"answer":"EXODUS","direction":"across","row":5,"col":2,"clue":"Book about Moses leading God's people out of Egypt","reference":"Exodus 1:1"},
+    {"number":4,"answer":"MATTHEW","direction":"down","row":5,"col":9,"clue":"First Gospel in the New Testament","reference":"Matthew 1:1"},
+    {"number":5,"answer":"GENESIS","direction":"down","row":5,"col":12,"clue":"First book of the Bible. It starts with 'In the beginning'","reference":"Genesis 1:1"},
+    {"number":6,"answer":"REVELATION","direction":"across","row":7,"col":3,"clue":"Last book of the Bible","reference":"Revelation 1:1"},
+    {"number":7,"answer":"ACTS","direction":"across","row":10,"col":1,"clue":"Book about the early church after Jesus went to heaven","reference":"Acts 1:8-9"}
+  ],
+  "letterBank": ["U","R","B","A","O","D","G","B","O","B","E","J","I","A","H","A","M","V","F","D","Z","E","V","V","O","G","Q","D","T","M","G","P","T","S","V","N","P","T","M","S","N","J","A","L","S","A","P","A","U","C","W","D","R","F","J","N","Q","T","D","E","G","S","E","W","I","I","S","W","E","M","U","L","U","R","P","E","W","L","R","P","X","C"]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-013",
+  "title": "Big Ideas 2",
+  "theme": "themes",
+  "words": [
+    { "answer": "TRUST", "clue": "Depending on God's care and not only on ourselves", "reference": "Proverbs 3:5-6" },
+    { "answer": "WORSHIP", "clue": "Giving honor and love to God", "reference": "John 4:23-24" },
+    { "answer": "PRAISE", "clue": "Telling God how great he is", "reference": "Psalm 150:6" },
+    { "answer": "SERVE", "clue": "Helping others out of love", "reference": "Galatians 5:13" },
+    { "answer": "FORGIVE", "clue": "Letting go of a wrong someone did to you", "reference": "Ephesians 4:32" },
+    { "answer": "CREATION", "clue": "God made the world and everything in it", "reference": "Genesis 1:1" }
+  ]
+}

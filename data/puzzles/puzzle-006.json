@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-006",
+  "title": "Friends of Jesus",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","P","#","#","#","#","#","#"],
+    ["#","#","#","#","#","L","U","K","E","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","T","#","#","#","#","#","#"],
+    ["#","#","#","#","#","M","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","L","A","Z","A","R","U","S","#","#","#","#"],
+    ["#","#","#","#","#","R","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","T","H","O","M","A","S","#","#","#","#"],
+    ["#","#","#","#","#","H","#","#","A","#","#","#","#","#","#"],
+    ["#","#","#","#","#","A","N","D","R","E","W","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","Y","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"PETER","direction":"down","row":2,"col":8,"clue":"Disciple who walked on water toward Jesus","reference":"Matthew 14:28-29"},
+    {"number":2,"answer":"LUKE","direction":"across","row":3,"col":5,"clue":"Doctor who wrote one Gospel and the book of Acts","reference":"Colossians 4:14"},
+    {"number":3,"answer":"MARTHA","direction":"down","row":5,"col":5,"clue":"Busy hostess who welcomed Jesus into her home","reference":"Luke 10:38-40"},
+    {"number":4,"answer":"LAZARUS","direction":"across","row":6,"col":4,"clue":"Friend of Jesus whom Jesus raised from the dead","reference":"John 11:43-44"},
+    {"number":5,"answer":"THOMAS","direction":"across","row":8,"col":5,"clue":"Disciple who wanted to see Jesus' wounds before he believed","reference":"John 20:24-28"},
+    {"number":6,"answer":"MARY","direction":"down","row":8,"col":8,"clue":"Martha's sister who sat and listened to Jesus","reference":"Luke 10:39"},
+    {"number":7,"answer":"ANDREW","direction":"across","row":10,"col":5,"clue":"Disciple who brought his brother to meet Jesus","reference":"John 1:40-42"}
+  ],
+  "letterBank": ["O","E","F","R","S","S","Y","L","B","A","C","T","M","L","N","R","L","U","A","K","A","R","I","Z","W","O","D","I","R","T","L","E","U","D","L","N","H","B","C","X","A","T","U","E","D","I","P","D","A","H","Y","E","K","A","H","B","E","M","M","L","A","T"]
+}

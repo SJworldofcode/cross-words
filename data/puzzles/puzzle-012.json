@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-012",
+  "title": "Bible Cities",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","E","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","P","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","H","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","E","#","#"],
+    ["#","#","#","#","#","D","A","M","A","S","C","U","S","#","#"],
+    ["#","#","#","#","#","#","#","#","N","#","#","#","U","#","#"],
+    ["#","#","#","#","#","#","#","A","T","H","E","N","S","#","#"],
+    ["#","#","#","#","#","#","#","#","I","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","R","O","M","E","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","C","#","#","#","#","#","#"],
+    ["#","#","C","O","R","I","N","T","H","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"EPHESUS","direction":"down","row":2,"col":12,"clue":"City where Paul taught for about two years","reference":"Acts 19:8-10"},
+    {"number":2,"answer":"DAMASCUS","direction":"across","row":6,"col":5,"clue":"City where Saul met Jesus on the road","reference":"Acts 9:3-6"},
+    {"number":3,"answer":"ANTIOCH","direction":"down","row":6,"col":8,"clue":"City where followers of Jesus were first called Christians","reference":"Acts 11:26"},
+    {"number":4,"answer":"ATHENS","direction":"across","row":8,"col":7,"clue":"City where Paul spoke about the true God at a hill called Mars Hill","reference":"Acts 17:16-22"},
+    {"number":5,"answer":"ROME","direction":"across","row":10,"col":7,"clue":"City where Paul was taken as a prisoner and preached","reference":"Acts 28:16"},
+    {"number":6,"answer":"CORINTH","direction":"across","row":12,"col":2,"clue":"City where Paul stayed and worked as a tent maker","reference":"Acts 18:1-3"}
+  ],
+  "letterBank": ["L","J","U","D","R","T","P","Z","S","T","E","J","A","H","I","E","N","H","E","M","C","O","H","T","C","M","S","S","Z","D","E","Z","N","D","W","Y","R","A","N","Q","S","U","G","O","U","A","H","P","P","I","E","T","F","C","M","U","N","H","O","S","A","A","D","R","I","E"]
+}

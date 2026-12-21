@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-007",
+  "title": "Jesus' Journeys",
+  "theme": "locations",
+  "words": [
+    { "answer": "GALILEE", "clue": "Region where Jesus began to preach", "reference": "Mark 1:14" },
+    { "answer": "JORDAN", "clue": "River where John baptized Jesus", "reference": "Matthew 3:13" },
+    { "answer": "CANA", "clue": "Village where Jesus turned water into wine", "reference": "John 2:1-11" },
+    { "answer": "BETHANY", "clue": "Village where Mary, Martha, and Lazarus lived", "reference": "John 11:1" },
+    { "answer": "CAPERNAUM", "clue": "Town by the lake where Jesus often taught", "reference": "Matthew 4:13" },
+    { "answer": "SAMARIA", "clue": "Region where Jesus talked with a woman at a well", "reference": "John 4:4-7" },
+    { "answer": "JUDEA", "clue": "Region in Israel where Bethlehem is found", "reference": "Matthew 2:1" }
+  ]
+}

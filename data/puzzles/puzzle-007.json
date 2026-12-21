@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-007",
+  "title": "Jesus' Journeys",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","S","#","#","#","#","#","#","#","#","#"],
+    ["#","J","O","R","D","A","N","#","#","#","#","#","#","#","#"],
+    ["#","U","#","#","#","M","#","#","#","#","B","#","#","#","#"],
+    ["#","D","#","#","G","A","L","I","L","E","E","#","#","#","#"],
+    ["#","E","#","#","#","R","#","#","#","#","T","#","#","#","#"],
+    ["#","A","#","#","#","I","#","#","#","#","H","#","#","#","#"],
+    ["#","#","#","#","C","A","P","E","R","N","A","U","M","#","#"],
+    ["#","#","#","#","A","#","#","#","#","#","N","#","#","#","#"],
+    ["#","#","#","#","N","#","#","#","#","#","Y","#","#","#","#"],
+    ["#","#","#","#","A","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"SAMARIA","direction":"down","row":2,"col":5,"clue":"Region where Jesus talked with a woman at a well","reference":"John 4:4-7"},
+    {"number":2,"answer":"JORDAN","direction":"across","row":3,"col":1,"clue":"River where John baptized Jesus","reference":"Matthew 3:13"},
+    {"number":2,"answer":"JUDEA","direction":"down","row":3,"col":1,"clue":"Region in Israel where Bethlehem is found","reference":"Matthew 2:1"},
+    {"number":3,"answer":"BETHANY","direction":"down","row":4,"col":10,"clue":"Village where Mary, Martha, and Lazarus lived","reference":"John 11:1"},
+    {"number":4,"answer":"GALILEE","direction":"across","row":5,"col":4,"clue":"Region where Jesus began to preach","reference":"Mark 1:14"},
+    {"number":5,"answer":"CAPERNAUM","direction":"across","row":8,"col":4,"clue":"Town by the lake where Jesus often taught","reference":"Matthew 4:13"},
+    {"number":5,"answer":"CANA","direction":"down","row":8,"col":4,"clue":"Village where Jesus turned water into wine","reference":"John 2:1-11"}
+  ],
+  "letterBank": ["H","A","Q","P","O","V","Z","U","G","U","N","A","A","A","H","R","E","A","I","O","R","P","L","G","E","M","R","N","L","L","D","R","B","M","O","J","E","N","S","B","G","W","D","D","U","M","G","T","Z","H","Y","P","A","G","Q","K","A","S","N","L","C","E","C","A","E","B","B","M","I","R","V","T","Z","E","A","M"]
+}

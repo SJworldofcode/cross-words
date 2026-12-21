@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-005",
+  "title": "Kings and Leaders",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","E","S","T","H","E","R","#","#","#","#","#"],
+    ["#","#","#","#","#","O","#","#","L","#","#","J","#","#","#"],
+    ["#","#","S","A","U","L","#","G","I","D","E","O","N","#","#"],
+    ["#","#","#","#","#","O","#","#","J","#","#","S","#","#","#"],
+    ["#","#","#","#","#","M","#","#","A","#","#","H","#","#","#"],
+    ["#","#","D","E","B","O","R","A","H","#","#","U","#","#","#"],
+    ["#","#","#","#","#","N","#","#","#","#","#","A","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"ESTHER","direction":"across","row":4,"col":4,"clue":"Queen who was brave and helped save her people","reference":"Esther 4:14-16"},
+    {"number":2,"answer":"SOLOMON","direction":"down","row":4,"col":5,"clue":"King who asked God for wisdom","reference":"1 Kings 3:9"},
+    {"number":3,"answer":"ELIJAH","direction":"down","row":4,"col":8,"clue":"Prophet who was taken up to heaven in a whirlwind","reference":"2 Kings 2:11"},
+    {"number":4,"answer":"JOSHUA","direction":"down","row":5,"col":11,"clue":"Moses' helper who led Israel into the Promised Land","reference":"Joshua 1:1-2"},
+    {"number":5,"answer":"SAUL","direction":"across","row":6,"col":2,"clue":"The first king of Israel","reference":"1 Samuel 10:1"},
+    {"number":6,"answer":"GIDEON","direction":"across","row":6,"col":7,"clue":"Leader who used only 300 men to defeat a big enemy army","reference":"Judges 7:7"},
+    {"number":7,"answer":"DEBORAH","direction":"across","row":9,"col":2,"clue":"Woman who was a prophetess and judge of Israel","reference":"Judges 4:4"}
+  ],
+  "letterBank": ["O","T","M","J","X","K","E","A","A","F","H","O","F","S","G","S","R","D","M","I","J","S","L","I","W","N","N","H","E","O","B","A","M","B","R","A","H","D","C","N","L","H","E","I","T","H","P","P","R","L","U","C","S","X","T","O","O","J","J","G","E","V","S","U","E","N","H","L","W","A"]
+}

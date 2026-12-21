@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-010",
+  "title": "Books of the Bible",
+  "theme": "themes",
+  "words": [
+    { "answer": "GENESIS", "clue": "First book of the Bible. It starts with 'In the beginning'", "reference": "Genesis 1:1" },
+    { "answer": "EXODUS", "clue": "Book about Moses leading God's people out of Egypt", "reference": "Exodus 1:1" },
+    { "answer": "PSALMS", "clue": "Book full of songs and prayers to God", "reference": "Psalms 1:1-2" },
+    { "answer": "PROVERBS", "clue": "Book full of wise sayings", "reference": "Proverbs 1:1-7" },
+    { "answer": "ACTS", "clue": "Book about the early church after Jesus went to heaven", "reference": "Acts 1:8-9" },
+    { "answer": "MATTHEW", "clue": "First Gospel in the New Testament", "reference": "Matthew 1:1" },
+    { "answer": "REVELATION", "clue": "Last book of the Bible", "reference": "Revelation 1:1" }
+  ]
+}

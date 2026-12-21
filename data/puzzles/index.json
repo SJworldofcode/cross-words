@@ -13,5 +13,55 @@
     "id": "puzzle-003",
     "title": "Big Ideas",
     "theme": "themes"
+  },
+  {
+    "id": "puzzle-004",
+    "title": "Family Tree",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-005",
+    "title": "Kings and Leaders",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-006",
+    "title": "Friends of Jesus",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-007",
+    "title": "Jesus' Journeys",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-008",
+    "title": "Bible Landmarks",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-009",
+    "title": "Good Qualities",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-010",
+    "title": "Books of the Bible",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-011",
+    "title": "Heroes of Faith",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-012",
+    "title": "Bible Cities",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-013",
+    "title": "Big Ideas 2",
+    "theme": "themes"
   }
 ]

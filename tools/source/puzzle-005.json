@@ -1,0 +1,14 @@
+{
+  "id": "puzzle-005",
+  "title": "Kings and Leaders",
+  "theme": "characters",
+  "words": [
+    { "answer": "SAUL", "clue": "The first king of Israel", "reference": "1 Samuel 10:1" },
+    { "answer": "SOLOMON", "clue": "King who asked God for wisdom", "reference": "1 Kings 3:9" },
+    { "answer": "ELIJAH", "clue": "Prophet who was taken up to heaven in a whirlwind", "reference": "2 Kings 2:11" },
+    { "answer": "ESTHER", "clue": "Queen who was brave and helped save her people", "reference": "Esther 4:14-16" },
+    { "answer": "GIDEON", "clue": "Leader who used only 300 men to defeat a big enemy army", "reference": "Judges 7:7" },
+    { "answer": "JOSHUA", "clue": "Moses' helper who led Israel into the Promised Land", "reference": "Joshua 1:1-2" },
+    { "answer": "DEBORAH", "clue": "Woman who was a prophetess and judge of Israel", "reference": "Judges 4:4" }
+  ]
+}

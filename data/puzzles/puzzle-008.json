@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-008",
+  "title": "Bible Landmarks",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","G","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","O","#","#","C","#","#","#","#","#"],
+    ["#","O","L","I","V","E","S","#","#","A","#","#","#","#","#"],
+    ["#","#","#","#","#","#","H","#","A","R","A","R","A","T","#"],
+    ["#","#","#","#","#","#","E","#","#","M","#","#","#","#","#"],
+    ["#","#","#","#","N","I","N","E","V","E","H","#","#","#","#"],
+    ["#","#","#","#","#","#","#","D","#","L","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","E","#","#","#","#","#","#","#"],
+    ["#","#","#","#","Z","I","O","N","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"GOSHEN","direction":"down","row":3,"col":6,"clue":"Land in Egypt where Jacob's family settled","reference":"Genesis 47:27"},
+    {"number":2,"answer":"CARMEL","direction":"down","row":4,"col":9,"clue":"Mountain where Elijah had a contest with the prophets of Baal","reference":"1 Kings 18:19-20"},
+    {"number":3,"answer":"OLIVES","direction":"across","row":5,"col":1,"clue":"Hill near Jerusalem where Jesus went to pray","reference":"Luke 22:39"},
+    {"number":4,"answer":"ARARAT","direction":"across","row":6,"col":8,"clue":"Mountain where Noah's boat came to rest","reference":"Genesis 8:4"},
+    {"number":5,"answer":"NINEVEH","direction":"across","row":8,"col":4,"clue":"City where Jonah was sent to preach","reference":"Jonah 1:2"},
+    {"number":6,"answer":"EDEN","direction":"down","row":8,"col":7,"clue":"Garden where the first people lived","reference":"Genesis 2:8"},
+    {"number":7,"answer":"ZION","direction":"across","row":11,"col":4,"clue":"Hill in Jerusalem, also called the city of David","reference":"2 Samuel 5:7"}
+  ],
+  "letterBank": ["E","H","M","V","Q","L","N","R","F","O","S","E","I","K","L","T","M","E","M","U","H","W","O","N","D","J","O","A","C","I","E","C","M","W","X","A","V","R","C","H","Z","D","R","I","C","U","E","H","A","A","D","T","Q","B","E","D","K","O","Z","H","W","W","N","I","G","A"]
+}

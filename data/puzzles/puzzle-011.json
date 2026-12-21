@@ -1,0 +1,33 @@
+{
+  "id": "puzzle-011",
+  "title": "Heroes of Faith",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","N","A","T","H","A","N","#","#","#"],
+    ["#","#","#","#","#","#","#","#","I","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","M","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","O","#","H","#","#","#","#"],
+    ["#","#","#","#","B","#","S","#","T","#","A","#","#","#","#"],
+    ["#","#","#","J","O","N","A","T","H","A","N","#","#","#","#"],
+    ["#","#","#","#","A","#","M","#","Y","#","N","#","#","#","#"],
+    ["#","#","#","#","Z","#","U","#","#","#","A","#","#","#","#"],
+    ["#","#","#","#","#","#","E","L","I","S","H","A","#","#","#"],
+    ["#","#","#","#","#","#","L","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"NATHAN","direction":"across","row":2,"col":6,"clue":"Prophet who told David a story to show him his sin","reference":"2 Samuel 12:7"},
+    {"number":2,"answer":"TIMOTHY","direction":"down","row":2,"col":8,"clue":"Young helper who travelled with Paul","reference":"1 Timothy 1:2"},
+    {"number":3,"answer":"HANNAH","direction":"down","row":5,"col":10,"clue":"Mother who prayed for a son and then gave him to God","reference":"1 Samuel 1:20-28"},
+    {"number":4,"answer":"BOAZ","direction":"down","row":6,"col":4,"clue":"Kind man who married Ruth","reference":"Ruth 4:13"},
+    {"number":5,"answer":"SAMUEL","direction":"down","row":6,"col":6,"clue":"Boy who heard God call his name at night","reference":"1 Samuel 3:4-10"},
+    {"number":6,"answer":"JONATHAN","direction":"across","row":7,"col":3,"clue":"David's loyal best friend","reference":"1 Samuel 18:1-4"},
+    {"number":7,"answer":"ELISHA","direction":"across","row":10,"col":6,"clue":"Prophet who took over from Elijah","reference":"2 Kings 2:9-15"}
+  ],
+  "letterBank": ["R","K","I","B","I","K","M","Q","Z","F","N","A","X","K","A","U","F","E","F","A","B","H","F","H","N","Y","L","L","A","E","J","C","A","T","Z","N","A","M","T","O","L","R","I","H","T","S","U","N","I","U","H","D","S","D","T","H","N","I","E","G","L","N","V","A","A","O","R","R","M","W","I","J"]
+}
