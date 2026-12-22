@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-044",
+  "title": "Voices of the Gospels",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","M","#","#","#","#","#","#"],
+    ["#","Z","E","C","H","A","R","I","A","H","#","#","#","#","#"],
+    ["#","#","#","#","#","P","#","#","T","#","J","#","#","#","#"],
+    ["#","#","#","#","#","O","#","#","T","#","O","#","#","#","#"],
+    ["#","#","#","#","#","L","#","#","H","#","S","#","#","#","#"],
+    ["#","#","#","#","#","L","#","S","I","M","E","O","N","#","#"],
+    ["#","#","#","#","#","O","#","#","A","#","P","#","#","#","#"],
+    ["#","#","#","#","#","S","#","#","S","#","H","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"MATTHIAS","direction":"down","row":3,"col":8,"clue":"Man chosen to join the twelve apostles in place of Judas","reference":"Acts 1:23-26","verses":[{"reference":"Acts 1:23-26","verses":[{"number":23,"text":"So they proposed two candidates: Joseph called Barsabbas (also called Justus) and Matthias."},{"number":24,"text":"Then they prayed, “Lord, you know the hearts of all. Show us which one of these two you have chosen"},{"number":25,"text":"to assume the task of this service and apostleship from which Judas turned aside to go to his own place.”"},{"number":26,"text":"Then they cast lots for them, and the one chosen was Matthias; so he was counted with the eleven apostles."}]}]},
+    {"number":2,"answer":"ZECHARIAH","direction":"across","row":4,"col":1,"clue":"Priest who could not speak until his son was born","reference":"Luke 1:13, 18-20","verses":[{"reference":"Luke 1:13","verses":[{"number":13,"text":"But the angel said to him, “Do not be afraid, Zechariah, for your prayer has been heard, and your wife Elizabeth will bear you a son; you will name him John."}]},{"reference":"Luke 1:18-20","verses":[{"number":18,"text":"Zechariah said to the angel, “How can I be sure of this? For I am an old man, and my wife is old as well.”"},{"number":19,"text":"The angel answered him, “I am Gabriel, who stands in the presence of God, and I was sent to speak to you and to bring you this good news."},{"number":20,"text":"And now because you did not believe my words, which will be fulfilled in their time, you will be silent, unable to speak, until the day these things take place.”"}]}]},
+    {"number":3,"answer":"APOLLOS","direction":"down","row":4,"col":5,"clue":"Eloquent teacher who was helped by Priscilla and Aquila","reference":"Acts 18:24-26","verses":[{"reference":"Acts 18:24-26","verses":[{"number":24,"text":"Now a Jew named Apollos, a native of Alexandria, arrived in Ephesus. He was an eloquent speaker, well-versed in the scriptures."},{"number":25,"text":"He had been instructed in the way of the Lord, and with great enthusiasm he spoke and taught accurately the facts about Jesus, although he knew only the baptism of John."},{"number":26,"text":"He began to speak out fearlessly in the synagogue, but when Priscilla and Aquila heard him, they took him aside and explained the way of God to him more accurately."}]}]},
+    {"number":4,"answer":"JOSEPH","direction":"down","row":5,"col":10,"clue":"Carpenter who was told in a dream not to be afraid to marry Mary","reference":"Matthew 1:20","verses":[{"reference":"Matthew 1:20","verses":[{"number":20,"text":"When he had contemplated this, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to take Mary as your wife because the child conceived in her is from the Holy Spirit."}]}]},
+    {"number":5,"answer":"SIMEON","direction":"across","row":8,"col":7,"clue":"Old man who held baby Jesus and praised God","reference":"Luke 2:25-32","verses":[{"reference":"Luke 2:25-32","verses":[{"number":25,"text":"Now there was a man in Jerusalem named Simeon who was righteous and devout, looking for the restoration of Israel, and the Holy Spirit was upon him."},{"number":26,"text":"It had been revealed to him by the Holy Spirit that he would not die before he had seen the Lord’s Christ."},{"number":27,"text":"So Simeon, directed by the Spirit, came into the temple courts, and when the parents brought in the child Jesus to do for him what was customary according to the law,"},{"number":28,"text":"Simeon took him in his arms and blessed God, saying,"},{"number":29,"text":"“Now, according to your word, Sovereign Lord, permit your servant to depart in peace."},{"number":30,"text":"For my eyes have seen your salvation"},{"number":31,"text":"that you have prepared in the presence of all peoples:"},{"number":32,"text":"a light, for revelation to the Gentiles and for glory to your people Israel.”"}]}]}
+  ],
+  "letterBank": ["F","T","H","H","J","M","N","K","W","H","C","P","R","H","Y","S","L","T","P","B","T","L","O","V","E","T","S","R","O","A","B","U","J","J","Z","B","N","I","Q","J","L","S","R","A","T","O","I","E","A","H","Q","M","I","D","J","G","O","U","M","S","M","N","A","H"]
+}

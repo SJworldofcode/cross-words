@@ -213,5 +213,40 @@
     "id": "puzzle-043",
     "title": "Joy and Hope",
     "theme": "themes"
+  },
+  {
+    "id": "puzzle-044",
+    "title": "Voices of the Gospels",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-045",
+    "title": "Towns of Judah",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-046",
+    "title": "Growing Like Jesus",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-047",
+    "title": "Gospel Towns",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-048",
+    "title": "Kings of Long Ago",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-049",
+    "title": "Seas and Rivers",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-050",
+    "title": "What Comes Next",
+    "theme": "themes"
   }
 ]

@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-044",
+  "title": "Voices of the Gospels",
+  "theme": "characters",
+  "words": [
+    { "answer": "ZECHARIAH", "clue": "Priest who could not speak until his son was born", "reference": "Luke 1:13, 18-20" },
+    { "answer": "JOSEPH", "clue": "Carpenter who was told in a dream not to be afraid to marry Mary", "reference": "Matthew 1:20" },
+    { "answer": "APOLLOS", "clue": "Eloquent teacher who was helped by Priscilla and Aquila", "reference": "Acts 18:24-26" },
+    { "answer": "MATTHIAS", "clue": "Man chosen to join the twelve apostles in place of Judas", "reference": "Acts 1:23-26" },
+    { "answer": "SIMEON", "clue": "Old man who held baby Jesus and praised God", "reference": "Luke 2:25-32" }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-047",
+  "title": "Gospel Towns",
+  "theme": "locations",
+  "words": [
+    { "answer": "DECAPOLIS", "clue": "Region of ten cities where a healed man told people about Jesus", "reference": "Mark 5:20" },
+    { "answer": "BETHPHAGE", "clue": "Village near the Mount of Olives where Jesus sent two disciples for a donkey", "reference": "Mark 11:1" },
+    { "answer": "ARIMATHEA", "clue": "Town where Joseph, a rich man who cared for Jesus, came from", "reference": "Matthew 27:57" },
+    { "answer": "PERGA", "clue": "Town where John Mark left Paul and Barnabas and went home", "reference": "Acts 13:13" },
+    { "answer": "ZAREPHATH", "clue": "Town near Sidon where Elijah stayed with a widow", "reference": "1 Kings 17:9" }
+  ]
+}

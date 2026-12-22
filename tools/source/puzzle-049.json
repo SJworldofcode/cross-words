@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-049",
+  "title": "Seas and Rivers",
+  "theme": "locations",
+  "words": [
+    { "answer": "MEDITERRANEAN", "clue": "Large sea where Paul's ship was caught in a storm", "reference": "Acts 27:14" },
+    { "answer": "SALTSEA", "clue": "Another name for the Dead Sea, found in Genesis", "reference": "Genesis 14:3" },
+    { "answer": "CHEBAR", "clue": "River in Babylon where Ezekiel saw visions of God", "reference": "Ezekiel 1:1-3" },
+    { "answer": "ABANA", "clue": "River in Damascus that Naaman thought was better than the Jordan", "reference": "2 Kings 5:12" },
+    { "answer": "GENNESARET", "clue": "Another name for the Sea of Galilee, found in Luke", "reference": "Luke 5:1" }
+  ]
+}

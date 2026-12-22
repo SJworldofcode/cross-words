@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-049",
+  "title": "Seas and Rivers",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","G","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","E","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","N","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","N","#","A","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","E","#","B","#","#","#","#","#"],
+    ["#","#","#","S","A","L","T","S","E","A","#","C","#","#","#"],
+    ["#","#","#","#","#","#","#","A","#","N","#","H","#","#","#"],
+    ["#","M","E","D","I","T","E","R","R","A","N","E","A","N","#"],
+    ["#","#","#","#","#","#","#","E","#","#","#","B","#","#","#"],
+    ["#","#","#","#","#","#","#","T","#","#","#","A","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","R","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"GENNESARET","direction":"down","row":2,"col":7,"clue":"Another name for the Sea of Galilee, found in Luke","reference":"Luke 5:1","verses":[{"reference":"Luke 5:1","verses":[{"number":1,"text":"Now Jesus was standing by the Lake of Gennesaret, and the crowd was pressing around him to hear the word of God."}]}]},
+    {"number":2,"answer":"ABANA","direction":"down","row":5,"col":9,"clue":"River in Damascus that Naaman thought was better than the Jordan","reference":"2 Kings 5:12","verses":[{"reference":"2 Kings 5:12","verses":[{"number":12,"text":"The rivers of Damascus, the Abana and Pharpar, are better than any of the waters of Israel! Could I not wash in them and be healed?” So he turned around and went away angry."}]}]},
+    {"number":3,"answer":"SALTSEA","direction":"across","row":7,"col":3,"clue":"Another name for the Dead Sea, found in Genesis","reference":"Genesis 14:3","verses":[{"reference":"Genesis 14:3","verses":[{"number":3,"text":"These last five kings joined forces in the Valley of Siddim (that is, the Salt Sea)."}]}]},
+    {"number":4,"answer":"CHEBAR","direction":"down","row":7,"col":11,"clue":"River in Babylon where Ezekiel saw visions of God","reference":"Ezekiel 1:1-3","verses":[{"reference":"Ezekiel 1:1-3","verses":[{"number":1,"text":"In the thirtieth year, on the fifth day of the fourth month, while I was among the exiles at the Kebar River, the heavens opened and I saw a divine vision."},{"number":2,"text":"(On the fifth day of the month—it was the fifth year of King Jehoiachin’s exile—"},{"number":3,"text":"the Lord’s message came to the priest Ezekiel the son of Buzi, at the Kebar River in the land of the Babylonians. The hand of the Lord came on him there.)"}]}]},
+    {"number":5,"answer":"MEDITERRANEAN","direction":"across","row":9,"col":1,"clue":"Large sea where Paul's ship was caught in a storm","reference":"Acts 27:14","verses":[{"reference":"Acts 27:14","verses":[{"number":14,"text":"Not long after this, a hurricane-force wind called the northeaster blew down from the island."}]}]}
+  ],
+  "letterBank": ["C","B","T","T","I","X","A","M","I","T","B","A","N","X","T","N","S","I","A","N","C","I","A","Y","E","E","T","A","H","A","O","D","R","D","A","L","M","D","N","L","H","E","D","A","E","E","L","H","B","L","R","R","L","A","U","B","S","C","N","N","E","G","K","E","D","F","B","A","E","E","I","R"]
+}

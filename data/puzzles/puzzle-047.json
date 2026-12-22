@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-047",
+  "title": "Gospel Towns",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","D","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","E","#","#","#","#","#","B","#","#","#","#","#"],
+    ["#","#","#","C","#","#","#","#","#","E","#","#","#","#","#"],
+    ["#","#","Z","A","R","E","P","H","A","T","H","#","#","#","#"],
+    ["#","#","#","P","#","#","#","#","#","H","#","#","#","#","#"],
+    ["#","#","#","O","#","#","#","#","#","P","#","#","#","#","#"],
+    ["#","#","#","L","#","#","#","#","#","H","#","#","#","#","#"],
+    ["#","A","R","I","M","A","T","H","E","A","#","#","#","#","#"],
+    ["#","#","#","S","#","#","#","#","#","G","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","P","E","R","G","A","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"DECAPOLIS","direction":"down","row":2,"col":3,"clue":"Region of ten cities where a healed man told people about Jesus","reference":"Mark 5:20","verses":[{"reference":"Mark 5:20","verses":[{"number":20,"text":"So he went away and began to proclaim in the Decapolis what Jesus had done for him, and all were amazed."}]}]},
+    {"number":2,"answer":"BETHPHAGE","direction":"down","row":3,"col":9,"clue":"Village near the Mount of Olives where Jesus sent two disciples for a donkey","reference":"Mark 11:1","verses":[{"reference":"Mark 11:1","verses":[{"number":1,"text":"Now as they approached Jerusalem, near Bethphage and Bethany, at the Mount of Olives, Jesus sent two of his disciples"}]}]},
+    {"number":3,"answer":"ZAREPHATH","direction":"across","row":5,"col":2,"clue":"Town near Sidon where Elijah stayed with a widow","reference":"1 Kings 17:9","verses":[{"reference":"1 Kings 17:9","verses":[{"number":9,"text":"“Get up, go to Zarephath in Sidonian territory, and live there. I have already told a widow who lives there to provide for you.”"}]}]},
+    {"number":4,"answer":"ARIMATHEA","direction":"across","row":9,"col":1,"clue":"Town where Joseph, a rich man who cared for Jesus, came from","reference":"Matthew 27:57","verses":[{"reference":"Matthew 27:57","verses":[{"number":57,"text":"Now when it was evening, there came a rich man from Arimathea, named Joseph, who was also a disciple of Jesus."}]}]},
+    {"number":5,"answer":"PERGA","direction":"across","row":11,"col":8,"clue":"Town where John Mark left Paul and Barnabas and went home","reference":"Acts 13:13","verses":[{"reference":"Acts 13:13","verses":[{"number":13,"text":"Then Paul and his companions put out to sea from Paphos and came to Perga in Pamphylia, but John left them and returned to Jerusalem."}]}]}
+  ],
+  "letterBank": ["E","C","T","Z","K","V","D","R","H","C","E","N","D","N","H","O","M","T","E","T","H","P","N","E","O","A","P","A","R","H","I","H","A","P","A","R","D","G","E","A","F","M","H","R","R","F","Y","Y","R","F","P","A","S","A","Q","E","L","B","W","P","W","T","K","G","F","U","P","O","A","G","Q","C"]
+}

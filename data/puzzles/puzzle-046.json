@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-046",
+  "title": "Growing Like Jesus",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","S","#","#","#","G","#","#","#","#"],
+    ["#","#","#","#","#","#","E","#","#","#","I","#","#","#","#"],
+    ["#","#","#","W","#","#","L","#","#","#","V","#","#","#","#"],
+    ["#","F","A","I","T","H","F","U","L","N","E","S","S","#","#"],
+    ["#","#","#","T","#","#","C","#","#","#","#","#","#","#","#"],
+    ["#","#","#","N","#","#","O","#","#","#","#","#","#","#","#"],
+    ["#","#","#","E","#","#","N","#","#","#","#","#","#","#","#"],
+    ["#","#","#","S","#","#","T","#","#","#","#","#","#","#","#"],
+    ["#","#","#","S","H","A","R","E","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","O","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","L","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"SELFCONTROL","direction":"down","row":2,"col":6,"clue":"Fruit of the Spirit that helps us stop and think before we act","reference":"Galatians 5:23","verses":[{"reference":"Galatians 5:23","verses":[{"number":23,"text":"gentleness, and self-control. Against such things there is no law."}]}]},
+    {"number":2,"answer":"GIVE","direction":"down","row":2,"col":10,"clue":"Jesus said it is more blessed to do this than to receive","reference":"Acts 20:35","verses":[{"reference":"Acts 20:35","verses":[{"number":35,"text":"By all these things, I have shown you that by working in this way we must help the weak, and remember the words of the Lord Jesus that he himself said, ‘It is more blessed to give than to receive.’”"}]}]},
+    {"number":3,"answer":"WITNESS","direction":"down","row":4,"col":3,"clue":"Telling others what Jesus has done for us","reference":"Acts 1:8","verses":[{"reference":"Acts 1:8","verses":[{"number":8,"text":"But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the farthest parts of the earth.”"}]}]},
+    {"number":4,"answer":"FAITHFULNESS","direction":"across","row":5,"col":1,"clue":"Fruit of the Spirit: being loyal and keeping our word","reference":"Galatians 5:22","verses":[{"reference":"Galatians 5:22","verses":[{"number":22,"text":"But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness,"}]}]},
+    {"number":5,"answer":"SHARE","direction":"across","row":10,"col":3,"clue":"Doing good and passing on what we have to others","reference":"Hebrews 13:16","verses":[{"reference":"Hebrews 13:16","verses":[{"number":16,"text":"And do not neglect to do good and to share what you have, for God is pleased with such sacrifices."}]}]}
+  ],
+  "letterBank": ["H","I","S","S","I","F","E","R","T","P","J","L","E","B","A","I","W","D","U","C","A","O","F","F","R","X","R","J","A","O","Z","E","S","W","J","G","T","S","N","H","W","X","N","C","S","I","X","H","B","L","U","U","O","E","X","G","T","O","S","T","E","I","G","L","U","V","N","O"]
+}

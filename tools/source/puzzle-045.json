@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-045",
+  "title": "Towns of Judah",
+  "theme": "locations",
+  "words": [
+    { "answer": "LACHISH", "clue": "Fortified city of Judah that the king of Assyria attacked", "reference": "2 Kings 18:13-14" },
+    { "answer": "TEKOA", "clue": "Hometown of Amos, a shepherd who became a prophet", "reference": "Amos 1:1" },
+    { "answer": "ANATHOTH", "clue": "Hometown of the prophet Jeremiah", "reference": "Jeremiah 1:1" },
+    { "answer": "RAMAH", "clue": "Town where Samuel was born and lived", "reference": "1 Samuel 1:19-20" },
+    { "answer": "BETHSHEMESH", "clue": "Town where the ark of God was brought back to Israel", "reference": "1 Samuel 6:13-14" }
+  ]
+}

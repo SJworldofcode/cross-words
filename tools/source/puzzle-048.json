@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-048",
+  "title": "Kings of Long Ago",
+  "theme": "characters",
+  "words": [
+    { "answer": "CYRUS", "clue": "King of Persia who let God's people go back to Jerusalem", "reference": "Ezra 1:1-3" },
+    { "answer": "DARIUS", "clue": "King who put Daniel in charge of his kingdom", "reference": "Daniel 6:1-3" },
+    { "answer": "BELSHAZZAR", "clue": "King who saw a hand write on the wall during a feast", "reference": "Daniel 5:5-6" },
+    { "answer": "ASA", "clue": "King of Judah who did what was right in the eyes of the Lord", "reference": "2 Chronicles 14:2" },
+    { "answer": "JEHU", "clue": "King whom a prophet anointed to end the worship of Baal", "reference": "2 Kings 9:6-7" }
+  ]
+}

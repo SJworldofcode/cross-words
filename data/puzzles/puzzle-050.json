@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-050",
+  "title": "What Comes Next",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","J","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","U","#","#","N","#","#","#","#","#"],
+    ["#","#","P","A","R","A","D","I","S","E","#","#","#","#","#"],
+    ["#","#","#","#","#","#","G","#","#","W","#","#","#","#","#"],
+    ["#","#","#","#","#","#","M","#","T","E","A","R","S","#","#"],
+    ["#","#","#","#","#","#","E","#","#","A","#","#","#","#","#"],
+    ["#","#","C","R","O","W","N","#","#","R","#","#","#","#","#"],
+    ["#","#","#","#","#","#","T","#","#","T","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","H","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"JUDGMENT","direction":"down","row":3,"col":6,"clue":"What comes after death for every person, when God judges","reference":"Hebrews 9:27","verses":[{"reference":"Hebrews 9:27","verses":[{"number":27,"text":"And just as people are appointed to die once, and then to face judgment,"}]}]},
+    {"number":2,"answer":"NEWEARTH","direction":"down","row":4,"col":9,"clue":"The world God will make, where there is no more crying or pain","reference":"Revelation 21:1-4","verses":[{"reference":"Revelation 21:1-4","verses":[{"number":1,"text":"Then I saw a new heaven and a new earth, for the first heaven and earth had ceased to exist, and the sea existed no more."},{"number":2,"text":"And I saw the holy city—the new Jerusalem—descending out of heaven from God, made ready like a bride adorned for her husband."},{"number":3,"text":"And I heard a loud voice from the throne saying: “Look! The residence of God is among human beings. He will live among them, and they will be his people, and God himself will be with them."},{"number":4,"text":"He will wipe away every tear from their eyes, and death will not exist any more—or mourning, or crying, or pain, for the former things have ceased to exist.”"}]}]},
+    {"number":3,"answer":"PARADISE","direction":"across","row":5,"col":2,"clue":"Place Jesus promised a thief who trusted him that he would be with him","reference":"Luke 23:43","verses":[{"reference":"Luke 23:43","verses":[{"number":43,"text":"And Jesus said to him, “I tell you the truth, today you will be with me in paradise.”"}]}]},
+    {"number":4,"answer":"TEARS","direction":"across","row":7,"col":8,"clue":"What God will wipe away from every eye","reference":"Revelation 21:4","verses":[{"reference":"Revelation 21:4","verses":[{"number":4,"text":"He will wipe away every tear from their eyes, and death will not exist any more—or mourning, or crying, or pain, for the former things have ceased to exist.”"}]}]},
+    {"number":5,"answer":"CROWN","direction":"across","row":9,"col":2,"clue":"Reward Paul said is kept for those who love Jesus' return","reference":"2 Timothy 4:8","verses":[{"reference":"2 Timothy 4:8","verses":[{"number":8,"text":"Finally the crown of righteousness is reserved for me. The Lord, the righteous Judge, will award it to me in that day—and not to me only, but also to all who have set their affection on his appearing."}]}]}
+  ],
+  "letterBank": ["H","W","V","I","E","R","U","J","N","P","B","M","D","W","Q","N","S","R","R","R","C","U","T","Y","Q","J","H","A","R","N","U","A","G","T","T","E","T","W","R","O","K","N","D","T","M","J","E","A","B","J","M","T","I","S","A","L","H","J","G","A"]
+}

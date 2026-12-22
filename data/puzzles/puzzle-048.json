@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-048",
+  "title": "Kings of Long Ago",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","C","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","Y","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","R","#","A","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","U","#","S","#","#","D","#","#","#","#"],
+    ["#","#","B","E","L","S","H","A","Z","Z","A","R","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","R","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","I","#","#","#","#"],
+    ["#","#","#","#","#","#","#","J","E","H","U","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","S","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"CYRUS","direction":"down","row":3,"col":5,"clue":"King of Persia who let God's people go back to Jerusalem","reference":"Ezra 1:1-3","verses":[{"reference":"Ezra 1:1-3","verses":[{"number":1,"text":"In the first year of King Cyrus of Persia, in fulfillment of the Lord’s message spoken through Jeremiah, the Lord motivated King Cyrus of Persia to issue a proclamation throughout his kingdom and also to put it in writing. It read:"},{"number":2,"text":"“This is what King Cyrus of Persia says: “‘The Lord God of heaven has given me all the kingdoms of the earth. He has appointed me to build a temple for him in Jerusalem, which is in Judah."},{"number":3,"text":"Anyone of his people among you (may his God be with him!) may go up to Jerusalem, which is in Judah, and may build the temple of the Lord God of Israel—he is the God who is in Jerusalem."}]}]},
+    {"number":2,"answer":"ASA","direction":"down","row":5,"col":7,"clue":"King of Judah who did what was right in the eyes of the Lord","reference":"2 Chronicles 14:2","verses":[{"reference":"2 Chronicles 14:2","verses":[{"number":2,"text":"(14:1) Asa did what the Lord his God desired and approved."}]}]},
+    {"number":3,"answer":"DARIUS","direction":"down","row":6,"col":10,"clue":"King who put Daniel in charge of his kingdom","reference":"Daniel 6:1-3","verses":[{"reference":"Daniel 6:1-3","verses":[{"number":1,"text":"It seemed like a good idea to Darius to appoint over the kingdom 120 satraps who would be in charge of the entire kingdom."},{"number":2,"text":"Over them would be three supervisors, one of whom was Daniel. These satraps were accountable to them, so that the king’s interests might not incur damage."},{"number":3,"text":"Now this Daniel was distinguishing himself above the other supervisors and the satraps, for he had an extraordinary spirit. In fact, the king intended to appoint him over the entire kingdom."}]}]},
+    {"number":4,"answer":"BELSHAZZAR","direction":"across","row":7,"col":2,"clue":"King who saw a hand write on the wall during a feast","reference":"Daniel 5:5-6","verses":[{"reference":"Daniel 5:5-6","verses":[{"number":5,"text":"At that very moment the fingers of a human hand appeared and wrote on the plaster of the royal palace wall, opposite the lampstand. The king was watching the back of the hand that was writing."},{"number":6,"text":"Then all the color drained from the king’s face, and he became alarmed. The joints of his hips gave way, and his knees began knocking together."}]}]},
+    {"number":5,"answer":"JEHU","direction":"across","row":10,"col":7,"clue":"King whom a prophet anointed to end the worship of Baal","reference":"2 Kings 9:6-7","verses":[{"reference":"2 Kings 9:6-7","verses":[{"number":6,"text":"So Jehu got up and went inside. Then the prophet poured the olive oil on his head and said to him, “This is what the Lord God of Israel has said, ‘I have designated you as king over the Lord’s people Israel."},{"number":7,"text":"You will destroy the family of your master Ahab. I will get revenge against Jezebel for the shed blood of my servants the prophets and for the shed blood of all the Lord’s servants."}]}]}
+  ],
+  "letterBank": ["H","L","M","U","R","S","A","R","S","S","G","J","V","R","L","I","D","H","Z","U","A","M","R","Y","U","T","J","C","H","E","Q","H","E","Q","J","A","Z","B","K","B","B","A","N","D","R","I","T","J"]
+}

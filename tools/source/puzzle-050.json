@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-050",
+  "title": "What Comes Next",
+  "theme": "themes",
+  "words": [
+    { "answer": "JUDGMENT", "clue": "What comes after death for every person, when God judges", "reference": "Hebrews 9:27" },
+    { "answer": "CROWN", "clue": "Reward Paul said is kept for those who love Jesus' return", "reference": "2 Timothy 4:8" },
+    { "answer": "NEWEARTH", "clue": "The world God will make, where there is no more crying or pain", "reference": "Revelation 21:1-4" },
+    { "answer": "TEARS", "clue": "What God will wipe away from every eye", "reference": "Revelation 21:4" },
+    { "answer": "PARADISE", "clue": "Place Jesus promised a thief who trusted him that he would be with him", "reference": "Luke 23:43" }
+  ]
+}

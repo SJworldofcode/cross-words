@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-045",
+  "title": "Towns of Judah",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","T","E","K","O","A","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","N","#","L","#","#","#","#","#","#","#"],
+    ["#","#","#","#","R","A","M","A","H","#","#","#","#","#","#"],
+    ["#","#","#","#","#","T","#","C","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","H","#","H","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","O","#","I","#","#","#","#","#","#","#"],
+    ["#","#","#","B","E","T","H","S","H","E","M","E","S","H","#"],
+    ["#","#","#","#","#","H","#","H","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"TEKOA","direction":"across","row":3,"col":1,"clue":"Hometown of Amos, a shepherd who became a prophet","reference":"Amos 1:1","verses":[{"reference":"Amos 1:1","verses":[{"number":1,"text":"The following is a record of what Amos prophesied. He was one of the herdsmen from Tekoa. These prophecies about Israel were revealed to him during the time of King Uzziah of Judah and King Jeroboam son of Joash of Israel, two years before the earthquake."}]}]},
+    {"number":2,"answer":"ANATHOTH","direction":"down","row":3,"col":5,"clue":"Hometown of the prophet Jeremiah","reference":"Jeremiah 1:1","verses":[{"reference":"Jeremiah 1:1","verses":[{"number":1,"text":"The following is a record of what Jeremiah son of Hilkiah prophesied. He was one of the priests who lived at Anathoth in the territory of the tribe of Benjamin."}]}]},
+    {"number":3,"answer":"LACHISH","direction":"down","row":4,"col":7,"clue":"Fortified city of Judah that the king of Assyria attacked","reference":"2 Kings 18:13-14","verses":[{"reference":"2 Kings 18:13-14","verses":[{"number":13,"text":"In the fourteenth year of King Hezekiah’s reign, King Sennacherib of Assyria marched up against all the fortified cities of Judah and captured them."},{"number":14,"text":"King Hezekiah of Judah sent this message to the king of Assyria, who was at Lachish, “I have violated our treaty. If you leave, I will do whatever you demand.” So the king of Assyria demanded that King Hezekiah of Judah pay 300 talents of silver and 30 talents of gold."}]}]},
+    {"number":4,"answer":"RAMAH","direction":"across","row":5,"col":4,"clue":"Town where Samuel was born and lived","reference":"1 Samuel 1:19-20","verses":[{"reference":"1 Samuel 1:19-20","verses":[{"number":19,"text":"They got up early the next morning. Then they worshiped the Lord and returned to their home at Ramathaim. Elkanah was intimate with his wife Hannah, and the Lord called her to mind."},{"number":20,"text":"Then Hannah became pregnant. In the course of time she gave birth to a son. And she named him Samuel, thinking, “I asked the Lord for him.”"}]}]},
+    {"number":5,"answer":"BETHSHEMESH","direction":"across","row":9,"col":3,"clue":"Town where the ark of God was brought back to Israel","reference":"1 Samuel 6:13-14","verses":[{"reference":"1 Samuel 6:13-14","verses":[{"number":13,"text":"Now the residents of Beth Shemesh were harvesting wheat in the valley. When they looked up and saw the ark, they were pleased at the sight."},{"number":14,"text":"The cart was coming to the field of Joshua, who was from Beth Shemesh. It paused there near a big stone. Then they cut up the wood of the cart and offered the cows as a burnt offering to the Lord."}]}]}
+  ],
+  "letterBank": ["A","J","T","E","E","B","A","M","E","D","H","K","I","L","O","T","F","G","R","N","S","M","B","C","K","E","A","T","T","X","A","V","S","S","U","H","H","E","W","H","K","W","U","K","R","J","P","K","J","Z","O","S","Y","H","M","G","P","H","H","H","H","E"]
+}
