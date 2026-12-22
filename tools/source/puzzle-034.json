@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-034",
+  "title": "Holy Places",
+  "theme": "locations",
+  "words": [
+    { "answer": "TEMPLE", "clue": "The large house of worship in Jerusalem that Solomon built", "reference": "1 Kings 6:1-2" },
+    { "answer": "TABERNACLE", "clue": "Movable tent where God's people worshiped during their journey", "reference": "Exodus 25:8-9" },
+    { "answer": "BABEL", "clue": "City where people tried to build a tower up to heaven", "reference": "Genesis 11:4-9" },
+    { "answer": "KADESH", "clue": "Desert place where Moses sent spies into the Promised Land", "reference": "Numbers 13:26" },
+    { "answer": "CAESAREA", "clue": "Coastal city where Cornelius lived", "reference": "Acts 10:1" }
+  ]
+}

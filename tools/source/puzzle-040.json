@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-040",
+  "title": "Church and Family",
+  "theme": "themes",
+  "words": [
+    { "answer": "BAPTISM", "clue": "Ceremony with water that shows we belong to Jesus", "reference": "Matthew 28:19" },
+    { "answer": "CHURCH", "clue": "The group of people who follow Jesus, which he said he would build", "reference": "Matthew 16:18" },
+    { "answer": "BODY", "clue": "Paul's picture of believers, who are all parts of one ___ of Christ", "reference": "1 Corinthians 12:27" },
+    { "answer": "FAMILY", "clue": "God's household, which includes everyone who believes in him", "reference": "Ephesians 2:19" },
+    { "answer": "DISCIPLE", "clue": "Learner who follows Jesus and tells others about him", "reference": "Matthew 28:19" },
+    { "answer": "SAINT", "clue": "Word Paul used for God's people who are called to belong to him", "reference": "Romans 1:7" }
+  ]
+}

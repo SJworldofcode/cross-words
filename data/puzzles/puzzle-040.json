@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-040",
+  "title": "Church and Family",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","B","O","D","Y","#","F","#","#","#","#","#","#"],
+    ["#","#","#","A","#","#","#","S","A","I","N","T","#","#","#"],
+    ["#","#","#","P","#","#","#","#","M","#","#","#","#","#","#"],
+    ["#","#","#","T","#","#","#","#","I","#","#","#","#","#","#"],
+    ["#","#","D","I","S","C","I","P","L","E","#","#","#","#","#"],
+    ["#","#","#","S","#","H","#","#","Y","#","#","#","#","#","#"],
+    ["#","#","#","M","#","U","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","R","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","C","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","H","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"BODY","direction":"across","row":2,"col":3,"clue":"Paul's picture of believers, who are all parts of one ___ of Christ","reference":"1 Corinthians 12:27","verses":[{"reference":"1 Corinthians 12:27","verses":[{"number":27,"text":"Now you are Christ’s body, and each of you is a member of it."}]}]},
+    {"number":1,"answer":"BAPTISM","direction":"down","row":2,"col":3,"clue":"Ceremony with water that shows we belong to Jesus","reference":"Matthew 28:19","verses":[{"reference":"Matthew 28:19","verses":[{"number":19,"text":"Therefore go and make disciples of all nations, baptizing them in the name of the Father and the Son and the Holy Spirit,"}]}]},
+    {"number":2,"answer":"FAMILY","direction":"down","row":2,"col":8,"clue":"God's household, which includes everyone who believes in him","reference":"Ephesians 2:19","verses":[{"reference":"Ephesians 2:19","verses":[{"number":19,"text":"So then you are no longer foreigners and noncitizens, but you are fellow citizens with the saints and members of God’s household,"}]}]},
+    {"number":3,"answer":"SAINT","direction":"across","row":3,"col":7,"clue":"Word Paul used for God's people who are called to belong to him","reference":"Romans 1:7","verses":[{"reference":"Romans 1:7","verses":[{"number":7,"text":"To all those loved by God in Rome, called to be saints: Grace and peace to you from God our Father and the Lord Jesus Christ!"}]}]},
+    {"number":4,"answer":"DISCIPLE","direction":"across","row":6,"col":2,"clue":"Learner who follows Jesus and tells others about him","reference":"Matthew 28:19","verses":[{"reference":"Matthew 28:19","verses":[{"number":19,"text":"Therefore go and make disciples of all nations, baptizing them in the name of the Father and the Son and the Holy Spirit,"}]}]},
+    {"number":5,"answer":"CHURCH","direction":"down","row":6,"col":5,"clue":"The group of people who follow Jesus, which he said he would build","reference":"Matthew 16:18","verses":[{"reference":"Matthew 16:18","verses":[{"number":18,"text":"And I tell you that you are Peter, and on this rock I will build my church, and the gates of Hades will not overpower it."}]}]}
+  ],
+  "letterBank": ["B","L","F","T","P","P","M","H","I","G","C","J","Y","F","M","A","O","D","J","C","Q","Z","G","Z","I","N","N","P","N","H","M","P","Z","I","A","X","H","L","T","S","P","W","M","H","O","Y","J","M","D","S","S","X","M","W","O","S","C","I","I","E","U","R"]
+}

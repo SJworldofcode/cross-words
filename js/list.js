@@ -65,6 +65,12 @@
     summaryEl.textContent = `${completeCount} of ${puzzles.length} puzzles complete`;
   }
 
+  // When the browser's Back button returns to this page, it can show an old copy
+  // of the list. Redraw it each time the page is shown, so completions appear.
+  window.addEventListener('pageshow', () => {
+    if (puzzles.length) render();
+  });
+
   // Clears all saved progress after the player confirms.
   resetBtn.addEventListener('click', () => {
     if (!window.confirm('Clear all saved progress on this device?')) return;

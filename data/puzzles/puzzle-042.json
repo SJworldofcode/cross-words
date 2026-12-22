@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-042",
+  "title": "Nations of the Bible",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","G","#","#","#","#"],
+    ["#","#","P","H","I","L","I","S","T","I","A","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","L","#","#","#","#"],
+    ["#","#","#","#","A","S","S","Y","R","I","A","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","T","#","#","#","#"],
+    ["#","#","#","#","#","#","P","E","R","S","I","A","#","#","#"],
+    ["#","#","#","#","#","#","#","D","#","#","A","#","#","#","#"],
+    ["#","#","#","#","#","#","#","O","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","M","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"GALATIA","direction":"down","row":3,"col":10,"clue":"Region where Paul wrote a letter to the churches","reference":"Galatians 1:2","verses":[{"reference":"Galatians 1:2","verses":[{"number":2,"text":"and all the brothers with me, to the churches of Galatia."}]}]},
+    {"number":2,"answer":"PHILISTIA","direction":"across","row":4,"col":2,"clue":"Land of the Philistines, where the giant Goliath came from","reference":"1 Samuel 17:4","verses":[{"reference":"1 Samuel 17:4","verses":[{"number":4,"text":"Then a champion came out from the camp of the Philistines. His name was Goliath; he was from Gath. He was close to seven feet tall."}]}]},
+    {"number":3,"answer":"ASSYRIA","direction":"across","row":6,"col":4,"clue":"Powerful empire that took the northern kingdom of Israel captive","reference":"2 Kings 17:6","verses":[{"reference":"2 Kings 17:6","verses":[{"number":6,"text":"In the ninth year of Hoshea’s reign, the king of Assyria captured Samaria and deported the people of Israel to Assyria. He settled them in Halah, along the Habor (the river of Gozan), and in the cities of the Medes."}]}]},
+    {"number":4,"answer":"PERSIA","direction":"across","row":8,"col":6,"clue":"Empire whose king Cyrus let God's people go home","reference":"Ezra 1:1-3","verses":[{"reference":"Ezra 1:1-3","verses":[{"number":1,"text":"In the first year of King Cyrus of Persia, in fulfillment of the Lord’s message spoken through Jeremiah, the Lord motivated King Cyrus of Persia to issue a proclamation throughout his kingdom and also to put it in writing. It read:"},{"number":2,"text":"“This is what King Cyrus of Persia says: “‘The Lord God of heaven has given me all the kingdoms of the earth. He has appointed me to build a temple for him in Jerusalem, which is in Judah."},{"number":3,"text":"Anyone of his people among you (may his God be with him!) may go up to Jerusalem, which is in Judah, and may build the temple of the Lord God of Israel—he is the God who is in Jerusalem."}]}]},
+    {"number":5,"answer":"EDOM","direction":"down","row":8,"col":7,"clue":"Land where Esau's family lived","reference":"Genesis 36:8","verses":[{"reference":"Genesis 36:8","verses":[{"number":8,"text":"So Esau (also known as Edom) lived in the hill country of Seir."}]}]}
+  ],
+  "letterBank": ["Y","Z","S","S","D","K","J","R","K","A","M","R","G","I","S","U","K","D","J","E","U","I","A","A","S","J","T","O","L","H","G","N","P","S","Y","A","C","P","C","O","Y","L","G","T","F","W","Q","J","S","I","I","I","H","C","I","I","P","A"]
+}

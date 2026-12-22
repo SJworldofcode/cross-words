@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-036",
+  "title": "Brave Hearts",
+  "theme": "characters",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","N","#","#","#","#","#","#","#","#"],
+    ["#","#","#","B","A","R","A","K","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","A","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","J","#","M","#","M","#","#","#","#","#","#"],
+    ["#","#","#","#","O","B","A","D","I","A","H","#","#","#","#"],
+    ["#","#","#","#","E","#","N","#","C","#","#","#","#","#","#"],
+    ["#","#","#","#","L","#","#","#","A","M","O","S","#","#","#"],
+    ["#","#","#","#","#","#","#","#","H","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"NAAMAN","direction":"down","row":3,"col":6,"clue":"Army officer who was healed after washing in the Jordan River","reference":"2 Kings 5:14","verses":[{"reference":"2 Kings 5:14","verses":[{"number":14,"text":"So he went down and dipped in the Jordan seven times, as the prophet had instructed. His skin became as smooth as a young child’s and he was healed."}]}]},
+    {"number":2,"answer":"BARAK","direction":"across","row":4,"col":3,"clue":"Army leader who went into battle with Deborah","reference":"Judges 4:6-8","verses":[{"reference":"Judges 4:6-8","verses":[{"number":6,"text":"She summoned Barak son of Abinoam from Kedesh in Naphtali. She said to him, “Is it not true that the Lord God of Israel is commanding you? Go, march to Mount Tabor! Take with you 10,000 men from Naphtali and Zebulun."},{"number":7,"text":"I will bring Sisera, the general of Jabin’s army, to you at the Kishon River, along with his chariots and huge army. I will hand him over to you.”"},{"number":8,"text":"Barak said to her, “If you go with me, I will go. But if you do not go with me, I will not go.”"}]}]},
+    {"number":3,"answer":"JOEL","direction":"down","row":6,"col":4,"clue":"Prophet who said God would pour out his Spirit on all people","reference":"Joel 2:28","verses":[{"reference":"Joel 2:28","verses":[{"number":28,"text":"(3:1) “After all of this I will pour out my Spirit on all kinds of people. Your sons and daughters will prophesy. Your elderly will have prophetic dreams; your young men will see visions."}]}]},
+    {"number":4,"answer":"MICAH","direction":"down","row":6,"col":8,"clue":"Prophet who said God wants us to act justly, love mercy, and walk humbly","reference":"Micah 6:8","verses":[{"reference":"Micah 6:8","verses":[{"number":8,"text":"He has told you, O man, what is good, and what the Lord really wants from you: He wants you to carry out justice, to love faithfulness, and to live obediently before your God."}]}]},
+    {"number":5,"answer":"OBADIAH","direction":"across","row":7,"col":4,"clue":"Servant of the king who hid God's prophets from danger","reference":"1 Kings 18:3-4","verses":[{"reference":"1 Kings 18:3-4","verses":[{"number":3,"text":"So Ahab summoned Obadiah, who supervised the palace. (Now Obadiah was a very loyal follower of the Lord."},{"number":4,"text":"When Jezebel was killing the Lord’s prophets, Obadiah took 100 prophets and hid them in two caves in two groups of 50. He also brought them food and water.)"}]}]},
+    {"number":6,"answer":"AMOS","direction":"across","row":9,"col":8,"clue":"Shepherd who became a prophet and spoke God's message to Israel","reference":"Amos 7:14-15","verses":[{"reference":"Amos 7:14-15","verses":[{"number":14,"text":"Amos replied to Amaziah, “I was not a prophet by profession. No, I was a herdsman who also took care of sycamore fig trees."},{"number":15,"text":"Then the Lord took me from tending flocks and gave me this commission, ‘Go! Prophesy to my people Israel.’"}]}]}
+  ],
+  "letterBank": ["F","O","J","M","A","W","E","R","R","A","K","N","I","A","M","W","G","M","K","H","A","U","A","O","M","D","V","J","S","M","O","M","H","K","W","N","B","C","V","E","B","L","B","C","M","X","M","X","H","E","Y","A"]
+}

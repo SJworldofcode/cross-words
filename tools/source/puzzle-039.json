@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-039",
+  "title": "Journey Out of Egypt",
+  "theme": "locations",
+  "words": [
+    { "answer": "RAMESES", "clue": "City where the Israelites set out from Egypt", "reference": "Exodus 12:37" },
+    { "answer": "SUCCOTH", "clue": "First stop after the Israelites left Egypt", "reference": "Exodus 12:37" },
+    { "answer": "ELIM", "clue": "Oasis with twelve springs of water and seventy palm trees", "reference": "Exodus 15:27" },
+    { "answer": "REPHIDIM", "clue": "Place where God gave water from a rock when the people were thirsty", "reference": "Exodus 17:1-6" },
+    { "answer": "HOREB", "clue": "Mountain where God spoke to Moses from a burning bush", "reference": "Exodus 3:1-2" }
+  ]
+}

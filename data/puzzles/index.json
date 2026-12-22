@@ -163,5 +163,55 @@
     "id": "puzzle-033",
     "title": "Early Families",
     "theme": "characters"
+  },
+  {
+    "id": "puzzle-034",
+    "title": "Holy Places",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-035",
+    "title": "Blessed Are",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-036",
+    "title": "Brave Hearts",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-037",
+    "title": "Towns Around Galilee",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-038",
+    "title": "God Made the World",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-039",
+    "title": "Journey Out of Egypt",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-040",
+    "title": "Church and Family",
+    "theme": "themes"
+  },
+  {
+    "id": "puzzle-041",
+    "title": "Bold Believers",
+    "theme": "characters"
+  },
+  {
+    "id": "puzzle-042",
+    "title": "Nations of the Bible",
+    "theme": "locations"
+  },
+  {
+    "id": "puzzle-043",
+    "title": "Joy and Hope",
+    "theme": "themes"
   }
 ]

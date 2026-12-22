@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-038",
+  "title": "God Made the World",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","H","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","A","#","#","S","#","#","#","#","#","#"],
+    ["#","#","S","#","B","R","E","A","T","H","#","#","#","#","#"],
+    ["#","#","E","#","#","V","#","#","A","#","#","#","#","#","#"],
+    ["#","#","A","#","#","E","#","#","R","A","I","N","#","#","#"],
+    ["#","#","S","E","A","S","O","N","S","#","#","#","#","#","#"],
+    ["#","#","#","#","#","T","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"HARVEST","direction":"down","row":4,"col":5,"clue":"Time when crops are gathered in, which God promised would never stop","reference":"Genesis 8:22","verses":[{"reference":"Genesis 8:22","verses":[{"number":22,"text":"“While the earth continues to exist, planting time and harvest, cold and heat, summer and winter, and day and night will not cease.”"}]}]},
+    {"number":2,"answer":"STARS","direction":"down","row":5,"col":8,"clue":"Lights God made in the night sky","reference":"Genesis 1:16","verses":[{"reference":"Genesis 1:16","verses":[{"number":16,"text":"God made two great lights—the greater light to rule over the day and the lesser light to rule over the night. He made the stars also."}]}]},
+    {"number":3,"answer":"SEAS","direction":"down","row":6,"col":2,"clue":"Large bodies of water that God gathered together","reference":"Genesis 1:10","verses":[{"reference":"Genesis 1:10","verses":[{"number":10,"text":"God called the dry ground “land” and the gathered waters he called “seas.” God saw that it was good."}]}]},
+    {"number":4,"answer":"BREATH","direction":"across","row":6,"col":4,"clue":"What God breathed into the first man to give him life","reference":"Genesis 2:7","verses":[{"reference":"Genesis 2:7","verses":[{"number":7,"text":"The Lord God formed the man from the soil of the ground and breathed into his nostrils the breath of life, and the man became a living being."}]}]},
+    {"number":5,"answer":"RAIN","direction":"across","row":8,"col":8,"clue":"Water that God sends down from the clouds to the earth","reference":"Matthew 5:45","verses":[{"reference":"Matthew 5:45","verses":[{"number":45,"text":"so that you may be like your Father in heaven, since he causes the sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous."}]}]},
+    {"number":6,"answer":"SEASONS","direction":"across","row":9,"col":2,"clue":"Times of the year, such as summer and winter, that God set up","reference":"Genesis 1:14","verses":[{"reference":"Genesis 1:14","verses":[{"number":14,"text":"God said, “Let there be lights in the expanse of the sky to separate the day from the night, and let them be signs to indicate seasons and days and years,"}]}]}
+  ],
+  "letterBank": ["T","E","G","A","N","T","A","E","Z","D","V","S","S","N","N","I","C","V","R","Q","H","H","N","L","H","A","F","E","H","A","E","E","R","A","M","Q","M","S","D","S","W","X","A","Z","S","N","B","I","O","I","E","O","A","H"]
+}

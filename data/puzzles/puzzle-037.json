@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-037",
+  "title": "Towns Around Galilee",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","S","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","A","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","R","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","D","#","#","#","#","#","#"],
+    ["#","#","#","T","I","B","E","R","I","A","S","#","#","#","#"],
+    ["#","#","#","#","#","#","P","#","S","#","Y","#","#","#","#"],
+    ["#","#","#","#","#","#","H","#","#","#","C","#","#","#","#"],
+    ["#","#","#","#","#","#","R","#","#","#","H","#","#","#","#"],
+    ["#","#","#","#","#","G","A","Z","A","#","A","#","#","#","#"],
+    ["#","#","#","#","#","#","I","#","#","#","R","#","#","#","#"],
+    ["#","#","#","#","#","#","M","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"SARDIS","direction":"down","row":2,"col":8,"clue":"One of the seven churches that John wrote a letter to","reference":"Revelation 3:1","verses":[{"reference":"Revelation 3:1","verses":[{"number":1,"text":"“To the angel of the church in Sardis write the following: “This is the solemn pronouncement of the one who holds the seven spirits of God and the seven stars: ‘I know your deeds, that you have a reputation that you are alive, but in reality you are dead."}]}]},
+    {"number":2,"answer":"TIBERIAS","direction":"across","row":6,"col":3,"clue":"City on the shore of the Sea of Galilee","reference":"John 6:1, 23","verses":[{"reference":"John 6:1","verses":[{"number":1,"text":"After this Jesus went away to the other side of the Sea of Galilee (also called the Sea of Tiberias)."}]},{"reference":"John 6:23","verses":[{"number":23,"text":"Other boats from Tiberias came to shore near the place where they had eaten the bread after the Lord had given thanks."}]}]},
+    {"number":3,"answer":"EPHRAIM","direction":"down","row":6,"col":6,"clue":"Town near the desert where Jesus stayed with his friends for a time","reference":"John 11:54","verses":[{"reference":"John 11:54","verses":[{"number":54,"text":"Thus Jesus no longer went around publicly among the Judeans, but went away from there to the region near the wilderness, to a town called Ephraim, and stayed there with his disciples."}]}]},
+    {"number":4,"answer":"SYCHAR","direction":"down","row":6,"col":10,"clue":"Town near Jacob's well, where Jesus talked with a woman","reference":"John 4:5-6","verses":[{"reference":"John 4:5-6","verses":[{"number":5,"text":"Now he came to a Samaritan town called Sychar, near the plot of land that Jacob had given to his son Joseph."},{"number":6,"text":"Jacob’s well was there, so Jesus, since he was tired from the journey, sat right down beside the well. It was about noon."}]}]},
+    {"number":5,"answer":"GAZA","direction":"across","row":10,"col":5,"clue":"City on the desert road where Philip met an official from Ethiopia","reference":"Acts 8:26-27","verses":[{"reference":"Acts 8:26-27","verses":[{"number":26,"text":"Then an angel of the Lord said to Philip, “Get up and go south on the road that goes down from Jerusalem to Gaza.” (This is a desert road.)"},{"number":27,"text":"So he got up and went. There he met an Ethiopian eunuch, a court official of Candace, queen of the Ethiopians, who was in charge of all her treasury. He had come to Jerusalem to worship,"}]}]}
+  ],
+  "letterBank": ["R","D","S","A","E","T","B","I","J","C","R","P","U","G","R","Y","L","G","B","T","U","R","T","Q","K","A","N","Z","H","V","J","T","A","I","A","R","S","M","M","N","M","S","J","B","H","R","H","H","I","I","D","Q","A","A"]
+}

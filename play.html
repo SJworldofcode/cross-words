@@ -6,38 +6,39 @@
   <title>Bible Crossword</title>
   <meta name="description" content="A kid-friendly Bible crossword with trivia clues.">
   <meta name="theme-color" content="#fff8e7">
+  <!-- Loads first so the page starts in the right colour theme (no flash) -->
+  <script src="js/theme.js"></script>
   <link rel="stylesheet" href="css/play.css">
 </head>
 <body>
   <header class="top">
     <h1 id="title">Loading puzzle...</h1>
     <p id="theme" class="theme"></p>
-    <p class="nav"><a href="index.html">&larr; All puzzles</a></p>
+    <div class="top-row">
+      <a href="index.html">&larr; All puzzles</a>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </div>
   </header>
 
   <main class="layout">
-    <!-- The grid. Cells are added by js/play.js -->
-    <section class="board" aria-label="Crossword grid">
-      <div id="grid" class="grid"></div>
+    <section class="board" aria-label="Crossword puzzle">
       <!-- The active clue only. Arrows step to the previous or next word. -->
       <div class="clue-panel">
         <button id="prev-clue" class="step" type="button" aria-label="Previous clue">&#9664;</button>
         <div class="clue-text">
           <p id="current-clue" class="current-clue" aria-live="polite"></p>
           <p id="current-ref" class="current-ref"></p>
-          <button id="show-verse" class="verse-btn" type="button" hidden>Show verse</button>
+          <div class="clue-actions">
+            <button id="show-verse" class="verse-btn" type="button" hidden>Show verse</button>
+            <button id="check-btn" class="check-btn" type="button">Check my answers</button>
+          </div>
         </div>
         <button id="next-clue" class="step" type="button" aria-label="Next clue">&#9654;</button>
       </div>
 
-      <!-- Letter bank: tap a letter to put it in the selected square.
-           Tap a filled square (when it is already selected) to clear it. -->
-      <section class="bank-wrap" aria-label="Letter bank">
-        <h2>Letters</h2>
-        <div id="letter-bank" class="bank"></div>
-      </section>
+      <!-- The grid. Cells are added by js/play.js -->
+      <div id="grid" class="grid"></div>
     </section>
-
   </main>
 
   <!-- Verse popup. Opened by the "Show verse" button. -->

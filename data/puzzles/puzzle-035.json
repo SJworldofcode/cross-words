@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-035",
+  "title": "Blessed Are",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","P","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","U","#","#","#","B","#","#","#","#"],
+    ["#","#","#","M","#","#","R","#","#","#","L","#","#","#","#"],
+    ["#","#","P","E","A","C","E","M","A","K","E","R","#","#","#"],
+    ["#","#","#","R","#","#","#","#","#","#","S","#","#","#","#"],
+    ["#","#","#","C","#","#","#","#","#","#","S","#","#","#","#"],
+    ["#","#","#","Y","#","#","#","#","M","E","E","K","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","D","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"PURE","direction":"down","row":3,"col":6,"clue":"Clean in heart, which Jesus said lets us see God","reference":"Matthew 5:8","verses":[{"reference":"Matthew 5:8","verses":[{"number":8,"text":"Blessed are the pure in heart, for they will see God."}]}]},
+    {"number":2,"answer":"BLESSED","direction":"down","row":4,"col":10,"clue":"The word Jesus used to begin each of his blessings","reference":"Matthew 5:3-11","verses":[{"reference":"Matthew 5:3-11","verses":[{"number":3,"text":"“Blessed are the poor in spirit, for the kingdom of heaven belongs to them."},{"number":4,"text":"Blessed are those who mourn, for they will be comforted."},{"number":5,"text":"Blessed are the meek, for they will inherit the earth."},{"number":6,"text":"Blessed are those who hunger and thirst for righteousness, for they will be satisfied."},{"number":7,"text":"Blessed are the merciful, for they will be shown mercy."},{"number":8,"text":"Blessed are the pure in heart, for they will see God."},{"number":9,"text":"Blessed are the peacemakers, for they will be called the children of God."},{"number":10,"text":"Blessed are those who are persecuted for righteousness, for the kingdom of heaven belongs to them."},{"number":11,"text":"Blessed are you when people insult you and persecute you and say all kinds of evil things about you falsely on account of me."}]}]},
+    {"number":3,"answer":"MERCY","direction":"down","row":5,"col":3,"clue":"Kindness to someone who does not deserve punishment","reference":"Matthew 5:7","verses":[{"reference":"Matthew 5:7","verses":[{"number":7,"text":"Blessed are the merciful, for they will be shown mercy."}]}]},
+    {"number":4,"answer":"PEACEMAKER","direction":"across","row":6,"col":2,"clue":"Person who brings people together and helps them make peace","reference":"Matthew 5:9","verses":[{"reference":"Matthew 5:9","verses":[{"number":9,"text":"Blessed are the peacemakers, for they will be called the children of God."}]}]},
+    {"number":5,"answer":"MEEK","direction":"across","row":9,"col":8,"clue":"Gentle and humble, the kind of people who will inherit the earth","reference":"Matthew 5:5","verses":[{"reference":"Matthew 5:5","verses":[{"number":5,"text":"Blessed are the meek, for they will inherit the earth."}]}]}
+  ],
+  "letterBank": ["G","C","R","U","K","L","E","P","B","A","J","B","M","A","D","M","S","K","V","Q","E","J","T","N","U","T","R","H","R","U","L","Y","E","P","D","B","J","K","E","H","R","E","R","N","I","Q","C","M","A","M","S","M"]
+}

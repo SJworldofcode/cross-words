@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-035",
+  "title": "Blessed Are",
+  "theme": "themes",
+  "words": [
+    { "answer": "BLESSED", "clue": "The word Jesus used to begin each of his blessings", "reference": "Matthew 5:3-11" },
+    { "answer": "MERCY", "clue": "Kindness to someone who does not deserve punishment", "reference": "Matthew 5:7" },
+    { "answer": "MEEK", "clue": "Gentle and humble, the kind of people who will inherit the earth", "reference": "Matthew 5:5" },
+    { "answer": "PURE", "clue": "Clean in heart, which Jesus said lets us see God", "reference": "Matthew 5:8" },
+    { "answer": "PEACEMAKER", "clue": "Person who brings people together and helps them make peace", "reference": "Matthew 5:9" }
+  ]
+}

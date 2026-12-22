@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-037",
+  "title": "Towns Around Galilee",
+  "theme": "locations",
+  "words": [
+    { "answer": "TIBERIAS", "clue": "City on the shore of the Sea of Galilee", "reference": "John 6:1, 23" },
+    { "answer": "EPHRAIM", "clue": "Town near the desert where Jesus stayed with his friends for a time", "reference": "John 11:54" },
+    { "answer": "SYCHAR", "clue": "Town near Jacob's well, where Jesus talked with a woman", "reference": "John 4:5-6" },
+    { "answer": "GAZA", "clue": "City on the desert road where Philip met an official from Ethiopia", "reference": "Acts 8:26-27" },
+    { "answer": "SARDIS", "clue": "One of the seven churches that John wrote a letter to", "reference": "Revelation 3:1" }
+  ]
+}

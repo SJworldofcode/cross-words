@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-043",
+  "title": "Joy and Hope",
+  "theme": "themes",
+  "words": [
+    { "answer": "REJOICE", "clue": "Being very glad, even when things are hard", "reference": "Philippians 4:4" },
+    { "answer": "HEAVEN", "clue": "God's home, where Jesus went to prepare a place for us", "reference": "John 14:2-3" },
+    { "answer": "RESURRECTION", "clue": "Jesus rising from the dead, which gives us eternal life", "reference": "John 11:25" },
+    { "answer": "SALVATION", "clue": "Being rescued from sin through Jesus", "reference": "Acts 4:12" },
+    { "answer": "BELIEVE", "clue": "To trust in Jesus, which brings eternal life", "reference": "John 3:16" },
+    { "answer": "GLORY", "clue": "Honor and greatness that belong to God, shown in the sky and the world", "reference": "Psalm 19:1" }
+  ]
+}

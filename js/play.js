@@ -21,14 +21,13 @@
     verseTitle: document.getElementById('verse-title'),
     verseBody: document.getElementById('verse-body'),
     keys: document.getElementById('key-catcher'),
-    bank: document.getElementById('letter-bank'),
+    checkBtn: document.getElementById('check-btn'),
   };
 
   // ---------- State ----------
   let puzzle = null;        // the puzzle JSON
   let cellWords = null;     // cellWords[r][c] = { across: word or null, down: word or null }
   let cellEls = null;       // cellEls[r][c] = { box, letter } (DOM pieces for each square)
-  let bankTiles = [];       // the letter bank buttons: { button, letter }
   let startedAt = null;     // time of the first letter placed (for the solve timer)
   let wasSolved = false;    // was the whole grid correct the last time we checked?
   let lastSolve = null;     // { seconds, best } from the most recent solve
@@ -78,7 +77,6 @@
 
     buildBoard();
     wireClueButtons();
-    buildLetterBank();
 
     // Start on the first word.
     selectWord(puzzle.words[0]);
@@ -156,6 +154,7 @@
     els.prevClue.addEventListener('click', () => stepWord(-1));
     els.nextClue.addEventListener('click', () => stepWord(1));
     els.showVerse.addEventListener('click', showVerseForCurrentWord);
+    els.checkBtn.addEventListener('click', checkAnswers);
   }
 
   // Opens the popup with the NET text for the active clue's reference.
@@ -197,50 +196,23 @@
     selectWord(words[next]);
   }
 
-  // One button per letter in the bank. The bank order is already shuffled in the JSON.
-  function buildLetterBank() {
-    for (const letter of puzzle.letterBank) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'tile';
-      button.textContent = letter;
-      button.addEventListener('click', () => onTileClick(letter));
-      els.bank.appendChild(button);
-      bankTiles.push({ button, letter });
-    }
-  }
+  // "Check my answers": counts the squares that are wrong or still empty.
+  // It does not say which squares, so the child can still work them out.
+  function checkAnswers() {
+    if (isSolved()) return;   // already complete; the completion message is showing
 
-  // Tapping a bank letter puts it in the selected square, then moves on.
-  function onTileClick(letter) {
-    if (!selected) return;
-    // Only letters that are still free can be used (see updateBank).
-    const tile = bankTiles.find((t) => t.letter === letter && !t.button.disabled);
-    if (!tile) return;
-    markStarted();
-    entries[selected.r][selected.c] = letter;
-    moveInWord(1);
-    updateView();
-    // No focusKeyboard() here: on phones it would pop up the keyboard after each tile.
-  }
-
-  // Shows which bank letters are in use. The first N tiles of a letter count as
-  // used, where N is how many of that letter are on the board. This is worked out
-  // from the board every time, so typing and tapping always agree.
-  function updateBank() {
-    const onBoard = {};
-    for (const row of entries) {
-      for (const ch of row) {
-        if (ch) onBoard[ch] = (onBoard[ch] || 0) + 1;
+    let wrong = 0;
+    let empty = 0;
+    for (let r = 0; r < puzzle.size.rows; r++) {
+      for (let c = 0; c < puzzle.size.cols; c++) {
+        if (puzzle.grid[r][c] === '#') continue;
+        if (!entries[r][c]) empty++;
+        else if (entries[r][c] !== puzzle.grid[r][c]) wrong++;
       }
     }
-    const seen = {};
-    for (const tile of bankTiles) {
-      seen[tile.letter] = (seen[tile.letter] || 0) + 1;
-      const used = seen[tile.letter] <= (onBoard[tile.letter] || 0);
-      tile.button.disabled = used;
-      tile.button.setAttribute('aria-label', `Letter ${tile.letter}${used ? ', already used' : ''}`);
-      tile.button.classList.toggle('used', used);
-    }
+    const squares = (n) => (n === 1 ? '1 square' : `${n} squares`);
+    els.currentRef.textContent =
+      `Not finished yet: ${squares(wrong)} wrong, ${squares(empty)} empty.`;
   }
 
   // ---------- Selection ----------
@@ -441,7 +413,6 @@
       }
     }
 
-    updateBank();
     checkSolved();
 
     // Show only the active clue under the board.

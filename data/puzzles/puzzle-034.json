@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-034",
+  "title": "Holy Places",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","C","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","A","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","E","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","S","#","T","#","#","#","#"],
+    ["#","#","#","#","#","B","#","K","A","D","E","S","H","#","#"],
+    ["#","#","#","#","#","A","#","#","R","#","M","#","#","#","#"],
+    ["#","#","#","#","#","B","#","#","E","#","P","#","#","#","#"],
+    ["#","#","T","A","B","E","R","N","A","C","L","E","#","#","#"],
+    ["#","#","#","#","#","L","#","#","#","#","E","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"CAESAREA","direction":"down","row":3,"col":8,"clue":"Coastal city where Cornelius lived","reference":"Acts 10:1","verses":[{"reference":"Acts 10:1","verses":[{"number":1,"text":"Now there was a man in Caesarea named Cornelius, a centurion of what was known as the Italian Cohort."}]}]},
+    {"number":2,"answer":"TEMPLE","direction":"down","row":6,"col":10,"clue":"The large house of worship in Jerusalem that Solomon built","reference":"1 Kings 6:1-2","verses":[{"reference":"1 Kings 6:1-2","verses":[{"number":1,"text":"In the four hundred and eightieth year after the Israelites left Egypt, in the fourth year of Solomon’s reign over Israel, during the month Ziv (the second month), he began building the Lord’s temple."},{"number":2,"text":"The temple King Solomon built for the Lord was 90 feet long, 30 feet wide, and 45 feet high."}]}]},
+    {"number":3,"answer":"BABEL","direction":"down","row":7,"col":5,"clue":"City where people tried to build a tower up to heaven","reference":"Genesis 11:4-9","verses":[{"reference":"Genesis 11:4-9","verses":[{"number":4,"text":"Then they said, “Come, let’s build ourselves a city and a tower with its top in the heavens so that we may make a name for ourselves. Otherwise we will be scattered across the face of the entire earth.”"},{"number":5,"text":"But the Lord came down to see the city and the tower that the people had started building."},{"number":6,"text":"And the Lord said, “If as one people all sharing a common language they have begun to do this, then nothing they plan to do will be beyond them."},{"number":7,"text":"Come, let’s go down and confuse their language so they won’t be able to understand each other.”"},{"number":8,"text":"So the Lord scattered them from there across the face of the entire earth, and they stopped building the city."},{"number":9,"text":"That is why its name was called Babel—because there the Lord confused the language of the entire world, and from there the Lord scattered them across the face of the entire earth."}]}]},
+    {"number":4,"answer":"KADESH","direction":"across","row":7,"col":7,"clue":"Desert place where Moses sent spies into the Promised Land","reference":"Numbers 13:26","verses":[{"reference":"Numbers 13:26","verses":[{"number":26,"text":"They came back to Moses and Aaron and to the whole community of the Israelites in the wilderness of Paran at Kadesh. They reported to the whole community and showed the fruit of the land."}]}]},
+    {"number":5,"answer":"TABERNACLE","direction":"across","row":10,"col":2,"clue":"Movable tent where God's people worshiped during their journey","reference":"Exodus 25:8-9","verses":[{"reference":"Exodus 25:8-9","verses":[{"number":8,"text":"Let them make for me a sanctuary, so that I may live among them."},{"number":9,"text":"According to all that I am showing you—the pattern of the tabernacle and the pattern of all its furnishings—you must make it exactly so."}]}]}
+  ],
+  "letterBank": ["B","B","M","F","B","Y","A","S","P","T","E","B","A","L","H","T","R","U","I","H","B","L","A","D","L","A","C","A","C","E","I","E","R","L","C","D","L","R","N","D","O","E","E","C","D","E","X","L","T","S","T","E","M","I","K","B","A","A","E","N"]
+}

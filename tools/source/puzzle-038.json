@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-038",
+  "title": "God Made the World",
+  "theme": "themes",
+  "words": [
+    { "answer": "SEASONS", "clue": "Times of the year, such as summer and winter, that God set up", "reference": "Genesis 1:14" },
+    { "answer": "RAIN", "clue": "Water that God sends down from the clouds to the earth", "reference": "Matthew 5:45" },
+    { "answer": "STARS", "clue": "Lights God made in the night sky", "reference": "Genesis 1:16" },
+    { "answer": "HARVEST", "clue": "Time when crops are gathered in, which God promised would never stop", "reference": "Genesis 8:22" },
+    { "answer": "BREATH", "clue": "What God breathed into the first man to give him life", "reference": "Genesis 2:7" },
+    { "answer": "SEAS", "clue": "Large bodies of water that God gathered together", "reference": "Genesis 1:10" }
+  ]
+}

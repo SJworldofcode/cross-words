@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-036",
+  "title": "Brave Hearts",
+  "theme": "characters",
+  "words": [
+    { "answer": "BARAK", "clue": "Army leader who went into battle with Deborah", "reference": "Judges 4:6-8" },
+    { "answer": "NAAMAN", "clue": "Army officer who was healed after washing in the Jordan River", "reference": "2 Kings 5:14" },
+    { "answer": "OBADIAH", "clue": "Servant of the king who hid God's prophets from danger", "reference": "1 Kings 18:3-4" },
+    { "answer": "MICAH", "clue": "Prophet who said God wants us to act justly, love mercy, and walk humbly", "reference": "Micah 6:8" },
+    { "answer": "AMOS", "clue": "Shepherd who became a prophet and spoke God's message to Israel", "reference": "Amos 7:14-15" },
+    { "answer": "JOEL", "clue": "Prophet who said God would pour out his Spirit on all people", "reference": "Joel 2:28" }
+  ]
+}

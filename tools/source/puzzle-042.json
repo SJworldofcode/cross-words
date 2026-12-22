@@ -1,0 +1,12 @@
+{
+  "id": "puzzle-042",
+  "title": "Nations of the Bible",
+  "theme": "locations",
+  "words": [
+    { "answer": "PERSIA", "clue": "Empire whose king Cyrus let God's people go home", "reference": "Ezra 1:1-3" },
+    { "answer": "ASSYRIA", "clue": "Powerful empire that took the northern kingdom of Israel captive", "reference": "2 Kings 17:6" },
+    { "answer": "EDOM", "clue": "Land where Esau's family lived", "reference": "Genesis 36:8" },
+    { "answer": "PHILISTIA", "clue": "Land of the Philistines, where the giant Goliath came from", "reference": "1 Samuel 17:4" },
+    { "answer": "GALATIA", "clue": "Region where Paul wrote a letter to the churches", "reference": "Galatians 1:2" }
+  ]
+}

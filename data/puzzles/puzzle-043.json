@@ -1,0 +1,32 @@
+{
+  "id": "puzzle-043",
+  "title": "Joy and Hope",
+  "theme": "themes",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","S","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","A","#","#","#","#"],
+    ["#","#","H","#","#","#","#","B","#","G","L","O","R","Y","#"],
+    ["#","R","E","J","O","I","C","E","#","#","V","#","#","#","#"],
+    ["#","#","A","#","#","#","#","L","#","#","A","#","#","#","#"],
+    ["#","#","V","#","#","#","#","I","#","#","T","#","#","#","#"],
+    ["#","R","E","S","U","R","R","E","C","T","I","O","N","#","#"],
+    ["#","#","N","#","#","#","#","V","#","#","O","#","#","#","#"],
+    ["#","#","#","#","#","#","#","E","#","#","N","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"SALVATION","direction":"down","row":3,"col":10,"clue":"Being rescued from sin through Jesus","reference":"Acts 4:12","verses":[{"reference":"Acts 4:12","verses":[{"number":12,"text":"And there is salvation in no one else, for there is no other name under heaven given among people by which we must be saved.”"}]}]},
+    {"number":2,"answer":"HEAVEN","direction":"down","row":5,"col":2,"clue":"God's home, where Jesus went to prepare a place for us","reference":"John 14:2-3","verses":[{"reference":"John 14:2-3","verses":[{"number":2,"text":"There are many dwelling places in my Father’s house. Otherwise, I would have told you, because I am going away to make ready a place for you."},{"number":3,"text":"And if I go and make ready a place for you, I will come again and take you to be with me, so that where I am you may be too."}]}]},
+    {"number":3,"answer":"BELIEVE","direction":"down","row":5,"col":7,"clue":"To trust in Jesus, which brings eternal life","reference":"John 3:16","verses":[{"reference":"John 3:16","verses":[{"number":16,"text":"For this is the way God loved the world: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life."}]}]},
+    {"number":4,"answer":"GLORY","direction":"across","row":5,"col":9,"clue":"Honor and greatness that belong to God, shown in the sky and the world","reference":"Psalm 19:1","verses":[{"reference":"Psalm 19:1","verses":[{"number":1,"text":"For the music director, a psalm of David. The heavens declare the glory of God; the sky displays his handiwork."}]}]},
+    {"number":5,"answer":"REJOICE","direction":"across","row":6,"col":1,"clue":"Being very glad, even when things are hard","reference":"Philippians 4:4","verses":[{"reference":"Philippians 4:4","verses":[{"number":4,"text":"Rejoice in the Lord always. Again I say, rejoice!"}]}]},
+    {"number":6,"answer":"RESURRECTION","direction":"across","row":9,"col":1,"clue":"Jesus rising from the dead, which gives us eternal life","reference":"John 11:25","verses":[{"reference":"John 11:25","verses":[{"number":25,"text":"Jesus said to her, “I am the resurrection and the life. The one who believes in me will live even if he dies,"}]}]}
+  ],
+  "letterBank": ["R","V","S","W","E","Z","V","R","D","T","J","A","Q","Y","I","T","E","H","B","N","V","G","Y","V","S","O","E","E","O","L","L","U","T","S","T","E","M","C","H","N","A","H","Q","V","H","U","R","G","C","E","O","N","A","E","L","R","D","W","I","R","T","J","E","F","C","B","W","O","A","Q","N","I","I","P","L","I","Y","Q","I","E"]
+}

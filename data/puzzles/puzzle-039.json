@@ -1,0 +1,31 @@
+{
+  "id": "puzzle-039",
+  "title": "Journey Out of Egypt",
+  "theme": "locations",
+  "size": {"rows":15,"cols":15},
+  "grid": [
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","R","A","M","E","S","E","S","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","U","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","C","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","C","#","#","#","#","#","#","#"],
+    ["#","#","#","#","H","#","#","O","#","#","E","#","#","#","#"],
+    ["#","#","#","#","O","#","#","T","#","#","L","#","#","#","#"],
+    ["#","#","#","#","R","E","P","H","I","D","I","M","#","#","#"],
+    ["#","#","#","#","E","#","#","#","#","#","M","#","#","#","#"],
+    ["#","#","#","#","B","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"],
+    ["#","#","#","#","#","#","#","#","#","#","#","#","#","#","#"]
+  ],
+  "words": [
+    {"number":1,"answer":"RAMESES","direction":"across","row":3,"col":3,"clue":"City where the Israelites set out from Egypt","reference":"Exodus 12:37","verses":[{"reference":"Exodus 12:37","verses":[{"number":37,"text":"The Israelites journeyed from Rameses to Sukkoth. There were about 600,000 men on foot, plus their dependents."}]}]},
+    {"number":2,"answer":"SUCCOTH","direction":"down","row":3,"col":7,"clue":"First stop after the Israelites left Egypt","reference":"Exodus 12:37","verses":[{"reference":"Exodus 12:37","verses":[{"number":37,"text":"The Israelites journeyed from Rameses to Sukkoth. There were about 600,000 men on foot, plus their dependents."}]}]},
+    {"number":3,"answer":"HOREB","direction":"down","row":7,"col":4,"clue":"Mountain where God spoke to Moses from a burning bush","reference":"Exodus 3:1-2","verses":[{"reference":"Exodus 3:1-2","verses":[{"number":1,"text":"Now Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian, and he led the flock to the far side of the desert and came to the mountain of God, to Horeb."},{"number":2,"text":"The angel of the Lord appeared to him in a flame of fire from within a bush. He looked, and the bush was ablaze with fire, but it was not being consumed!"}]}]},
+    {"number":4,"answer":"ELIM","direction":"down","row":7,"col":10,"clue":"Oasis with twelve springs of water and seventy palm trees","reference":"Exodus 15:27","verses":[{"reference":"Exodus 15:27","verses":[{"number":27,"text":"Then they came to Elim, where there were twelve wells of water and seventy palm trees, and they camped there by the water."}]}]},
+    {"number":5,"answer":"REPHIDIM","direction":"across","row":9,"col":4,"clue":"Place where God gave water from a rock when the people were thirsty","reference":"Exodus 17:1-6","verses":[{"reference":"Exodus 17:1-6","verses":[{"number":1,"text":"The whole community of the Israelites traveled on their journey from the wilderness of Sin according to the Lord’s instruction, and they pitched camp in Rephidim. Now there was no water for the people to drink."},{"number":2,"text":"So the people contended with Moses, and they said, “Give us water to drink!” Moses said to them, “Why do you contend with me? Why do you test the Lord?”"},{"number":3,"text":"But the people were very thirsty there for water, and they murmured against Moses and said, “Why in the world did you bring us up from Egypt—to kill us and our children and our cattle with thirst?”"},{"number":4,"text":"Then Moses cried out to the Lord, “What will I do with this people?—a little more and they will stone me!”"},{"number":5,"text":"The Lord said to Moses, “Go over before the people; take with you some of the elders of Israel and take in your hand your staff with which you struck the Nile and go."},{"number":6,"text":"I will be standing before you there on the rock in Horeb, and you will strike the rock, and water will come out of it so that the people may drink.” And Moses did so in plain view of the elders of Israel."}]}]}
+  ],
+  "letterBank": ["R","D","O","M","U","T","S","E","J","R","C","E","U","G","M","T","L","H","B","T","U","R","S","Q","K","H","N","D","P","V","J","T","A","E","I","M","R","M","M","N","B","O","J","B","L","E","H","H","I","C","E","Q","A","I"]
+}

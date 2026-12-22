@@ -1,0 +1,13 @@
+{
+  "id": "puzzle-041",
+  "title": "Bold Believers",
+  "theme": "characters",
+  "words": [
+    { "answer": "SAMSON", "clue": "Strong judge of Israel whose strength came from God", "reference": "Judges 13:24-25" },
+    { "answer": "JOASH", "clue": "Young king who repaired the Temple", "reference": "2 Chronicles 24:1-2" },
+    { "answer": "ELIEZER", "clue": "Servant who went to find a wife for Isaac", "reference": "Genesis 24:2-4" },
+    { "answer": "LEVI", "clue": "Tax collector whom Jesus called to follow him", "reference": "Mark 2:14" },
+    { "answer": "ABEDNEGO", "clue": "Friend of Daniel who trusted God in a fiery furnace", "reference": "Daniel 3:26-28" },
+    { "answer": "ELKANAH", "clue": "Husband of Hannah, who went every year to worship at Shiloh", "reference": "1 Samuel 1:1-3" }
+  ]
+}
