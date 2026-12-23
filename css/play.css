@@ -120,6 +120,13 @@ body {
   touch-action: manipulation;
 }
 
+/* The "Puzzle list" link is styled like the Check button */
+a.list-btn {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
 .check-btn:hover { background: var(--hover); }
 .check-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
