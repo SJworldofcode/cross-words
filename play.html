@@ -16,7 +16,10 @@
     <header class="bar">
       <a href="index.html" class="check-btn list-btn">Puzzle list</a>
       <h1 id="title" class="title">Loading puzzle...</h1>
-      <button id="check-btn" class="check-btn" type="button">Check</button>
+      <div class="bar-actions">
+        <button id="hint-btn" class="check-btn hint-btn" type="button" aria-label="Show the letter for the selected square">?</button>
+        <button id="check-btn" class="check-btn" type="button">Check</button>
+      </div>
     </header>
 
     <!-- The active clue. Arrows step to the previous or next word. -->

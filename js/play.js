@@ -18,6 +18,7 @@
     prevClue: document.getElementById('prev-clue'),
     nextClue: document.getElementById('next-clue'),
     checkBtn: document.getElementById('check-btn'),
+    hintBtn: document.getElementById('hint-btn'),
     letterBar: document.getElementById('letter-bar'),
     verseDialog: document.getElementById('verse-dialog'),
     verseTitle: document.getElementById('verse-title'),
@@ -26,7 +27,6 @@
     verseClose: document.getElementById('verse-close'),
   };
 
-  const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   const STEP = {
     across: { dr: 0, dc: 1 },
     down: { dr: 1, dc: 0 },
@@ -158,16 +158,33 @@
     }
   }
 
-  // The A–Z letter bar, in ABC order. A tile can be tapped any number of times.
+  // The on-screen keyboard, in QWERTY order. Each key can be tapped any number of times.
+  // The last row ends with ⌫ (clear the selected square). The ? hint button is in the top bar.
+  const KEY_ROWS = [
+    ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
+    ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L'],
+    ['Z', 'X', 'C', 'V', 'B', 'N', 'M', '⌫'],
+  ];
+
   function buildLetterBar() {
-    for (const letter of ALPHABET) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'letter-key';
-      button.textContent = letter;
-      button.setAttribute('aria-label', `Letter ${letter}`);
-      button.addEventListener('click', () => typeLetter(letter));
-      els.letterBar.appendChild(button);
+    for (const keys of KEY_ROWS) {
+      const row = document.createElement('div');
+      row.className = 'key-row';
+      for (const key of keys) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'letter-key';
+        button.textContent = key;
+        if (key === '⌫') {
+          button.setAttribute('aria-label', 'Clear square');
+          button.addEventListener('click', backspace);
+        } else {
+          button.setAttribute('aria-label', `Letter ${key}`);
+          button.addEventListener('click', () => typeLetter(key));
+        }
+        row.appendChild(button);
+      }
+      els.letterBar.appendChild(row);
     }
   }
 
@@ -175,6 +192,7 @@
     els.prevClue.addEventListener('click', () => stepWord(-1));
     els.nextClue.addEventListener('click', () => stepWord(1));
     els.checkBtn.addEventListener('click', checkAnswers);
+    els.hintBtn.addEventListener('click', revealLetter);
     els.currentRef.addEventListener('click', openVerse);
     els.verseClose.addEventListener('click', () => els.verseDialog.close());
 
@@ -315,19 +333,30 @@
     updateView();
   }
 
-  // Tapping a filled square clears it. Tapping an empty square selects it;
-  // tapping the selected empty square again switches across/down.
+  // Tapping a square selects it and keeps the current direction where possible.
+  // Tapping the selected square again switches across/down. Tapping never clears a
+  // letter, so a letter shared by two words is safe; use ⌫ to clear.
   function onSquareClick(r, c) {
-    if (entries[r][c]) {
-      entries[r][c] = '';
-      selected = { r, c };
-      direction = pickDirection(r, c, direction);
-    } else if (selected && selected.r === r && selected.c === c) {
+    if (selected && selected.r === r && selected.c === c) {
       direction = pickDirection(r, c, otherDirection(direction));
     } else {
       selected = { r, c };
       direction = pickDirection(r, c, direction);
     }
+    updateView();
+  }
+
+  // The ? key: fills the selected square with its correct letter.
+  function revealLetter() {
+    if (!selected) {
+      setStatus('Tap a square first, then tap ?');
+      return;
+    }
+    const { r, c } = selected;
+    if (entries[r][c] === puzzle.grid[r][c]) return;   // already correct
+    markStarted();
+    entries[r][c] = puzzle.grid[r][c];
+    moveInWord(1);
     updateView();
   }
 

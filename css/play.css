@@ -127,6 +127,18 @@ a.list-btn {
   text-decoration: none;
 }
 
+/* Check and ? sit together on the right of the top bar */
+.bar-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* The ? button is square, the same height as Check */
+.hint-btn {
+  min-width: 44px;
+  padding: 6px 0;
+}
+
 .check-btn:hover { background: var(--hover); }
 .check-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
@@ -272,13 +284,22 @@ a.list-btn {
 /* A to Z letter bar: 9 per row, in ABC order. Fits in three rows. */
 .letters { margin-top: 2px; }
 
+/* QWERTY rows: 10, 9 and 9 keys. Each key shares its row's width equally. */
 .letter-bar {
-  display: grid;
-  grid-template-columns: repeat(9, minmax(0, 1fr));
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.key-row {
+  display: flex;
+  justify-content: center;
   gap: 4px;
 }
 
 .letter-key {
+  flex: 1 1 0;
+  min-width: 0;
   min-height: 40px;
   padding: 0;
   font: inherit;
