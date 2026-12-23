@@ -13,6 +13,8 @@ const CACHE_FILE = path.join(__dirname, '..', 'cache', 'net-verses.json');
 const API = 'https://labs.bible.org/api/';
 const PAUSE_MS = 300;   // short pause between requests, to be polite to the service
 
+// TODO: confirm NET Bible's terms of use (and this credit wording) before release.
+// Verse text is stored in the puzzle files, so it is published with the site.
 // Credit shown with every verse. Check the exact wording against NET's current terms.
 const ATTRIBUTION =
   'Scripture quoted from the NET Bible® copyright ©1996-2019 by Biblical Studies Press, L.L.C. netbible.com. All rights reserved.';

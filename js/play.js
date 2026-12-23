@@ -1,8 +1,9 @@
 // play.js
-// Loads one puzzle and handles the board: showing the grid, selecting squares
-// and clues, and typing with a keyboard, touch keyboard, or mouse.
+// Loads one puzzle and handles the board: the grid, the active clue, the letter bar,
+// a physical keyboard, Check, and the verse popup.
 //
-// Puzzle is picked from the URL, e.g. play.html?id=puzzle-002 (default puzzle-001).
+// The puzzle is picked from the URL, e.g. play.html?id=puzzle-002 (default puzzle-001).
+// No text box is used for input, so the phone's on-screen keyboard never opens.
 
 (function () {
   'use strict';
@@ -10,30 +11,39 @@
   // ---------- Page elements ----------
   const els = {
     title: document.getElementById('title'),
-    theme: document.getElementById('theme'),
     grid: document.getElementById('grid'),
     currentClue: document.getElementById('current-clue'),
-    currentRef: document.getElementById('current-ref'),
+    currentRef: document.getElementById('current-ref'),   // the reference, as a link
+    status: document.getElementById('status'),
     prevClue: document.getElementById('prev-clue'),
     nextClue: document.getElementById('next-clue'),
-    showVerse: document.getElementById('show-verse'),
+    checkBtn: document.getElementById('check-btn'),
+    letterBar: document.getElementById('letter-bar'),
     verseDialog: document.getElementById('verse-dialog'),
     verseTitle: document.getElementById('verse-title'),
     verseBody: document.getElementById('verse-body'),
-    keys: document.getElementById('key-catcher'),
-    checkBtn: document.getElementById('check-btn'),
+    readMore: document.getElementById('read-more'),
+    verseClose: document.getElementById('verse-close'),
+  };
+
+  const ALPHABET = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  const STEP = {
+    across: { dr: 0, dc: 1 },
+    down: { dr: 1, dc: 0 },
   };
 
   // ---------- State ----------
   let puzzle = null;        // the puzzle JSON
   let cellWords = null;     // cellWords[r][c] = { across: word or null, down: word or null }
-  let cellEls = null;       // cellEls[r][c] = { box, letter } (DOM pieces for each square)
-  let startedAt = null;     // time of the first letter placed (for the solve timer)
-  let wasSolved = false;    // was the whole grid correct the last time we checked?
-  let lastSolve = null;     // { seconds, best } from the most recent solve
+  let cellEls = null;       // cellEls[r][c] = { box, letter, mark } (DOM pieces for each square)
   let entries = null;       // entries[r][c] = letter the player typed ('' if empty)
   let selected = null;      // { r, c } = the square being typed in
   let direction = 'across'; // 'across' or 'down' = which word is active
+  let flagged = null;       // squares marked by the last Check: flagged[r][c] = true, or null
+  let startedAt = null;     // time of the first letter placed (for the solve timer)
+  let wasSolved = false;    // was the whole grid correct the last time we checked?
+  let lastSolve = null;     // { seconds, best } from the most recent solve
+  let verseOpener = null;   // the reference link that opened the popup (focus returns here)
 
   // ---------- Start ----------
   const puzzleId = new URLSearchParams(window.location.search).get('id') || 'puzzle-001';
@@ -61,7 +71,6 @@
     const { rows, cols } = puzzle.size;
 
     els.title.textContent = puzzle.title;
-    els.theme.textContent = `Theme: ${puzzle.theme}`;
     document.title = `${puzzle.title} - Bible Crossword`;
 
     // Empty answers for the player.
@@ -76,7 +85,8 @@
     }
 
     buildBoard();
-    wireClueButtons();
+    buildLetterBar();
+    wireControls();
 
     // Start on the first word.
     selectWord(puzzle.words[0]);
@@ -100,11 +110,6 @@
     }
     return cells;
   }
-
-  const STEP = {
-    across: { dr: 0, dc: 1 },
-    down: { dr: 1, dc: 0 },
-  };
 
   function buildBoard() {
     const { rows, cols } = puzzle.size;
@@ -139,34 +144,74 @@
           letter.className = 'letter';
           box.appendChild(letter);
 
+          // Small text cue (✗ or ?) shown on squares flagged by Check, for colour-blind players.
+          const mark = document.createElement('span');
+          mark.className = 'mark';
+          box.appendChild(mark);
+
           box.setAttribute('role', 'button');
           box.addEventListener('click', () => onSquareClick(r, c));
-          cellEls[r][c] = { box, letter };
+          cellEls[r][c] = { box, letter, mark };
         }
         els.grid.appendChild(box);
       }
     }
   }
 
-  // The previous and next buttons step through the words in puzzle order.
-  // They do not move the keyboard focus, so phones do not pop up the keyboard.
-  function wireClueButtons() {
+  // The A–Z letter bar, in ABC order. A tile can be tapped any number of times.
+  function buildLetterBar() {
+    for (const letter of ALPHABET) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'letter-key';
+      button.textContent = letter;
+      button.setAttribute('aria-label', `Letter ${letter}`);
+      button.addEventListener('click', () => typeLetter(letter));
+      els.letterBar.appendChild(button);
+    }
+  }
+
+  function wireControls() {
     els.prevClue.addEventListener('click', () => stepWord(-1));
     els.nextClue.addEventListener('click', () => stepWord(1));
-    els.showVerse.addEventListener('click', showVerseForCurrentWord);
     els.checkBtn.addEventListener('click', checkAnswers);
+    els.currentRef.addEventListener('click', openVerse);
+    els.verseClose.addEventListener('click', () => els.verseDialog.close());
+
+    // Tapping the dark area outside the popup closes it. (The popup's content
+    // sits in an inner box, so taps inside it have a different target.)
+    els.verseDialog.addEventListener('click', (event) => {
+      if (event.target === els.verseDialog) els.verseDialog.close();
+    });
+
+    // Closing the popup, by any method, returns focus to the reference link.
+    // Escape closes the popup natively; the browser keeps focus inside it while open.
+    els.verseDialog.addEventListener('close', () => {
+      if (verseOpener) verseOpener.focus();
+    });
+
+    // Physical keyboard (laptops, tablets with a keyboard attached).
+    document.addEventListener('keydown', onKey);
   }
 
   // Opens the popup with the NET text for the active clue's reference.
-  function showVerseForCurrentWord() {
+  function openVerse() {
     const w = currentWord();
-    if (!w || !w.verses) return;
+    if (!w) return;
+    verseOpener = els.currentRef;
 
     els.verseTitle.textContent = w.reference;
     els.verseBody.textContent = '';
 
+    if (!w.verses || w.verses.length === 0) {
+      // TODO: verse text missing for this reference. Add it to the puzzle data before release.
+      const missing = document.createElement('p');
+      missing.textContent = 'Verse text is not available yet.';
+      els.verseBody.appendChild(missing);
+    }
+
     // A clue can cover more than one passage (e.g. "Jonah 1:1-3, 17").
-    for (const passage of w.verses) {
+    for (const passage of w.verses || []) {
       const heading = document.createElement('p');
       heading.className = 'passage-ref';
       heading.textContent = passage.reference;
@@ -183,6 +228,9 @@
       }
     }
 
+    // TODO: confirm the NET Bible link format before release.
+    els.readMore.href = `https://netbible.org/bible/${encodeURIComponent(w.reference)}`;
+
     els.verseDialog.showModal();
   }
 
@@ -196,23 +244,43 @@
     selectWord(words[next]);
   }
 
-  // "Check my answers": counts the squares that are wrong or still empty.
-  // It does not say which squares, so the child can still work them out.
+  // "Check": marks wrong and empty squares in red. Marks appear only after this
+  // button is tapped, never while typing. If every square is right, the puzzle
+  // is completed and a success message is shown.
   function checkAnswers() {
-    if (isSolved()) return;   // already complete; the completion message is showing
-
+    const { rows, cols } = puzzle.size;
+    const marks = makeTable(rows, cols, () => false);
     let wrong = 0;
     let empty = 0;
-    for (let r = 0; r < puzzle.size.rows; r++) {
-      for (let c = 0; c < puzzle.size.cols; c++) {
+
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
         if (puzzle.grid[r][c] === '#') continue;
-        if (!entries[r][c]) empty++;
-        else if (entries[r][c] !== puzzle.grid[r][c]) wrong++;
+        if (!entries[r][c]) {
+          marks[r][c] = true;
+          empty++;
+        } else if (entries[r][c] !== puzzle.grid[r][c]) {
+          marks[r][c] = true;
+          wrong++;
+        }
       }
     }
+
+    if (wrong === 0 && empty === 0) {
+      flagged = null;
+      checkSolved();   // saves the completion if it is not already saved
+      updateView();    // shows the "Puzzle complete" message
+      return;
+    }
+
+    flagged = marks;
+    updateView();      // draws the red marks
     const squares = (n) => (n === 1 ? '1 square' : `${n} squares`);
-    els.currentRef.textContent =
-      `Not finished yet: ${squares(wrong)} wrong, ${squares(empty)} empty.`;
+    setStatus(`Not finished yet: ${squares(wrong)} wrong, ${squares(empty)} empty.`);
+  }
+
+  function setStatus(text) {
+    els.status.textContent = text;
   }
 
   // ---------- Selection ----------
@@ -247,21 +315,20 @@
     updateView();
   }
 
-  // Tapping a square. Tapping a filled square that is already selected clears it.
-  // Tapping an empty square that is already selected switches direction.
+  // Tapping a filled square clears it. Tapping an empty square selects it;
+  // tapping the selected empty square again switches across/down.
   function onSquareClick(r, c) {
-    if (selected && selected.r === r && selected.c === c) {
-      if (entries[r][c]) {
-        entries[r][c] = '';
-      } else {
-        direction = pickDirection(r, c, otherDirection(direction));
-      }
+    if (entries[r][c]) {
+      entries[r][c] = '';
+      selected = { r, c };
+      direction = pickDirection(r, c, direction);
+    } else if (selected && selected.r === r && selected.c === c) {
+      direction = pickDirection(r, c, otherDirection(direction));
     } else {
       selected = { r, c };
       direction = pickDirection(r, c, direction);
     }
     updateView();
-    focusKeyboard();
   }
 
   // Position of the selected square within the current word (0 = first square).
@@ -293,11 +360,6 @@
     updateView();
   }
 
-  // Tab / Shift+Tab: go to the next or previous word in the list.
-  function cycleWord(step) {
-    stepWord(step);
-  }
-
   // ---------- Typing ----------
 
   // The timer starts at the first letter, not when the page opens.
@@ -305,11 +367,12 @@
     if (startedAt === null) startedAt = Date.now();
   }
 
+  // Puts a letter in the selected square and moves on along the word.
   function typeLetter(letter) {
     if (!selected) return;
     markStarted();
     entries[selected.r][selected.c] = letter;
-    moveInWord(1);   // move on to the next square in the word
+    moveInWord(1);
     updateView();
   }
 
@@ -326,11 +389,16 @@
     updateView();
   }
 
-  // Keyboard input (desktop). Keys are handled here, so the hidden box does not
-  // also receive them.
-  els.keys.addEventListener('keydown', (event) => {
+  // Physical keyboard. Letters, Backspace, arrows, Tab and Space.
+  function onKey(event) {
     if (!puzzle || !selected) return;
+    if (els.verseDialog.open) return;                       // popup has its own keys
     if (event.ctrlKey || event.metaKey || event.altKey) return;
+
+    // Let Enter and Space activate a focused button (for example Check or an arrow).
+    if (event.target && event.target.tagName === 'BUTTON' && (event.key === ' ' || event.key === 'Enter')) {
+      return;
+    }
 
     if (/^[a-zA-Z]$/.test(event.key)) {
       event.preventDefault();
@@ -351,40 +419,17 @@
       event.preventDefault();
       moveArrow(1, 0);
     } else if (event.key === 'Tab') {
+      // Tab moves to the next word (Shift+Tab to the previous one).
       event.preventDefault();
-      cycleWord(event.shiftKey ? -1 : 1);
+      stepWord(event.shiftKey ? -1 : 1);
     } else if (event.key === ' ') {
       // Space flips between across and down.
       event.preventDefault();
-      const r = selected.r;
-      const c = selected.c;
-      if (cellWords[r][c][otherDirection(direction)]) {
+      if (cellWords[selected.r][selected.c][otherDirection(direction)]) {
         direction = otherDirection(direction);
         updateView();
       }
     }
-  });
-
-  // Phone and tablet keyboards often do not send normal key events. They change
-  // the text box instead. The box always holds one space, so:
-  //   - an empty box means Backspace
-  //   - a letter in the box means a letter was typed
-  els.keys.addEventListener('input', () => {
-    const value = els.keys.value;
-    els.keys.value = ' ';            // reset for the next key
-    if (!puzzle || !selected) return;
-
-    if (value === '') {
-      backspace();
-      return;
-    }
-    const letter = value.replace(/ /g, '').slice(-1);
-    if (/^[a-zA-Z]$/.test(letter)) typeLetter(letter.toUpperCase());
-  });
-
-  // Put focus in the hidden box so the keyboard appears on touch devices.
-  function focusKeyboard() {
-    els.keys.focus({ preventScroll: true });
   }
 
   // ---------- Drawing ----------
@@ -400,6 +445,14 @@
         if (!cell) continue;     // blocked square
 
         cell.letter.textContent = entries[r][c];
+
+        // Red marks: only squares flagged by the last Check that are still wrong or empty.
+        const flaggedNow = !!flagged && flagged[r][c] && entries[r][c] !== puzzle.grid[r][c];
+        const emptyNow = flaggedNow && !entries[r][c];
+        cell.box.classList.toggle('flag-wrong', flaggedNow && !emptyNow);
+        cell.box.classList.toggle('flag-empty', emptyNow);
+        cell.mark.textContent = emptyNow ? '?' : flaggedNow ? '✗' : '';
+
         // Screen readers hear the position and the letter (or "empty").
         cell.box.setAttribute(
           'aria-label',
@@ -415,19 +468,20 @@
 
     checkSolved();
 
-    // Show only the active clue under the board.
-    if (lastSolve && wasSolved) {
-      els.currentClue.textContent =
-        `Puzzle complete! Time: ${formatTime(lastSolve.seconds)}` +
-        `. Best: ${formatTime(lastSolve.best)}`;
-      els.currentRef.textContent = '';
+    // The active clue, with its reference as a link.
+    els.currentClue.textContent = w ? `${w.number} ${w.direction}: ${w.clue}` : '';
+    els.currentRef.textContent = w ? w.reference : '';
+    els.currentRef.hidden = !w;
+
+    // A completed puzzle shows its success message. Other status messages
+    // (from Check) are cleared by the next move or letter.
+    if (wasSolved && lastSolve) {
+      setStatus(
+        `Puzzle complete! Time: ${formatTime(lastSolve.seconds)}. Best: ${formatTime(lastSolve.best)}`
+      );
     } else {
-      els.currentClue.textContent = w
-        ? `${w.number} ${w.direction}: ${w.clue}`
-        : '';
-      els.currentRef.textContent = w ? w.reference : '';
+      setStatus('');
     }
-    els.showVerse.hidden = !w;
   }
 
   // True when every open square holds the correct letter.

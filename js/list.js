@@ -27,12 +27,11 @@
 
   // Draws the list from the puzzle index and the saved progress.
   function render() {
-    const saved = Progress.getAll();
     listEl.textContent = '';   // clear old items
     let completeCount = 0;
 
     for (const p of puzzles) {
-      const entry = saved[p.id];
+      const entry = Progress.get(p.id);
       const complete = !!entry && entry.status === 'complete';
       if (complete) completeCount++;
 

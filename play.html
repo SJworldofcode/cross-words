@@ -11,49 +11,55 @@
   <link rel="stylesheet" href="css/play.css">
 </head>
 <body>
-  <header class="top">
-    <h1 id="title">Loading puzzle...</h1>
-    <p id="theme" class="theme"></p>
-    <div class="top-row">
-      <a href="index.html">&larr; All puzzles</a>
-      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
-    </div>
-  </header>
+  <div class="page">
+    <!-- Top bar: back link on the left, Check on the right -->
+    <header class="bar">
+      <a href="index.html" class="back">&larr; All puzzles</a>
+      <h1 id="title" class="title">Loading puzzle...</h1>
+      <button id="check-btn" class="check-btn" type="button">Check</button>
+    </header>
 
-  <main class="layout">
-    <section class="board" aria-label="Crossword puzzle">
-      <!-- The active clue only. Arrows step to the previous or next word. -->
-      <div class="clue-panel">
-        <button id="prev-clue" class="step" type="button" aria-label="Previous clue">&#9664;</button>
-        <div class="clue-text">
-          <p id="current-clue" class="current-clue" aria-live="polite"></p>
-          <p id="current-ref" class="current-ref"></p>
-          <div class="clue-actions">
-            <button id="show-verse" class="verse-btn" type="button" hidden>Show verse</button>
-            <button id="check-btn" class="check-btn" type="button">Check my answers</button>
-          </div>
-        </div>
-        <button id="next-clue" class="step" type="button" aria-label="Next clue">&#9654;</button>
+    <!-- The active clue. Arrows step to the previous or next word. -->
+    <section class="clue-row" aria-label="Clue">
+      <button id="prev-clue" class="step" type="button" aria-label="Previous clue">&#9664;</button>
+      <div class="clue-text">
+        <p id="current-clue" class="current-clue" aria-live="polite"></p>
+        <!-- The reference is a link. Tapping it opens the verse popup. -->
+        <button id="current-ref" class="ref-link" type="button" hidden></button>
       </div>
-
-      <!-- The grid. Cells are added by js/play.js -->
-      <div id="grid" class="grid"></div>
+      <button id="next-clue" class="step" type="button" aria-label="Next clue">&#9654;</button>
     </section>
-  </main>
 
-  <!-- Verse popup. Opened by the "Show verse" button. -->
-  <dialog id="verse-dialog" class="verse-dialog" aria-labelledby="verse-title">
-    <h2 id="verse-title"></h2>
-    <div id="verse-body"></div>
-    <p class="credit">Scripture quoted from the NET Bible® copyright ©1996-2019 by Biblical Studies Press, L.L.C. netbible.com. All rights reserved.</p>
-    <form method="dialog">
-      <button class="verse-close" type="submit">Close</button>
-    </form>
+    <!-- Status line: Check results and the completion message -->
+    <p id="status" class="status" aria-live="polite"></p>
+
+    <!-- The grid. Cells are added by js/play.js -->
+    <main class="board">
+      <div id="grid" class="grid"></div>
+    </main>
+
+    <!-- A to Z letter bar. Tap a letter to fill the selected square. -->
+    <section class="letters" aria-label="Letters">
+      <div id="letter-bar" class="letter-bar"></div>
+    </section>
+
+    <footer class="foot">
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </footer>
+  </div>
+
+  <!-- Verse popup. Opened by the reference link. -->
+  <dialog id="verse-dialog" class="verse-dialog" role="dialog" aria-modal="true" aria-labelledby="verse-title">
+    <div class="verse-inner">
+      <h2 id="verse-title"></h2>
+      <div id="verse-body"></div>
+      <p class="credit">Scripture quoted from the NET Bible® copyright ©1996-2019 by Biblical Studies Press, L.L.C. netbible.com. All rights reserved.</p>
+      <div class="verse-actions">
+        <a id="read-more" class="verse-btn" href="#" target="_blank" rel="noopener noreferrer">Read more</a>
+        <button id="verse-close" class="verse-close" type="button">Close</button>
+      </div>
+    </div>
   </dialog>
-
-  <!-- Hidden text box. It gets focus so phones and tablets show their keyboard. -->
-  <input id="key-catcher" class="key-catcher" type="text" aria-label="Type a letter"
-         autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" value=" ">
 
   <script src="js/progress.js"></script>
   <script src="js/play.js"></script>

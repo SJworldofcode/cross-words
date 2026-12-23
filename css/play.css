@@ -14,7 +14,7 @@
   --accent: #2f7de1;      /* buttons and headings */
   --on-accent: #ffffff;   /* text on top of --accent */
   --focus: #e0245e;       /* focus outline for keyboard users */
-  --card: #ffffff;        /* popup and list card background */
+  --card: #ffffff;        /* popup, tile and list card background */
   --line: #d8dde8;        /* card borders */
   --hover: #eaf2fd;       /* hover background for outline buttons */
   --done-bg: #eefbf1;     /* completed puzzle card */
@@ -50,32 +50,67 @@
 
 body {
   margin: 0;
-  padding: 12px;
+  padding: 8px;
   font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
-  font-size: 18px;
+  font-size: 16px;
   color: var(--ink);
   background: var(--bg);
 }
 
-.top { text-align: center; }
-.top h1 { margin: 4px 0; font-size: 1.8rem; color: var(--accent); }
-.theme { margin: 0 0 8px; font-size: 1rem; }
+/* ---------- Puzzle page (play.html) ----------
+   Fits a 390 x 844 phone without scrolling: header, clue, status, grid,
+   letter bar, and footer. The grid shrinks to fit the width and the height. */
 
-.top-row {
+.page {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 16px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 640px;
+  margin: 0 auto;
+  /* Body padding (8px top and bottom) is added on top, so take it off here
+     to avoid a scrollbar on a phone. */
+  min-height: calc(100vh - 16px);
+  min-height: calc(100dvh - 16px);
 }
 
-/* Dark mode button in the page header */
-.theme-toggle {
+/* Top bar: back link (small, top-left), title, Check (top-right) */
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+}
+
+.back {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--accent);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Check: a small text button, but still at least 44px tall to tap */
+.check-btn {
+  flex: 0 0 auto;
   min-height: 44px;
   padding: 6px 14px;
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: bold;
   color: var(--accent);
   background: var(--card);
@@ -85,24 +120,82 @@ body {
   touch-action: manipulation;
 }
 
-.theme-toggle:hover { background: var(--hover); }
-.theme-toggle:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.check-btn:hover { background: var(--hover); }
+.check-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
-.layout {
+/* Clue row: previous and next beside the clue text */
+.clue-row {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 6px;
 }
 
+.clue-text {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.current-clue {
+  margin: 0;
+  min-height: 2.6em;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+/* The reference, styled as an underlined link. Tapping it opens the verse popup. */
+.ref-link {
+  min-height: 36px;
+  padding: 4px 6px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--accent);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.ref-link:hover { color: var(--focus); }
+.ref-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Previous and next: compact square buttons */
+.step {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  font-size: 1.1rem;
+  color: var(--on-accent);
+  background: var(--accent);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.step:hover { filter: brightness(0.92); }
+.step:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* One line of Check results or the completion message */
+.status {
+  min-height: 1.2em;
+  margin: 0;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* The grid: square, as large as fits the width and the height */
 .board {
-  width: min(94vw, 560px);
+  display: flex;
+  justify-content: center;
 }
 
-/* One square per cell. The grid is square and the cells fill it evenly. */
 .grid {
   display: grid;
-  width: 100%;
+  width: min(calc(100vw - 20px), 560px, calc(100vh - 330px));
+  width: min(calc(100vw - 20px), 560px, calc(100dvh - 330px));
   aspect-ratio: 1 / 1;
   gap: 2px;
   background: var(--block);
@@ -144,7 +237,7 @@ body {
 }
 
 .cell .letter {
-  font-size: clamp(18px, 4.6vw, 30px);
+  font-size: clamp(16px, 4.6vw, 30px);
   font-weight: bold;
   text-transform: uppercase;
 }
@@ -152,40 +245,64 @@ body {
 /* Outline on the square being typed in */
 .cell.selected { outline: 3px solid var(--focus); outline-offset: -3px; }
 
-/* The active clue, with previous and next buttons on each side */
-.clue-panel {
-  display: flex;
-  align-items: stretch;
-  gap: 8px;
-  margin-bottom: 10px;
-}
+/* Check results. Red background, plus a text cue (✗ or ?) so the squares are
+   clear without relying on colour alone. */
+.cell.flag-wrong { background: #d7262e; }
+.cell.flag-empty { background: #ffd9d9; box-shadow: inset 0 0 0 3px #d7262e; }
+.cell.flag-wrong .letter { color: #ffffff; }
+.cell.flag-empty .letter { color: #8a1217; }
 
-.clue-text { flex: 1; min-width: 0; text-align: center; padding: 6px 4px; }
-
-.current-clue {
-  min-height: 2.5em;
-  margin: 0;
-  font-size: 1.1rem;
-}
-
-.current-ref {
-  margin: 4px 0 0;
-  font-size: 0.95rem;
+.cell .mark {
+  position: absolute;
+  top: 1px;
+  right: 3px;
+  font-size: clamp(10px, 1.8vw, 14px);
   font-weight: bold;
-  color: var(--muted);
+  color: #ffffff;
+}
+.cell.flag-empty .mark { color: #8a1217; }
+
+/* A to Z letter bar: 9 per row, in ABC order. Fits in three rows. */
+.letters { margin-top: 2px; }
+
+.letter-bar {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 4px;
 }
 
-.clue-actions {
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-top: 8px;
+.letter-key {
+  min-height: 40px;
+  padding: 0;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: var(--ink);
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  touch-action: manipulation;
 }
 
-/* Outline buttons: "Show verse" and "Check my answers" */
-.verse-btn,
-.check-btn {
+.letter-key:hover { border-color: var(--accent); }
+.letter-key:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* Footer: a small Dark mode toggle at the bottom */
+.foot {
+  margin-top: auto;
+  padding-top: 4px;
+  text-align: center;
+}
+
+.foot .theme-toggle {
+  min-height: 36px;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+}
+
+/* Dark mode button (used on both pages) */
+.theme-toggle {
   min-height: 44px;
   padding: 6px 14px;
   font: inherit;
@@ -199,31 +316,60 @@ body {
   touch-action: manipulation;
 }
 
-.verse-btn:hover,
-.check-btn:hover { background: var(--hover); }
-.verse-btn:focus-visible,
-.check-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.theme-toggle:hover { background: var(--hover); }
+.theme-toggle:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
-/* Verse popup */
+/* ---------- Verse popup ---------- */
+
 .verse-dialog {
   width: min(92vw, 560px);
   max-height: 85vh;
-  padding: 18px 20px;
+  padding: 0;
   color: var(--ink);
   background: var(--card);
   border: 3px solid var(--accent);
   border-radius: 14px;
-  font-size: 1.1rem;
-  line-height: 1.55;
+  font-size: 1.05rem;
+  line-height: 1.5;
 }
 
 .verse-dialog::backdrop { background: var(--backdrop); }
-.verse-dialog h2 { margin: 0 0 10px; color: var(--accent); font-size: 1.5rem; }
-.passage-ref { margin: 12px 0 4px; font-weight: bold; color: var(--muted); }
+
+.verse-inner { padding: 16px 18px; }
+.verse-dialog h2 { margin: 0 0 8px; color: var(--accent); font-size: 1.4rem; }
+.passage-ref { margin: 10px 0 4px; font-weight: bold; color: var(--muted); }
 .verse { margin: 0 0 6px; }
 .verse-number { font-weight: bold; color: var(--accent); margin-right: 2px; }
 
-.credit { margin: 14px 0 10px; font-size: 0.8rem; color: var(--muted); }
+.credit { margin: 12px 0 8px; font-size: 0.8rem; color: var(--muted); }
+
+.verse-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* "Read more" is a link styled as an outline button */
+.verse-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 16px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--accent);
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.verse-btn:hover { background: var(--hover); }
+.verse-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
 .verse-close {
   min-height: 44px;
@@ -240,34 +386,19 @@ body {
 
 .verse-close:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
-.step {
-  flex: 0 0 52px;
-  min-height: 52px;
-  font-size: 1.3rem;
-  color: var(--on-accent);
-  background: var(--accent);
-  border: none;
-  border-radius: 12px;
-  cursor: pointer;
-  touch-action: manipulation;
+/* ---------- Puzzle list page (index.html) ---------- */
+
+.top { text-align: center; }
+.top h1 { margin: 4px 0; font-size: 1.8rem; color: var(--accent); }
+.top p { margin: 0 0 8px; }
+
+.top-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
 }
-
-.step:hover { filter: brightness(0.92); }
-.step:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-
-/* Hidden but focusable text box used for keyboard input */
-.key-catcher {
-  position: fixed;
-  left: -1000px;
-  top: 0;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-}
-
-/* Puzzle list page (index.html) */
-.nav { margin: 4px 0 0; }
-.nav a { color: var(--accent); font-weight: bold; }
 
 .list-page {
   width: min(94vw, 640px);
@@ -319,7 +450,7 @@ body {
 
 .reset:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 
-/* Wide screens: give the board a little more room */
+/* Wide screens: a little more room for the grid and the letters */
 @media (min-width: 900px) {
-  .board { width: min(60vw, 600px); }
+  .letter-key { min-height: 44px; font-size: 1.15rem; }
 }
